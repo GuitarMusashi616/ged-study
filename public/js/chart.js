@@ -25,8 +25,10 @@ function fmt(v) {
 }
 
 export function renderChart(spec) {
-  const W = 600, H = 340;
-  const m = { l: 64, r: 18, t: spec.title ? 34 : 14, b: spec.xLabel ? 62 : 44 };
+  // On phones, draw on a narrower canvas so the text isn't shrunk to an unreadable size.
+  const narrow = typeof window !== "undefined" && window.matchMedia && window.matchMedia("(max-width: 640px)").matches;
+  const W = narrow ? 360 : 600, H = narrow ? 300 : 340;
+  const m = { l: narrow ? 52 : 64, r: narrow ? 10 : 18, t: spec.title ? 34 : 14, b: spec.xLabel ? 62 : 44 };
   const pw = W - m.l - m.r, ph = H - m.t - m.b;
   const series = spec.series || [];
   const isScatter = spec.type === "scatter";
@@ -62,7 +64,17 @@ export function renderChart(spec) {
     const labels = spec.labels || [];
     const n = labels.length;
     const band = pw / Math.max(n, 1);
-    labels.forEach((lab, i) => svg.append(s("text", { x: m.l + band * (i + 0.5), y: m.t + ph + 18, "text-anchor": "middle" }, lab)));
+    labels.forEach((lab, i) => {
+      const x = m.l + band * (i + 0.5);
+      const t = s("text", { x, y: m.t + ph + 18, "text-anchor": "middle" });
+      // Wrap a label onto two lines when it's wider than its slot (about 6.5px per character).
+      const words = String(lab).split(" ");
+      if (String(lab).length * 6.5 > band * 0.95 && words.length > 1) {
+        const half = Math.ceil(words.length / 2);
+        [words.slice(0, half).join(" "), words.slice(half).join(" ")].forEach((line, k) => t.append(s("tspan", { x, dy: k ? 13 : 0 }, line)));
+      } else t.textContent = lab;
+      svg.append(t);
+    });
     if (spec.type === "line") {
       series.forEach((se, k) => {
         const pts = se.values.map((v, i) => [m.l + band * (i + 0.5), Y(v)]);
@@ -81,7 +93,7 @@ export function renderChart(spec) {
     }
     if (series.length > 1) {
       series.forEach((se, j) => {
-        const x = m.l + 10 + j * 150;
+        const x = m.l + 10 + j * (narrow ? 120 : 150);
         svg.append(s("rect", { x, y: H - 26, width: 12, height: 12, fill: COLORS[j % 4], rx: 2 }));
         svg.append(s("text", { x: x + 18, y: H - 16, class: "legend" }, se.name));
       });

@@ -21,6 +21,7 @@ The web version has every practice test, Learn mode, and the AI-generated tests.
   - an **Anthropic** or **OpenAI API key**.
 
   A fast, light model is used by default (Claude Haiku / GPT-6-Luna), and you can pick another in Settings.
+- **Works on phones.** On a phone you get a bottom tab bar, a compact test header that stays at the top, and Check/Next buttons that stay within thumb reach. Reading passages and questions get their own tabs instead of a cramped split screen. The calculator and formula sheet slide up from the bottom. You can add the site to your home screen and it opens like an app.
 - Progress, results and drafts are saved in your browser. There are no accounts, and there's a dark mode.
 
 ## Run it on your computer

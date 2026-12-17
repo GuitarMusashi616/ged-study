@@ -8,6 +8,31 @@ export function renderPassage(test, q) {
   return h("article", { class: "passage", tabindex: "0", "aria-label": "Passage" }, sanitize(test.passages[q.passage]));
 }
 
+// Lays out a question card next to its passage. On phones and narrow tablets the two can't
+// sit side by side, so instead of a cramped scroll box we show "Passage | Question" tabs.
+// The first question of a new passage opens on the passage; later ones open on the question.
+// The chosen tab survives re-renders of the same question (e.g. after picking an answer).
+let lastPassageKey = null;
+let viewState = { key: null, view: "question" };
+const VIEWS = ["passage", "question"];
+export function workLayout(passage, card, { key, passageKey, labels = ["Passage", "Question"] } = {}) {
+  if (!passage) return h("div", { class: "work" }, card);
+  if (viewState.key !== key) viewState = { key, view: passageKey !== lastPassageKey ? "passage" : "question" };
+  lastPassageKey = passageKey;
+  const work = h("div", { class: `work has-passage view-${viewState.view}` });
+  const btns = VIEWS.map((v, i) => h("button", { type: "button", role: "tab", "aria-selected": String(viewState.view === v), onclick: () => setView(v) }, labels[i]));
+  const tabs = h("div", { class: "ptabs", role: "tablist", "aria-label": "Switch between the passage and the question" }, btns);
+  function setView(v) {
+    viewState.view = v;
+    VIEWS.forEach((x, i) => { work.classList.toggle(`view-${x}`, x === v); btns[i].setAttribute("aria-selected", String(x === v)); });
+    // bring the tabs back into view (below the sticky test header) after switching
+    if (tabs.getBoundingClientRect().top < 110) tabs.scrollIntoView({ block: "start" });
+  }
+  passage.append(h("div", { class: "passage-next" }, h("button", { type: "button", class: "btn primary", onclick: () => setView("question") }, `Go to ${labels[1].toLowerCase()} →`)));
+  work.append(passage, card);
+  return h("div", { class: "work-wrap" }, tabs, work);
+}
+
 function typeHint(q) {
   if (q.type === "multi") return h("p", { class: "multi-hint" }, `Select ${q.answer.length === 1 ? "one answer" : "all that apply"}${q.selectCount ? ` (choose ${q.selectCount})` : ""}.`);
   return null;
@@ -122,6 +147,7 @@ export function questionSummaryText(q) {
   const d = document.createElement("div");
   d.append(sanitize(q.type === "dropdown" ? q.html.replace(/\[\[\d+\]\]/g, "____") : q.html));
   d.querySelectorAll("img").forEach((i) => i.replaceWith(i.alt ? ` [${i.alt.slice(0, 60)}] ` : " [figure] "));
+  d.querySelectorAll("p, div, li, br, tr, td, th, h3, h4, h5, blockquote").forEach((e) => e.after(" "));
   return d.textContent.replace(/\s+/g, " ").trim();
 }
 

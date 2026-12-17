@@ -1,10 +1,10 @@
 // Learn mode, in the spirit of Quizlet: questions come in random order; anything you miss comes
 // back in the next round, and rounds continue until you've answered every question correctly.
-import { h, clear, shuffle, announce, fill } from "./dom.js";
+import { h, clear, shuffle, announce, fill, focusMode } from "./dom.js";
 import * as api from "./api.js";
 import { learn as store, results } from "./store.js";
 import { isAnswered, isCorrect } from "./grading.js";
-import { renderQuestionBody, renderFeedback, renderPassage, questionSummaryText, sourceLine } from "./question.js";
+import { renderQuestionBody, renderFeedback, renderPassage, questionSummaryText, sourceLine, workLayout } from "./question.js";
 import { toolButtons, closeTools } from "./tools.js";
 import { subjectName, kindTag } from "./common.js";
 
@@ -93,8 +93,8 @@ function run(main, test, st) {
     const idx = a && a.closest && a.closest(".choice") ? a.closest(".choice").dataset.index : null;
     const sel = a && a.tagName === "SELECT" ? a.getAttribute("aria-label") : null;
     return () => {
-      if (idx != null) main.querySelector(`.choice[data-index="${idx}"]`)?.focus();
-      else if (sel) main.querySelector(`select[aria-label="${sel}"]`)?.focus();
+      if (idx != null) main.querySelector(`.choice[data-index="${idx}"]`)?.focus({ preventScroll: true });
+      else if (sel) main.querySelector(`select[aria-label="${sel}"]`)?.focus({ preventScroll: true });
     };
   }
 
@@ -122,7 +122,7 @@ function run(main, test, st) {
       } else {
         primary = h("button", { class: "btn primary", onclick: advance }, st.pos + 1 >= st.queue.length ? "Finish round" : "Continue →");
         actions.append(primary);
-        if (!isCorrect(q, cur.response)) actions.append(h("span", { class: "small muted" }, "This one will come back next round."));
+        if (!isCorrect(q, cur.response)) actions.append(h("span", { class: "small muted note" }, "This one will come back next round."));
       }
     };
     const body = renderQuestionBody(q, {
@@ -131,24 +131,26 @@ function run(main, test, st) {
       onChange: (v, o = {}) => { cur.response = v === "" ? null : v; save(); o.silent ? update() : render(); },
     });
     update();
+    focusMode(true);
+    const card = h("section", { class: "qcard" },
+      h("div", { class: "qmeta" }, q.topic ? h("span", { class: "tag" }, q.topic) : null, (st.stats[qid]?.wrong || 0) > 0 ? h("span", { class: "tag warn" }, `Missed ${st.stats[qid].wrong}× before`) : null),
+      body,
+      cur.revealed ? renderFeedback(q, cur.response, { compact: false }) : null,
+      actions,
+      sourceLine(test, q));
     fill(main, h("div", { class: "runner" },
       h("div", { class: "runner-head" },
-        h("h1", {}, test.title),
-        h("span", { class: "tag" }, "Learn"),
-        h("span", { class: "spacer" }),
-        toolButtons(test.subject),
-        h("a", { class: "btn ghost small", href: `#/subject/${test.subject}` }, "Save & exit")),
-      h("div", { class: "card" },
-        h("div", { class: "round-banner" }, h("span", { class: "round" }, `Round ${st.round}`), h("span", {}, `Question ${st.pos + 1} of ${st.queue.length} this round`), h("span", { class: "spacer" }), h("span", { class: "small muted" }, `${st.mastered.length}/${st.pool.length} learned`)),
-        h("div", { style: { marginTop: ".6rem" } }, progress(st))),
-      h("div", { class: "work" + (passage ? " has-passage" : "") },
-        passage,
-        h("section", { class: "qcard" },
-          h("div", { class: "qmeta" }, q.topic ? h("span", { class: "tag" }, q.topic) : null, (st.stats[qid]?.wrong || 0) > 0 ? h("span", { class: "tag warn" }, `Missed ${st.stats[qid].wrong}× before`) : null),
-          body,
-          cur.revealed ? renderFeedback(q, cur.response, { compact: false }) : null,
-          actions,
-          sourceLine(test, q)))));
+        h("div", { class: "runner-title" },
+          h("h1", {}, test.title),
+          h("a", { class: "btn ghost small", href: `#/subject/${test.subject}` }, "Save & exit")),
+        h("div", { class: "runner-status" },
+          h("span", { class: "tag" }, `Round ${st.round}`),
+          h("span", { class: "counter" }, `${st.pos + 1} of ${st.queue.length}`),
+          h("span", { class: "small muted" }, `${st.mastered.length}/${st.pool.length} learned`),
+          h("span", { class: "spacer" }),
+          toolButtons(test.subject))),
+      h("div", { class: "learn-progress" }, progress(st)),
+      workLayout(passage, card, { key: `learn/${test.id}/${qid}/${st.round}`, passageKey: `${test.id}/${q.passage}` })));
   }
 
   function check() {
@@ -165,6 +167,7 @@ function run(main, test, st) {
     }
     save();
     render();
+    main.querySelector(".feedback")?.scrollIntoView({ block: "nearest", behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
     announce(ok ? "Correct" : "Not quite");
   }
 
@@ -173,6 +176,7 @@ function run(main, test, st) {
     st.current = null;
     save();
     render();
+    window.scrollTo({ top: 0 });
     window.scrollTo({ top: 0 });
   }
 

@@ -150,3 +150,11 @@ export function shuffle(arr, rand = Math.random) {
 }
 
 export const LETTERS = "ABCDEFGH";
+
+// "Focus mode" hides the phone tab bar while a test, Learn round or written prompt is open,
+// so the answer buttons can sit at the bottom of the screen. Reset on every route change.
+export function focusMode(on) {
+  document.body.classList.toggle("focus-mode", Boolean(on));
+}
+
+export const isNarrow = () => window.matchMedia("(max-width: 900px)").matches;

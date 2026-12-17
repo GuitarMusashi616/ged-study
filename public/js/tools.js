@@ -211,7 +211,7 @@ export function showFormulaSheet() {
       h("div", { class: "sheet-head" }, h("h2", { id: "fs-title" }, "Mathematical Reasoning formula sheet"), h("button", { class: "icon-btn", type: "button", "aria-label": "Close", onclick: () => dlg.close() }, "✕")),
       h("div", { class: "sheet-body" },
         h("p", { class: "small muted" }, "The GED math test gives you a formula sheet like this one. You need to know which formula to use; you don't need to memorize them."),
-        h("div", { class: "formula-grid" }, SHEET.map(([title, rows]) => h("div", {}, h("h3", {}, title), h("dl", {}, rows.flatMap(([a, b]) => [h("dt", {}, a), h("dd", {}, b)])))))));
+        h("div", { class: "formula-grid" }, SHEET.map(([title, rows]) => h("div", {}, h("h3", {}, title), h("dl", {}, rows.flatMap(([a, b]) => [h("dt", {}, a), h("dd", {}, b.split(/\s{3,}/).map((line) => h("span", { class: "fline" }, line)))])))))));
     dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
     document.body.append(dlg);
   }
@@ -221,8 +221,8 @@ export function showFormulaSheet() {
 export function toolButtons(subject) {
   if (subject !== "math" && subject !== "science") return null;
   return h("span", { class: "row" },
-    h("button", { class: "btn small", type: "button", onclick: toggleCalculator, title: "Calculator" }, "🧮 Calculator"),
-    subject === "math" ? h("button", { class: "btn small", type: "button", onclick: showFormulaSheet }, "📐 Formula sheet") : null);
+    h("button", { class: "btn small tool-btn", type: "button", onclick: toggleCalculator, title: "Calculator", "aria-label": "Calculator" }, h("span", { "aria-hidden": "true" }, "🧮"), h("span", { class: "lbl" }, "Calculator")),
+    subject === "math" ? h("button", { class: "btn small tool-btn", type: "button", onclick: showFormulaSheet, title: "Formula sheet", "aria-label": "Formula sheet" }, h("span", { "aria-hidden": "true" }, "📐"), h("span", { class: "lbl" }, "Formula sheet")) : null);
 }
 
 export { clear };

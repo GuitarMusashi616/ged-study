@@ -1,9 +1,9 @@
 // Written (typed-answer) mode. Answers are graded by the AI the user connected in Settings,
 // against the scoring guide and model answer stored with each question.
-import { h, clear, sanitize, fmtDuration, fmtDate, fill } from "./dom.js";
+import { h, clear, sanitize, fmtDuration, fmtDate, fill, focusMode } from "./dom.js";
 import * as api from "./api.js";
 import { written as store } from "./store.js";
-import { renderPassage, sourceLine } from "./question.js";
+import { renderPassage, sourceLine, workLayout } from "./question.js";
 import { toolButtons, closeTools } from "./tools.js";
 import { subjectName, SUBJECT_INFO, SUBJECT_ORDER, errorBox } from "./common.js";
 
@@ -154,18 +154,18 @@ export async function writtenQuestion(main, { subject, id, qid }) {
   showKeyBtn.addEventListener("click", showKey);
 
   const passage = renderPassage(test, q);
+  focusMode(true);
   fill(main, 
     h("div", { class: "crumbs" }, h("a", { href: "#/written" }, "Written"), " › ", h("a", { href: `#/written/${subject}/${id}` }, subjectName(subject)), " › ", isEssay ? "Essay" : `Question ${idx + 1}`),
     h("div", { class: "runner-head", style: { marginBottom: "1rem" } },
       h("h1", {}, isEssay ? q.title : `Written answer ${idx + 1}`),
       h("span", { class: "tag" }, q.topic),
       h("span", { class: "spacer" }), timerEl, toolButtons(subject)),
-    h("div", { class: "work" + (passage ? " has-passage" : "") },
-      passage,
+    workLayout(passage,
       h("section", { class: "qcard" },
         h("div", { class: "stem" }, sanitize(q.html)),
         h("div", { class: "answer-box" + (isEssay ? " essay" : "") }, ta),
-        h("div", { class: "runner-actions" }, gradeBtn, showKeyBtn, h("span", { class: "spacer" }), wc),
+        h("div", { class: "runner-actions static" }, gradeBtn, showKeyBtn, h("span", { class: "spacer" }), wc),
         st.connected ? null : st.static
           ? h("p", { class: "small muted" }, "AI grading works when you ", h("a", { href: api.REPO_URL + "#run-it-on-your-computer", target: "_blank", rel: "noopener" }, "run GED Study on your computer"), ". Use “Show model answer” to check yourself.")
           : h("p", { class: "small muted" }, h("a", { href: "#/settings" }, "Connect Claude, ChatGPT, or an API key"), " to turn on AI grading."),
@@ -176,7 +176,8 @@ export async function writtenQuestion(main, { subject, id, qid }) {
         sourceLine(test, q),
         h("div", { class: "row", style: { marginTop: "1rem" } },
           h("a", { class: "btn ghost", href: `#/written/${subject}/${id}` }, "← All prompts"),
-          nextQ ? h("a", { class: "btn", href: `#/written/${subject}/${id}/${nextQ.id}` }, "Next prompt →") : null))));
+          nextQ ? h("a", { class: "btn", href: `#/written/${subject}/${id}/${nextQ.id}` }, "Next prompt →") : null)),
+      { key: `written/${id}/${qid}`, passageKey: `written/${id}/${q.passage || qid}`, labels: isEssay ? ["Sources", "Your essay"] : ["Passage", "Your answer"] }));
 }
 
 function gradeCard(q, r) {

@@ -1,4 +1,4 @@
-import { h, clear, fill } from "./dom.js";
+import { h, clear, fill, focusMode } from "./dom.js";
 import { applyTheme, toggleTheme } from "./theme.js";
 import { homePage, subjectPage, generatedPage, progressPage, resourcesPage } from "./pages.js";
 import * as practice from "./practice.js";
@@ -34,6 +34,7 @@ async function route() {
   learn.teardown();
   written.teardown();
   settings.teardown();
+  focusMode(false);
   const hash = location.hash || "#/";
   for (const [re, nav, fn] of routes) {
     const m = hash.match(re);

@@ -1,9 +1,9 @@
 // Practice-test runner (real and AI-generated tests) and the results page.
-import { h, clear, fmtDuration, announce, fill } from "./dom.js";
+import { h, clear, fmtDuration, announce, fill, focusMode } from "./dom.js";
 import * as api from "./api.js";
 import { prefs, sessions, results, learn as learnStore } from "./store.js";
 import { isAnswered, isCorrect, summarize, scoreBand, responseLabel, answerLabel } from "./grading.js";
-import { renderQuestionBody, renderFeedback, renderPassage, questionSummaryText, sourceLine } from "./question.js";
+import { renderQuestionBody, renderFeedback, renderPassage, questionSummaryText, sourceLine, workLayout } from "./question.js";
 import { toolButtons, closeTools } from "./tools.js";
 import { subjectName, kindTag, go } from "./common.js";
 
@@ -53,7 +53,7 @@ function startScreen(main, test, saved) {
         h("label", { class: "switch" }, h("input", { type: "checkbox", checked: timed, onchange: (e) => (timed = e.target.checked) }), minutes ? `Show a ${minutes}-minute countdown` : "Show a timer"),
         h("p", { class: "small muted", style: { marginTop: ".6rem" } }, "The timer is only a guide; you can keep working after time runs out."),
         test.subject === "math" ? h("p", { class: "small muted" }, "A calculator and the formula sheet are available during the test.") : null,
-        h("p", { class: "small muted" }, "Keyboard: press A–E to choose, Enter to check or go on, ← → to move."))),
+        h("p", { class: "small muted kbd-hint" }, "Keyboard: press A–E to choose, Enter to check or go on, ← → to move."))),
     h("div", { class: "row", style: { marginTop: "1.4rem" } },
       h("button", { class: "btn primary big", onclick: () => { sessions.clear(test); runTest(main, test, newSession(test, feedback, timed)); } }, saved ? "Start a new attempt" : "Start test"),
       h("a", { class: "btn ghost", href: `#/learn/${test.kind}/${test.subject}/${test.id}` }, "Use Learn mode instead →")),
@@ -95,7 +95,8 @@ function runTest(main, test, s) {
     if (!s.timerOn) { timerEl.hidden = true; return; }
     if (s.timeLimitMs) {
       const left = s.timeLimitMs - elapsed;
-      timerEl.textContent = left >= 0 ? `${fmtDuration(left)} left` : `Time's up (+${fmtDuration(-left)})`;
+      if (left >= 0) timerEl.replaceChildren(fmtDuration(left), h("span", { class: "hide-xs" }, " left"));
+      else timerEl.textContent = `Time's up (+${fmtDuration(-left)})`;
       timerEl.classList.toggle("low", left < 5 * 60_000);
     } else timerEl.textContent = fmtDuration(elapsed);
   };
@@ -112,7 +113,7 @@ function runTest(main, test, s) {
     const checkedIds = Object.keys(s.checked);
     const right = checkedIds.filter((id) => isCorrect(byId.get(id), s.responses[id])).length;
     const pct = checkedIds.length ? Math.round((right / checkedIds.length) * 100) : 0;
-    return h("span", { class: "score-chip", title: "Correct so far" }, `${right} / ${checkedIds.length} correct`, h("span", { class: "pct" }, checkedIds.length ? `${pct}%` : ""));
+    return h("span", { class: "score-chip", title: "Correct so far" }, `${right} / ${checkedIds.length}`, h("span", { class: "hide-sm" }, " correct"), h("span", { class: "pct" }, checkedIds.length ? `${pct}%` : ""));
   }
 
   function bubbleStrip() {
@@ -133,8 +134,8 @@ function runTest(main, test, s) {
     const idx = a && a.closest && a.closest(".choice") ? a.closest(".choice").dataset.index : null;
     const sel = a && a.tagName === "SELECT" ? a.getAttribute("aria-label") : null;
     return () => {
-      if (idx != null) main.querySelector(`.choice[data-index="${idx}"]`)?.focus();
-      else if (sel) main.querySelector(`select[aria-label="${sel}"]`)?.focus();
+      if (idx != null) main.querySelector(`.choice[data-index="${idx}"]`)?.focus({ preventScroll: true });
+      else if (sel) main.querySelector(`select[aria-label="${sel}"]`)?.focus({ preventScroll: true });
     };
   }
 
@@ -159,18 +160,20 @@ function runTest(main, test, s) {
       else render();
     };
     const body = renderQuestionBody(q, { response: resp, revealed, onChange: setResp });
-    const actions = h("div", { class: "runner-actions" });
+    const actions = h("div", { class: "runner-actions" }); // stays pinned to the bottom on phones
+    const more = h("div", { class: "runner-more" });
     const fbSlot = h("div");
     if (revealed) fbSlot.append(renderFeedback(q, resp));
     const last = s.index === qs.length - 1;
 
     function updateActions() {
       clear(actions);
+      clear(more);
       const answered = isAnswered(q, s.responses[q.id]);
       if (s.feedback === "instant") {
         if (!revealed) {
-          actionPrimary = h("button", { class: "btn primary", disabled: !answered, onclick: () => { s.checked[q.id] = true; save(); render(); announce(isCorrect(q, s.responses[q.id]) ? "Correct" : "Incorrect"); } }, "Check answer");
-          actions.append(actionPrimary, h("button", { class: "btn ghost", onclick: () => { s.checked[q.id] = true; save(); render(); } }, "Skip and show answer"));
+          actionPrimary = h("button", { class: "btn primary", disabled: !answered, onclick: () => { s.checked[q.id] = true; save(); render(); showFeedback(); announce(isCorrect(q, s.responses[q.id]) ? "Correct" : "Incorrect"); } }, "Check answer");
+          actions.append(actionPrimary, h("button", { class: "btn ghost", onclick: () => { s.checked[q.id] = true; save(); render(); showFeedback(); } }, h("span", { class: "hide-sm" }, "Skip and show answer"), h("span", { class: "show-sm" }, "Show answer")));
         } else {
           const allDone = qs.every((x) => s.checked[x.id]);
           actionPrimary = last || allDone
@@ -183,30 +186,49 @@ function runTest(main, test, s) {
         actionPrimary = last
           ? h("button", { class: "btn primary", onclick: () => { s.reviewing = true; save(); render(); } }, "Review & submit")
           : h("button", { class: "btn primary", onclick: () => move(1) }, answered ? "Next →" : "Skip →");
-        actions.append(actionPrimary,
-          h("button", { class: "btn ghost", "aria-pressed": String(Boolean(s.flagged[q.id])), onclick: () => { s.flagged[q.id] ? delete s.flagged[q.id] : (s.flagged[q.id] = true); save(); render(); } }, s.flagged[q.id] ? "⚑ Flagged" : "⚐ Flag for review"));
+        actions.append(actionPrimary);
+        more.append(
+          h("button", { class: "btn ghost small", "aria-pressed": String(Boolean(s.flagged[q.id])), onclick: () => { s.flagged[q.id] ? delete s.flagged[q.id] : (s.flagged[q.id] = true); save(); render(); } }, s.flagged[q.id] ? "⚑ Flagged" : "⚐ Flag for review"));
       }
-      actions.append(h("span", { class: "spacer" }), h("button", { class: "btn ghost small", onclick: () => { s.reviewing = true; render(); } }, s.feedback === "instant" ? "End test early" : "Review all"));
+      more.append(h("span", { class: "spacer" }), h("button", { class: "btn ghost small", onclick: () => { s.reviewing = true; render(); window.scrollTo({ top: 0 }); } }, s.feedback === "instant" ? "End test early" : "Review all questions"));
     }
     updateActions();
 
-    fill(main, 
+    focusMode(true);
+    const card = h("section", { class: "qcard", "aria-labelledby": "qnum" },
+      h("div", { class: "qmeta" }, h("b", { id: "qnum" }, `Question ${s.index + 1}`), q.topic ? h("span", { class: "tag" }, q.topic) : null, q.calculator === false && test.subject === "math" ? h("span", { class: "tag warn" }, "No calculator") : null),
+      body, fbSlot, actions, more, sourceLine(test, q));
+    fill(main,
       h("div", { class: "runner" },
-        h("div", { class: "runner-head" },
-          h("h1", {}, test.title),
-          h("span", { class: "counter" }, `Question ${s.index + 1} of ${qs.length}`),
-          h("span", { class: "spacer" }),
-          s.feedback === "instant" ? scoreChip() : h("span", { class: "tag" }, "Feedback at the end"),
-          timerEl,
-          toolButtons(test.subject),
-          h("button", { class: "btn ghost small", onclick: () => { save(); go(`#/subject/${test.subject}`); } }, "Save & exit")),
+        runnerHead(h("span", { class: "counter" }, h("span", { class: "hide-sm" }, "Question "), `${s.index + 1} of ${qs.length}`),
+          s.feedback === "instant" ? scoreChip() : h("span", { class: "tag hide-sm" }, "Feedback at the end")),
         bubbleStrip(),
-        h("div", { class: "work" + (passage ? " has-passage" : "") },
-          passage,
-          h("section", { class: "qcard", "aria-labelledby": "qnum" },
-            h("div", { class: "qmeta" }, h("b", { id: "qnum" }, `Question ${s.index + 1}`), q.topic ? h("span", { class: "tag" }, q.topic) : null, q.calculator === false && test.subject === "math" ? h("span", { class: "tag warn" }, "No calculator") : null),
-            body, fbSlot, actions, sourceLine(test, q)))));
+        workLayout(passage, card, { key: `${test.id}/${q.id}`, passageKey: `${test.id}/${q.passage}` })));
+    centerBubble();
     updateTimer();
+  }
+
+  // Title + "Save & exit" on the first line; question count, score, timer and tools on the
+  // second. On phones the whole header stays pinned to the top of the screen.
+  function runnerHead(counter, chip) {
+    return h("div", { class: "runner-head" },
+      h("div", { class: "runner-title" },
+        h("h1", {}, test.title),
+        h("button", { class: "btn ghost small", onclick: () => { save(); go(`#/subject/${test.subject}`); } }, "Save & exit")),
+      h("div", { class: "runner-status" }, counter, chip, h("span", { class: "spacer" }), timerEl, toolButtons(test.subject)));
+  }
+
+  // Keep the current question's bubble in view in the one-row strip used on phones.
+  function centerBubble() {
+    const strip = main.querySelector(".bubbles");
+    const cur = strip && strip.querySelector(".bubble.current");
+    if (cur && strip.scrollWidth > strip.clientWidth) strip.scrollLeft = cur.offsetLeft - strip.clientWidth / 2 + cur.offsetWidth / 2;
+  }
+
+  // After checking an answer, make sure the right/wrong explanation is on screen.
+  function showFeedback() {
+    const fb = main.querySelector(".feedback");
+    if (fb) fb.scrollIntoView({ block: "nearest", behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
   }
 
   function move(d) {
@@ -222,9 +244,10 @@ function runTest(main, test, s) {
     const instant = s.feedback === "instant";
     const unchecked = qs.filter((q) => !s.checked[q.id]);
     actionPrimary = null;
+    focusMode(true);
     fill(main, 
       h("div", { class: "runner" },
-        h("div", { class: "runner-head" }, h("h1", {}, test.title), h("span", { class: "counter" }, "Review"), h("span", { class: "spacer" }), timerEl),
+        runnerHead(h("span", { class: "counter" }, "Review"), null),
         bubbleStrip(),
         h("section", { class: "card" },
           h("h2", {}, instant ? "End the test?" : "Ready to submit?"),
@@ -232,7 +255,7 @@ function runTest(main, test, s) {
             ? h("p", {}, unchecked.length ? `${unchecked.length} question${unchecked.length === 1 ? "" : "s"} not checked yet. Unchecked questions count as wrong.` : "You've checked every question.")
             : h("p", {}, `You answered ${qs.length - unanswered.length} of ${qs.length}. ${unanswered.length ? `${unanswered.length} unanswered (they count as wrong; there's no penalty for guessing on the GED).` : ""}`),
           flagged.length ? h("p", {}, `Flagged for review: ${flagged.map((q) => qs.indexOf(q) + 1).join(", ")}`) : null,
-          h("p", { class: "small muted" }, "Click any bubble above to go back to that question."),
+          h("p", { class: "small muted" }, "Tap any bubble above to go back to that question."),
           h("div", { class: "row" },
             h("button", { class: "btn primary", onclick: finish }, instant ? "End test & see results" : "Submit test"),
             h("button", { class: "btn", onclick: () => { s.reviewing = false; const firstOpen = qs.findIndex((q) => !isAnswered(q, s.responses[q.id])); if (firstOpen >= 0) s.index = firstOpen; render(); } }, unanswered.length ? "Go to first unanswered" : "Back to questions")))));
@@ -283,6 +306,7 @@ function runTest(main, test, s) {
   }
 
   render();
+  window.scrollTo({ top: 0 });
 }
 
 // ---------- results ----------
