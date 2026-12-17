@@ -1,0 +1,120 @@
+{
+  "_about": "Question-type template for AI-generated GED practice tests. Built from GED Testing Service's Assessment Guides for Educators and free study guides (content-area weights, item types, skills) and from patterns in released NAEP and published GED practice questions. Generators should match the weights, mix the item types, and model the stems on the patterns below.",
+  "scoring": { "scale": "100-200 per test", "pass": 145, "collegeReady": 165, "collegeReadyPlusCredit": 175, "guessPenalty": false },
+  "itemTypes": {
+    "choice": "Multiple choice with 4 options (A-D). The GED uses 4; NAEP-style 5 is acceptable for math. Exactly one correct answer.",
+    "multi": "Select all that apply. The stem says how many to choose when the GED would.",
+    "number": "Fill-in-the-blank numeric entry. Set 'tolerance' for rounded answers and 'unit' for the label.",
+    "dropdown": "Drop-down inside a sentence or passage (used heavily in RLA language items and in science and social studies to complete a statement). The html holds [[1]], [[2]] … where each menu goes.",
+    "notSupported": "Drag-and-drop and hot spot items appear on the real GED; write them as 'choice', 'multi' or 'dropdown' equivalents."
+  },
+  "subjects": {
+    "math": {
+      "name": "Mathematical Reasoning",
+      "minutes": 115,
+      "realLength": "about 46 questions",
+      "parts": ["Part 1: about 5 questions, no calculator", "Part 2: calculator (TI-30XS) allowed"],
+      "weights": { "Quantitative Problem Solving": 45, "Algebraic Problem Solving": 55 },
+      "contentAreas": {
+        "Rational numbers & number sense": 25,
+        "Measurement, geometry & data": 20,
+        "Expressions & equations": 30,
+        "Graphs & functions": 25
+      },
+      "itemMix": { "choice": 0.6, "number": 0.25, "multi": 0.05, "dropdown": 0.1 },
+      "patterns": [
+        "Order or compare fractions, decimals, percents and scientific notation",
+        "Multi-step word problem with unit rate, ratio or proportion (recipe, map scale, speed)",
+        "Percent change, discount, tax, tip, simple interest (I = prt)",
+        "Exponents, square roots, order of operations (part 1, no calculator)",
+        "Area and perimeter of composite figures; circumference and area of circles",
+        "Surface area and volume of prisms, cylinders, cones, pyramids, spheres (formula sheet given)",
+        "Pythagorean theorem in context (ladder, diagonal)",
+        "Mean, median, mode, range from a list, table or chart; effect of adding a value",
+        "Probability of simple and compound (independent) events; counting",
+        "Write or evaluate an expression or equation from words",
+        "Solve linear equations and inequalities; solve a system of two linear equations",
+        "Factor and solve quadratics; evaluate quadratic and other functions",
+        "Slope from two points, a table or a graph; equations of lines; parallel lines",
+        "Interpret slope and intercept in context; compare two linear functions given in different forms",
+        "Identify whether a table/graph/equation is a function; read key features (intercepts, max/min, increasing)"
+      ]
+    },
+    "rla": {
+      "name": "Reasoning Through Language Arts",
+      "minutes": 150,
+      "realLength": "about 46 questions plus a 45-minute extended response",
+      "weights": { "Reading for meaning": 70, "Language conventions (editing)": 20, "Identifying and creating arguments": 10 },
+      "passageMix": { "informational (science, social studies, workplace)": 75, "literary": 25 },
+      "passageLength": "400-900 words; workplace documents (memos, letters, policies) appear in nearly every form",
+      "itemMix": { "choice": 0.65, "dropdown": 0.25, "multi": 0.1 },
+      "patterns": [
+        "Main idea / central idea of a passage or paragraph",
+        "Supporting detail that best supports a given claim (evidence)",
+        "Inference about a character's motive or an author's purpose",
+        "Meaning of a word or phrase in context; tone and connotation",
+        "How a paragraph or sentence fits the passage's structure",
+        "Author's point of view and how it's conveyed",
+        "Compare two passages on the same topic (paired texts)",
+        "Distinguish supported claims from unsupported ones; identify faulty reasoning",
+        "Editing drop-down: subject-verb agreement, pronoun agreement and clarity",
+        "Editing drop-down: verb tense, homonyms (their/there/they're), apostrophes",
+        "Editing drop-down: run-ons, fragments, comma splices, modifier placement",
+        "Editing drop-down: transitions and logical sentence combining, parallel structure, capitalization"
+      ],
+      "essay": "Extended response: two passages argue opposite sides of an issue; the test-taker explains which is better supported, using evidence from both. Scored on 3 traits, 0-2 each."
+    },
+    "science": {
+      "name": "Science",
+      "minutes": 90,
+      "realLength": "about 34 questions",
+      "weights": { "Life Science": 40, "Physical Science": 40, "Earth and Space Science": 20 },
+      "focusThemes": ["Human health and living systems", "Energy and related systems"],
+      "practices": [
+        "Read and interpret tables, graphs and diagrams",
+        "Identify independent/dependent variables, controls, and a testable hypothesis",
+        "Evaluate whether data support a conclusion",
+        "Calculate mean, median, range, probability (e.g., Punnett squares) and simple rates",
+        "Apply formulas (density, speed, work) from given information",
+        "Reason from a scientific model or theory"
+      ],
+      "itemMix": { "choice": 0.7, "dropdown": 0.1, "number": 0.1, "multi": 0.1 },
+      "patterns": [
+        "Short experiment description, then: which variable is controlled / what's the hypothesis / which change improves the design",
+        "Data table or graph, then: trend, comparison, or prediction",
+        "Punnett square probability",
+        "Food web or energy pyramid: effect of removing or adding a species",
+        "Cells, body systems and homeostasis; disease and immunity",
+        "Evolution and natural selection reasoning",
+        "Chemical vs. physical change; conservation of mass; balancing reactions",
+        "Energy transformations; heat transfer; waves",
+        "Forces, motion, speed = distance/time; simple machines and work",
+        "Plate tectonics, rock cycle, weather and climate, Earth-Sun-Moon system"
+      ]
+    },
+    "social-studies": {
+      "name": "Social Studies",
+      "minutes": 70,
+      "realLength": "about 35 questions",
+      "weights": { "Civics and Government": 50, "U.S. History": 20, "Economics": 15, "Geography and the World": 15 },
+      "focusThemes": ["Development of modern liberties and democracy", "Dynamic responses in societal systems"],
+      "practices": [
+        "Read primary and secondary sources (founding documents, speeches, cartoons)",
+        "Identify point of view, bias, and fact vs. opinion",
+        "Interpret maps, charts, graphs and timelines",
+        "Cause and effect; compare and contrast",
+        "Apply a principle (e.g., checks and balances, supply and demand) to a new situation"
+      ],
+      "itemMix": { "choice": 0.75, "dropdown": 0.1, "multi": 0.1, "number": 0.05 },
+      "patterns": [
+        "Excerpt from the Constitution, Bill of Rights, Declaration, or a Supreme Court case, then: which principle or right",
+        "Scenario, then: which branch or level of government, or which check and balance",
+        "Political cartoon or speech, then: author's point of view or purpose",
+        "Supply and demand shift; opportunity cost; inflation and interest; fiscal vs. monetary policy",
+        "Graph or table of economic data, then: trend or conclusion",
+        "Map or population data, then: pattern and reason (migration, physical features)",
+        "Chronology and cause and effect in U.S. history (Revolution, Civil War, Reconstruction, industrialization, civil rights, Cold War)"
+      ]
+    }
+  }
+}

@@ -1,0 +1,325 @@
+{
+ "id": "written-science",
+ "kind": "written",
+ "subject": "science",
+ "title": "Science: Written Answers",
+ "description": "Explain-your-reasoning science questions: designing experiments, explaining phenomena and critiquing conclusions, the skills behind GED Science's short-answer style items.",
+ "provenance": "Prompts and scoring levels adapted from released NAEP constructed-response items (public domain); model answers written for this study app.",
+ "passages": {},
+ "questions": [
+  {
+   "id": "naep-5395",
+   "type": "written",
+   "topic": "Physical Science (experimental design)",
+   "skill": "Design experiment to test whether wave motion disperses oil",
+   "html": "<div><div><div class=\"naep-paragraph\">Oil is spilled onto the water from an oceangoing tanker. Investigators want to know whether wave motion will help disperse the oil. Design an experiment that they can carry out in a laboratory to find out whether wave motion will help disperse the oil. Describe the equipment they should use and the procedure they should follow.</div>  </div></div>",
+   "maxScore": 3,
+   "rubric": [
+    {
+     "points": 3,
+     "label": "Complete",
+     "description": "Outlines a suitable method AND includes a control."
+    },
+    {
+     "points": 2,
+     "label": "Essential",
+     "description": "Suitable method but no control."
+    },
+    {
+     "points": 1,
+     "label": "Partial",
+     "description": "Has parts of a correct experiment or the right equipment but incomplete methodology."
+    },
+    {
+     "points": 0,
+     "label": "Unsatisfactory",
+     "description": "No experiment or an inaccurate one."
+    }
+   ],
+   "keyPoints": [
+    "Equipment: two identical tanks of (salt) water, equal measured amounts of oil, a way to make waves (wave machine, paddle, fan), ruler/camera/timer",
+    "Put the same amount of oil in each tank",
+    "Make waves in one tank only; leave the other still as the control",
+    "Keep everything else the same: water type, temperature, volume, amount of oil, time",
+    "Measure how far the oil spreads or breaks up (area of slick, droplet size) at set times",
+    "Repeat trials; compare results: if oil disperses more in the wave tank, wave motion helps"
+   ],
+   "modelAnswer": "Equipment: two identical tanks filled with the same amount of seawater, a measuring cup, crude oil, a paddle or wave machine, a timer, and a ruler or camera with a grid under the tank.\nProcedure: Pour the same measured amount of oil onto the water in each tank. In tank A, use the wave machine to make steady waves. Leave tank B still as the control. Keep the temperature, water, amount of oil and time the same for both. Every 10 minutes for an hour, measure the area of the oil slick or count how many small droplets it has broken into. Repeat the experiment several times. If the oil in the wave tank spreads and breaks up much more than in the still tank, wave motion helps disperse the oil.",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 12 · 2005-12S13 #11",
+    "naepId": "K059901",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5390",
+   "type": "written",
+   "topic": "Physical Science",
+   "skill": "Cooking at high altitudes",
+   "html": "<div><div><div class=\"naep-paragraph\">You want to cook an egg in boiling water at the top of a mountain that is much higher than where you normally live. What, if anything, would you change in your normal cooking procedures in order to cook the egg to the same hardness?</div> <div class=\"naep-paragraph\">Explain why.</div> </div></div>",
+   "maxScore": 2,
+   "rubric": [
+    {
+     "points": 2,
+     "label": "Complete",
+     "description": "Says to cook the egg longer AND explains why (lower air pressure at altitude means water boils at a lower temperature)."
+    },
+    {
+     "points": 1,
+     "label": "Partial",
+     "description": "Correct change with no or a weak explanation, OR says to change the cooking time with a good explanation but doesn't say longer."
+    },
+    {
+     "points": 0,
+     "label": "Unsatisfactory",
+     "description": "Incorrect, with no correct statement about boiling point and pressure or altitude."
+    }
+   ],
+   "keyPoints": [
+    "Cook (boil) the egg longer",
+    "Air pressure is lower at high altitude",
+    "Lower pressure means water boils at a lower temperature (below 100 °C)",
+    "The boiling water is cooler, so it transfers heat to the egg more slowly",
+    "Turning up the stove doesn't help, because boiling water can't get hotter than its boiling point (or use a pressure cooker)"
+   ],
+   "modelAnswer": "I would boil the egg for a longer time. At the top of a high mountain the air pressure is lower, so water boils at a lower temperature, below 100 °C. Even though the water is boiling, it isn't as hot as boiling water at home, so it cooks the egg more slowly. Turning up the heat won't help, because boiling water can't get any hotter than its boiling point. A longer cooking time gives the same hardness.",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 12 · 2005-12S13 #6",
+    "naepId": "K059101",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5382",
+   "type": "written",
+   "topic": "Life Science",
+   "skill": "Describe body functions that prevent temperature from rising",
+   "html": "<div><div><div class=\"naep-paragraph\">When you exercise strenuously, your body produces excess heat. Describe what your body does to help prevent your temperature from rising excessively, and explain why the body's response is effective.</div> </div></div>",
+   "maxScore": 2,
+   "rubric": [
+    {
+     "points": 2,
+     "label": "Complete",
+     "description": "Names sweating and/or blood vessel dilation AND explains how it removes heat."
+    },
+    {
+     "points": 1,
+     "label": "Partial",
+     "description": "Names a mechanism but doesn't fully explain how it works."
+    },
+    {
+     "points": 0,
+     "label": "Unsatisfactory",
+     "description": "Little or no evidence of knowing a heat-loss mechanism."
+    }
+   ],
+   "keyPoints": [
+    "Sweating: sweat glands release water onto the skin",
+    "Evaporation of sweat absorbs heat from the skin, cooling the body (evaporative cooling)",
+    "Blood vessels near the skin widen (vasodilation), so more warm blood flows near the surface and releases heat to the air (skin looks flushed)",
+    "Faster breathing releases some heat",
+    "This is an example of homeostasis / negative feedback controlled by the brain (hypothalamus)"
+   ],
+   "modelAnswer": "The body sweats and widens the blood vessels near the skin. Sweat glands release water onto the skin, and when the sweat evaporates it absorbs heat energy from the body, which cools you down. At the same time, blood vessels near the skin's surface dilate (widen), so more warm blood flows close to the surface and its heat is released into the air. Both responses move excess heat out of the body and keep its temperature in a safe range (homeostasis).",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 12 · 2005-12S11 #13",
+    "naepId": "K048001",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5484",
+   "type": "written",
+   "topic": "Physical Science",
+   "skill": "Explain why lightning is seen before thunder is heard",
+   "html": "<div><div><div class=\"naep-paragraph\">Lightning and thunder happen at the same time, but you see the lightning before you hear the thunder. Explain why this is so.</div> </div></div>",
+   "maxScore": 2,
+   "rubric": [
+    {
+     "points": 2,
+     "label": "Complete",
+     "description": "Explains that light travels much faster than sound, so the light reaches your eyes before the sound reaches your ears."
+    },
+    {
+     "points": 1,
+     "label": "Partial",
+     "description": "Talks about speed but doesn't clearly say light is faster, or links them only generally."
+    },
+    {
+     "points": 0,
+     "label": "Unsatisfactory",
+     "description": "Doesn't relate the speeds of light and sound."
+    }
+   ],
+   "keyPoints": [
+    "Lightning and thunder are produced at the same moment",
+    "Light travels much faster (about 300,000 km per second) than sound (about 340 m per second in air)",
+    "Light reaches your eyes almost instantly; the sound takes longer to reach your ears",
+    "The farther away the storm, the longer the delay"
+   ],
+   "modelAnswer": "Light travels much faster than sound. Light moves at about 300,000 kilometers per second, while sound moves through air at only about 340 meters per second. The flash and the sound start at the same moment, but the light reaches your eyes almost instantly, while the sound takes several seconds to travel the same distance to your ears. (That's why you can estimate a storm's distance by counting the seconds between them.)",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 8 · 2005-8S13 #9",
+    "naepId": "K036301",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5489",
+   "type": "written",
+   "topic": "Life Science",
+   "skill": "State differences between plant and animal cells",
+   "html": "<div><div><div class=\"naep-paragraph\">Viet and Andrea were using a microscope to look at a slide of some cells. They looked at some interesting cells that Viet thought were plant cells. Andrea thought they looked more like animal cells. If you looked at these same cells, how could you tell whether they were plant cells or animal cells?</div> </div></div>",
+   "maxScore": 2,
+   "rubric": [
+    {
+     "points": 2,
+     "label": "Complete",
+     "description": "Gives one or more correct distinguishing features of plant vs. animal cells."
+    },
+    {
+     "points": 1,
+     "label": "Partial",
+     "description": "Feature not fully described (e.g., 'plant cells are green') or has inaccuracies."
+    },
+    {
+     "points": 0,
+     "label": "Unsatisfactory",
+     "description": "Incorrect features, or only a general statement like 'they look different.'"
+    }
+   ],
+   "keyPoints": [
+    "Plant cells have a rigid cell wall outside the cell membrane; animal cells have only a cell membrane",
+    "Plant cells often contain chloroplasts (green organelles for photosynthesis); animal cells do not",
+    "Plant cells usually have a large central vacuole",
+    "Plant cells tend to have a regular, boxy/rectangular shape; animal cells are rounder or irregular"
+   ],
+   "modelAnswer": "I would look for a cell wall and chloroplasts. Plant cells have a stiff cell wall outside the cell membrane, which gives them a regular, boxy shape, while animal cells have only a flexible membrane and are rounder or irregular. Plant cells also often contain green chloroplasts and a large central vacuole, which animal cells don't have. If the cells had walls and chloroplasts, they were plant cells.",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 8 · 2005-8S13 #14",
+    "naepId": "K036801",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-10210",
+   "type": "written",
+   "topic": "Physical Science",
+   "skill": "Critique a conclusion about chemical change based on observations",
+   "html": "<div><div><div class=\"naep-paragraph\">A class observes two demonstrations: water changing into steam and a piece of wood burning and producing smoke. A student concludes that both demonstrations must be examples of a chemical change because a gas is produced in each.</div><div class=\"naep-paragraph\">Is the student's conclusion accurate? Explain your answer, referring to both demonstrations.</div> </div></div>",
+   "maxScore": 2,
+   "rubric": [
+    {
+     "points": 2,
+     "label": "Complete",
+     "description": "Says the conclusion is NOT accurate and correctly explains both: steam is a physical change, and burning wood is a chemical change."
+    },
+    {
+     "points": 1,
+     "label": "Partial",
+     "description": "Says it's inaccurate (or doesn't address accuracy) and correctly explains only one of the two."
+    },
+    {
+     "points": 0,
+     "label": "Unsatisfactory",
+     "description": "Inadequate or incorrect."
+    }
+   ],
+   "keyPoints": [
+    "The conclusion is not accurate: producing a gas doesn't prove a chemical change",
+    "Water to steam is a physical change (change of state): it's still H2O, no new substance forms, and it's reversible by condensing",
+    "Burning wood is a chemical change (combustion): new substances form (carbon dioxide, water vapor, ash, smoke), and it can't be reversed",
+    "Evidence of chemical change: new substances, energy released as heat and light, irreversibility"
+   ],
+   "modelAnswer": "No, the conclusion is not accurate. Making a gas doesn't automatically mean a chemical change. When water turns into steam, it's still water (H2O), just in a different state. No new substance forms, and the steam can condense back into liquid water, so it's a physical change. Burning wood is a chemical change: the wood reacts with oxygen to form new substances like carbon dioxide, water vapor, smoke and ash, and gives off heat and light. You can't turn the ash and smoke back into wood.",
+   "source": {
+    "label": "NAEP 2009 Science, Grade 8 · 2009-8S10 #9",
+    "naepId": "K110901",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2009 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5404",
+   "type": "written",
+   "topic": "Earth and Space Science",
+   "skill": "Igneous to sedimentary rock",
+   "html": "<div><div><div class=\"naep-paragraph\">Magma flowing out of an erupting volcano cools and solidifies to form igneous rock. Explain how the newly formed igneous rock can be transformed into sedimentary rock.</div> </div></div>",
+   "maxScore": 2,
+   "rubric": [
+    {
+     "points": 2,
+     "label": "Complete",
+     "description": "Includes all three steps: weathering/erosion breaks the rock down; the sediment is transported and deposited; the sediment is compacted and cemented into rock."
+    },
+    {
+     "points": 1,
+     "label": "Partial",
+     "description": "Mentions one or two of the three steps."
+    },
+    {
+     "points": 0,
+     "label": "Unsatisfactory",
+     "description": "Incorrect, or none of the steps."
+    }
+   ],
+   "keyPoints": [
+    "Weathering breaks the igneous rock into smaller pieces (sediment) through water, ice, wind and chemical action",
+    "Erosion transports the sediment by rivers, wind or glaciers",
+    "Deposition: the sediment settles in layers, often in water (lakes, oceans)",
+    "Compaction: the weight of overlying layers squeezes the sediment",
+    "Cementation: dissolved minerals glue the grains together, forming sedimentary rock (lithification)"
+   ],
+   "modelAnswer": "First, weathering breaks the igneous rock down into small pieces (sediment) through rain, freezing and thawing, wind and chemical reactions. Next, erosion carries the sediment away (by rivers, wind or glaciers) and deposits it in layers, often at the bottom of a lake or ocean. Over a long time, more layers pile on top. Their weight compacts the sediment, and dissolved minerals cement the grains together, turning the sediment into sedimentary rock.",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 12 · 2005-12S14 #6",
+    "naepId": "K053001",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-8370",
+   "type": "written",
+   "topic": "Earth and Space Science",
+   "skill": "Explain alternative hypothesis about effect of emissions released into atmosphere",
+   "html": "<div><div><div class=\"naep-paragraph\">Emissions of greenhouse gases from automobiles and factories are often cited as a cause of global warming. Automobiles and factories also emit solid particles such as smoke and ash.</div><div class=\"naep-paragraph\">Explain how emissions of these solid particles could cause global <span>cooling</span>.</div> </div></div>",
+   "maxScore": 2,
+   "rubric": [
+    {
+     "points": 2,
+     "label": "Complete",
+     "description": "Explains that particles block (reflect or absorb) incoming sunlight AND so Earth's surface is heated less."
+    },
+    {
+     "points": 1,
+     "label": "Partial",
+     "description": "Says particles block incoming solar radiation, OR says less heat reaches Earth, but not both."
+    },
+    {
+     "points": 0,
+     "label": "Unsatisfactory",
+     "description": "Inadequate or incorrect."
+    }
+   ],
+   "keyPoints": [
+    "Solid particles (aerosols) such as smoke and ash stay in the atmosphere",
+    "They reflect, scatter or absorb incoming sunlight (solar radiation) before it reaches the ground",
+    "Less solar energy reaches Earth's surface, so the surface heats less and temperatures drop",
+    "Comparison: large volcanic eruptions have cooled global temperatures for a year or two"
+   ],
+   "modelAnswer": "Smoke and ash particles stay suspended in the atmosphere, where they reflect and scatter some incoming sunlight back into space, or absorb it high in the atmosphere. Because less solar radiation reaches Earth's surface, the ground and oceans are heated less, which could lower global temperatures. Large volcanic eruptions that throw ash into the atmosphere have caused this kind of temporary cooling.",
+   "source": {
+    "label": "NAEP 2009 Science, Grade 12 · 2009-12S9 #12",
+    "naepId": "K139101",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2009 Science Assessment."
+   }
+  }
+ ]
+}

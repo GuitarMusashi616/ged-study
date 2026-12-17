@@ -1,0 +1,284 @@
+{
+ "id": "written-math",
+ "kind": "written",
+ "subject": "math",
+ "title": "Math: Show-Your-Work Answers",
+ "description": "Constructed-response math in which you give an answer and justify it. Type your work. The AI grader checks your final answer against the key and your reasoning against the scoring guide.",
+ "provenance": "Prompts and scoring levels adapted from released NAEP constructed-response items (public domain); model answers written for this study app.",
+ "passages": {},
+ "questions": [
+  {
+   "id": "naep-7317",
+   "type": "written",
+   "topic": "Quantitative Problem Solving",
+   "skill": "Solve a problem involving depreciation value of a car (calculator available)",
+   "html": "<p>A car costs $20,000. It decreases in value at the rate of 20 percent each year, based on the value at the beginning of that year. At the end of how many years will the value of the car first be less than half the cost?</p><p>Give the number of years and justify your answer.</p>",
+   "maxScore": 3,
+   "rubric": [
+    {
+     "points": 3,
+     "label": "Correct",
+     "description": "4 years, with correct work or explanation (showing the yearly values $16,000, $12,800, $10,240, $8,192 is enough). 3.1 with correct work is also accepted."
+    },
+    {
+     "points": 2,
+     "label": "Partial (2)",
+     "description": "Correct number of years with no work, or partially correct work (e.g., shows understanding of multiplying by 0.8 each year)."
+    },
+    {
+     "points": 1,
+     "label": "Partial (1)",
+     "description": "Wrong number of years but the work shows a correct process."
+    },
+    {
+     "points": 0,
+     "label": "Incorrect",
+     "description": "Incorrect response."
+    }
+   ],
+   "keyPoints": [
+    "Answer: 4 years",
+    "Each year the value is multiplied by 0.80 (not reduced by a flat $4,000)",
+    "End of year 1: $16,000; year 2: $12,800; year 3: $10,240; year 4: $8,192",
+    "Half the cost is $10,000; $10,240 is still above it, $8,192 is the first value below it"
+   ],
+   "modelAnswer": "4 years.\nEach year the car keeps 80% of its value from the start of that year, so multiply by 0.8 each year:\nEnd of year 1: 20,000 × 0.8 = $16,000\nEnd of year 2: 16,000 × 0.8 = $12,800\nEnd of year 3: 12,800 × 0.8 = $10,240 (still more than half of $20,000, which is $10,000)\nEnd of year 4: 10,240 × 0.8 = $8,192, which is less than $10,000.\nSo the value first drops below half the cost at the end of year 4.",
+   "source": {
+    "label": "NAEP 2005 Mathematics, Grade 12 · 2005-12M12 #12",
+    "naepId": "M133801",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Mathematics Assessment."
+   }
+  },
+  {
+   "id": "naep-9824",
+   "type": "written",
+   "topic": "Algebraic Problem Solving",
+   "skill": "Find annual rate of population growth (calculator available)",
+   "html": "<p>The population <i>P</i> of a certain town is given by the equation <i>P</i> = 50,000(1 + <i>r</i>)<sup><i>t</i></sup>, where <i>r</i> is the annual rate of population increase and <i>t</i> is the number of years since 1990.</p><p>(a) What was the population in 1990?</p><p>(b) In 2001 the population was 100,000. What was the annual rate of population increase?</p>",
+   "maxScore": 2,
+   "rubric": [
+    {
+     "points": 2,
+     "label": "Correct",
+     "description": "Both parts correct: (a) 50,000; (b) about 6.5% (anything from 6% to 7%)."
+    },
+    {
+     "points": 1,
+     "label": "Partial",
+     "description": "Only one part correct."
+    },
+    {
+     "points": 0,
+     "label": "Incorrect",
+     "description": "Neither part correct."
+    }
+   ],
+   "keyPoints": [
+    "(a) In 1990, t = 0, and (1 + r)^0 = 1, so P = 50,000",
+    "(b) 2001 is t = 11, so 100,000 = 50,000(1 + r)^11",
+    "(1 + r)^11 = 2, so 1 + r = 2^(1/11) ≈ 1.065",
+    "r ≈ 0.065, or about 6.5% per year (6%–7% accepted)"
+   ],
+   "modelAnswer": "(a) In 1990, t = 0. Anything to the 0 power is 1, so P = 50,000 × 1 = 50,000.\n(b) 2001 is 11 years after 1990, so t = 11:\n100,000 = 50,000(1 + r)^11\n2 = (1 + r)^11\n1 + r = 2^(1/11) ≈ 1.065\nr ≈ 0.065, or about 6.5% per year.",
+   "source": {
+    "label": "NAEP 2009 Mathematics, Grade 12 · 2009-12M7 #3",
+    "naepId": "M1899E1",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2009 Mathematics Assessment."
+   }
+  },
+  {
+   "id": "naep-6742",
+   "type": "written",
+   "topic": "Quantitative Problem Solving",
+   "skill": "Determine a weight of a letter given mailing cost",
+   "html": "<p>The cost to mail a first-class letter is 33 cents for the first ounce. Each additional ounce costs 22 cents. (Fractions of an ounce are rounded up to the next whole ounce.)</p><p>What is a possible weight for a first-class letter that costs $1.21 to mail? Show your work.</p>",
+   "maxScore": 2,
+   "rubric": [
+    {
+     "points": 2,
+     "label": "Correct",
+     "description": "Any weight more than 4 ounces and up to 5 ounces, with correct work and the unit (ounces)."
+    },
+    {
+     "points": 1,
+     "label": "Partial",
+     "description": "Correct process with a computing error (including answering exactly 4 with everything else right), OR the correct answer without work or units."
+    },
+    {
+     "points": 0,
+     "label": "Incorrect",
+     "description": "Incorrect, including using 33¢ for each additional ounce."
+    }
+   ],
+   "keyPoints": [
+    "$1.21 − $0.33 for the first ounce = $0.88 left",
+    "$0.88 ÷ $0.22 = 4 additional ounces",
+    "1 + 4 = 5 billed ounces",
+    "Because fractions are rounded up, any actual weight greater than 4 oz and at most 5 oz works (e.g., 4.5 ounces or 5 ounces)",
+    "Include the unit: ounces"
+   ],
+   "modelAnswer": "121 − 33 = 88 cents for the additional ounces.\n88 ÷ 22 = 4 additional ounces.\nSo the letter is billed as 1 + 4 = 5 ounces. Because partial ounces are rounded up, any weight greater than 4 ounces and up to 5 ounces costs $1.21. A possible weight is 4.5 ounces (or 5 ounces).",
+   "source": {
+    "label": "NAEP 2005 Mathematics, Grade 12 · 2005-12M3 #9",
+    "naepId": "M095001",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Mathematics Assessment."
+   }
+  },
+  {
+   "id": "naep-10131",
+   "type": "written",
+   "topic": "Algebraic Problem Solving",
+   "skill": "Solve a system of linear equations",
+   "html": "<p>What is the solution to this system of equations?</p><p style=\"margin-left:1.5em\">3<i>x</i> − 2<i>y</i> = −7<br><i>x</i> + <i>y</i> = 11</p><p>Give <i>x</i> and <i>y</i>, and show how you found them.</p>",
+   "maxScore": 2,
+   "rubric": [
+    {
+     "points": 2,
+     "label": "Correct",
+     "description": "Both values correct: x = 3, y = 8."
+    },
+    {
+     "points": 1,
+     "label": "Partial",
+     "description": "One value correct."
+    },
+    {
+     "points": 0,
+     "label": "Incorrect",
+     "description": "Neither value correct."
+    }
+   ],
+   "keyPoints": [
+    "x = 3",
+    "y = 8",
+    "Method: substitution (y = 11 − x) or elimination (multiply the second equation by 2 and add)",
+    "Check: 3(3) − 2(8) = 9 − 16 = −7 ✓ and 3 + 8 = 11 ✓"
+   ],
+   "modelAnswer": "x = 3, y = 8.\nFrom the second equation, y = 11 − x. Substitute: 3x − 2(11 − x) = −7, so 3x − 22 + 2x = −7, which gives 5x = 15 and x = 3. Then y = 11 − 3 = 8.\nCheck: 3(3) − 2(8) = −7 ✓, and 3 + 8 = 11 ✓.",
+   "source": {
+    "label": "NAEP 2009 Mathematics, Grade 12 · 2009-12M2 #14",
+    "naepId": "M197001",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2009 Mathematics Assessment."
+   }
+  },
+  {
+   "id": "naep-7308",
+   "type": "written",
+   "topic": "Quantitative Problem Solving",
+   "skill": "Determine proportional enlargement of photograph (calculator available)",
+   "html": "<p>Roxanne plans to enlarge her photograph, which is 4 inches by 6 inches. Which of the following enlargements keeps the same proportions as the original photograph? Justify your answer.</p><ul><li>5 inches by 7 inches</li><li>5 inches by 7½ inches</li></ul>",
+   "maxScore": 1,
+   "rubric": [
+    {
+     "points": 1,
+     "label": "Correct",
+     "description": "Chooses 5 by 7½ with a valid justification (equal ratios or the same scale factor)."
+    },
+    {
+     "points": 0,
+     "label": "Incorrect",
+     "description": "Wrong choice, or no valid justification."
+    }
+   ],
+   "keyPoints": [
+    "Answer: 5 inches by 7½ inches",
+    "Original ratio 4:6 = 2:3 (width is 2/3 of length)",
+    "Set up 4/6 = 5/x, so 4x = 30 and x = 7.5",
+    "Scale factor 5/4 = 1.25 and 6 × 1.25 = 7.5",
+    "5 by 7 has ratio 5/7 ≈ 0.714, which isn't 4/6 ≈ 0.667; adding the same amount (1 inch) to each side doesn't keep proportions"
+   ],
+   "modelAnswer": "5 inches by 7½ inches.\nThe original has a width-to-length ratio of 4/6 = 2/3. For a 5-inch width: 4/6 = 5/x, so 4x = 30 and x = 7.5 inches. Equivalently, 5 ÷ 4 = 1.25 and 6 × 1.25 = 7.5. The 5-by-7 print has a ratio of 5/7 ≈ 0.71, not 0.67, so it would distort the picture. Adding 1 inch to each side doesn't keep the same proportions.",
+   "source": {
+    "label": "NAEP 2005 Mathematics, Grade 12 · 2005-12M12 #3",
+    "naepId": "M134601",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Mathematics Assessment."
+   }
+  },
+  {
+   "id": "naep-6526",
+   "type": "written",
+   "topic": "Quantitative Problem Solving (statistics)",
+   "skill": "Compare Mean and Median",
+   "html": "<p>The table shows the daily attendance at two movie theaters for 5 days, with the mean (average) and the median attendance.</p><table><thead><tr><th>Attendance</th><th>Theater A</th><th>Theater B</th></tr></thead><tbody><tr><td>Day 1</td><td>100</td><td>72</td></tr><tr><td>Day 2</td><td>87</td><td>97</td></tr><tr><td>Day 3</td><td>90</td><td>70</td></tr><tr><td>Day 4</td><td>10</td><td>71</td></tr><tr><td>Day 5</td><td>91</td><td>100</td></tr><tr><td><b>Mean</b></td><td>75.6</td><td>82</td></tr><tr><td><b>Median</b></td><td>90</td><td>72</td></tr></tbody></table><p>(a) Which statistic, the mean or the median, would you use to describe the typical daily attendance at Theater A? Justify your answer.</p><p>(b) Which statistic, the mean or the median, would you use to describe the typical daily attendance at Theater B? Justify your answer.</p>",
+   "maxScore": 4,
+   "rubric": [
+    {
+     "points": 4,
+     "label": "Extended",
+     "description": "Median for A and mean for B, with a complete explanation for each."
+    },
+    {
+     "points": 3,
+     "label": "Satisfactory",
+     "description": "Right statistic for both theaters, complete explanation for one."
+    },
+    {
+     "points": 2,
+     "label": "Partial",
+     "description": "Right choices with weak or no explanations, OR the right choice and explanation for just one theater."
+    },
+    {
+     "points": 1,
+     "label": "Minimal",
+     "description": "Only one correct choice, with no or an incomplete explanation."
+    },
+    {
+     "points": 0,
+     "label": "Incorrect",
+     "description": "Incorrect."
+    }
+   ],
+   "keyPoints": [
+    "(a) Theater A: use the median (90)",
+    "Day 4 (10 people) is an outlier that drags the mean down to 75.6, below every other day's attendance; the median isn't affected by it",
+    "(b) Theater B: use the mean (82)",
+    "Theater B's data falls into two clusters (about 70–72 and 97–100); the median (72) only represents the low cluster, while the mean better reflects the center of all five days"
+   ],
+   "modelAnswer": "(a) Median (90). Day 4's attendance of 10 is an outlier, far lower than the other days (87–100). It pulls Theater A's mean down to 75.6, which is lower than every other day, so the mean doesn't describe a typical day. The median ignores the extreme value and is close to most days.\n(b) Mean (82). Theater B has no single outlier. Its days fall into two groups, around 70–72 and around 97–100. The median of 72 only reflects the low group, while the mean of 82 takes all five days into account and better describes the center of the data.",
+   "source": {
+    "label": "NAEP 1996 Mathematics, Grade 12 · 1996-12M12 #10",
+    "naepId": "M070601",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 1996 Mathematics Assessment."
+   }
+  },
+  {
+   "id": "naep-9833",
+   "type": "written",
+   "topic": "Quantitative Problem Solving (probability)",
+   "skill": "Calculate probability of independent events (calculator available)",
+   "html": "<p>Bob is going on a trip. He will take a taxi, a flight, and then a train. Bob chose three companies based on their claims:</p><ul><li>Tom's Taxi Service claims it is on time 95 percent of the time.</li><li>Friendly Flyer Airlines claims it is on time 93 percent of the time.</li><li>Rapid Railways claims it is on time 98 percent of the time.</li></ul><p>Based on these claims, what is the approximate probability that all three parts of Bob's trip will be on time, assuming the three probabilities are independent? Show your work.</p>",
+   "maxScore": 1,
+   "rubric": [
+    {
+     "points": 1,
+     "label": "Correct",
+     "description": "About 0.87 (87%); anything from 0.86 to 0.87 is accepted."
+    },
+    {
+     "points": 0,
+     "label": "Incorrect",
+     "description": "Incorrect response."
+    }
+   ],
+   "keyPoints": [
+    "For independent events, multiply the probabilities",
+    "0.95 × 0.93 × 0.98 ≈ 0.866",
+    "Answer: about 0.87, or 87%",
+    "Common errors: averaging the percents (95.3%) or adding them"
+   ],
+   "modelAnswer": "Independent events all happening means multiplying their probabilities:\n0.95 × 0.93 × 0.98 = 0.8658…\nThe probability that all three parts are on time is about 0.87, or 87%.",
+   "source": {
+    "label": "NAEP 2009 Mathematics, Grade 12 · 2009-12M7 #12",
+    "naepId": "M188301",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2009 Mathematics Assessment."
+   }
+  }
+ ]
+}

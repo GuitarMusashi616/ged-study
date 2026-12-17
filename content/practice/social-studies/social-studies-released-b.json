@@ -1,0 +1,782 @@
+{
+ "id": "social-studies-released-b",
+ "kind": "practice",
+ "subject": "social-studies",
+ "title": "Social Studies · Released Questions B",
+ "description": "Real questions released from the National Assessment of Educational Progress (NAEP), chosen to match the GED content blueprint. Answer keys are the official NAEP keys.",
+ "timeMinutes": 70,
+ "provenance": "Released NAEP items (public domain). Explanations written for this study app.",
+ "passages": {},
+ "questions": [
+  {
+   "id": "naep-5708",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Understands meaning of federalism",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Question is about federalism.<div class=\"naep-prose1\"></div></div><div class=\"naep-paragraph\">Federalism: A way of organizing a nation so that two or more levels of government have authority over the same land and people.</div><div class=\"naep-paragraph\">Which fact about American government reflects the above definition of federalism?</div></div></div>",
+   "choices": [
+    "<span><span>Power is divided among legislative, executive, and judicial branches.</span></span>",
+    "<span><span>Private organizations in the United States do much of the work that is performed by local governments in other countries.</span></span>",
+    "<span><span>Citizens in the United States are subject to both state and federal laws.</span></span>",
+    "<span><span>Citizens in the United States have a right to protection from intrusion into their private affairs.</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "Federalism means two levels of government (national and state) govern the same people at once. Every American must obey both state laws and federal laws. Choice A describes separation of powers, a different principle.",
+   "source": {
+    "label": "NAEP 2006 Civics, Grade 12 · 2006-12C5 #7",
+    "naepId": "P041707",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5709",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Knows national law overrides state",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Question is about federalism.<div class=\"naep-prose1\"></div></div><div class=\"naep-paragraph\">In the United States, what occurs when state and national laws are in conflict?</div></div></div>",
+   "choices": [
+    "<span><span>The state law is enforced.</span></span>",
+    "<span><span>The national law is enforced.</span></span>",
+    "<span><span>The state decides which law to enforce.</span></span>",
+    "<span><span>The public holds a referendum to decide which law should be enforced.</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "The Supremacy Clause (Article VI) makes the Constitution and valid federal laws \"the supreme Law of the Land.\" When a state law truly conflicts with a valid national law, the national law wins.",
+   "source": {
+    "label": "NAEP 2006 Civics, Grade 12 · 2006-12C5 #8",
+    "naepId": "P041708",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5733",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Knows parties not always unified",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the newspaper article below.<div class=\"naep-blockq\"><table><tr><td><div class=\"naep-paragraph\">MICHIGAN WELFARE PLAN DRAWS UNLIKELY SUPPORT</div></td></tr><tr><td><div class=\"naep-paragraph\">Michigan governor John Engler is pursuing changes in welfare policy that are pleasing the Clinton administration more than his Republican allies on Capitol Hill.</div></td></tr><tr><td><div class=\"naep-paragraph\">The Democrats' unlikely and somewhat unwilling hero announced an ambitious pilot project . . . that seeks to cut welfare costs by providing generous social services so that poor people can go to work. Democrats call his plan enlightened. Republicans have been caught off guard.</div></td></tr><tr><td><div class=\"naep-paragraph\">Senator Daniel Patrick Moynihan, Democrat of New York, . . . praised Mr. Engler for breaking with congressional Republicans by using child care and transportation subsidies and fashioning a more active role for social workers in an effort to turn welfare recipients into workers.</div><div>—<strong>The New York Times, January 22, 1996</strong></div></td></tr></table></div></div><div class=\"naep-paragraph\">What does the article show about American politics?</div></div></div>",
+   "choices": [
+    "<span><span>There is wide support for continuing welfare services in their current form.</span></span>",
+    "<span><span>The number of people receiving welfare services has increased markedly over recent years.</span></span>",
+    "<span><span>Political parties are not ideologically unified, and people within parties may differ over issues like welfare reform.</span></span>",
+    "<span><span>Democrats are thought to be more liberal than Republicans, but they are in fact more likely to champion the elimination of welfare services.</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "A Republican governor's welfare plan won praise from Democrats and surprised his own party in Congress. Parties are coalitions, and members of the same party can disagree on specific policies. The article contradicts D: the Democrats praised a plan to expand services, not eliminate them.",
+   "source": {
+    "label": "NAEP 2006 Civics, Grade 12 · 2006-12C7 #8",
+    "naepId": "P041908",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5711",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Understands political party graph",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">Question is about the graph below.<div class=\"naep-prose1\"><div class=\"naep-paragraph\"><img alt=\"Chart indicating percentage of political party identification (Democrat(D), Republican (R), or Independent(I)) from 1940 to 1994. 1940=42D,38R,20I;  1950=45D,33R,22I;1960=47D,  30R,23I;1964=53D,25R,22I; 1968=46D,27R,27I;1972=43D,  28R,29I;1974=44D,24R,33I,  1976=47D,23R,30I;1978=48D,  23R,29I;1980=46D,24R,30I;1982=45D,26R,29I;1984=40D,31R,  29I;1986=40D,30R,30I;1988=  42D,30R,28I;1990=39D,31R,30I;  1992=38D,29R,33I;1994=34D,  29R,37I\" src=\"/assets/naep/cd18988d4d43fdf9.jpg\" height=\"236\" width=\"586\"></div></div></div><div class=\"naep-paragraph\">In which year did the two main political parties attract the largest total percentage of all adult Americans?</div></div></div>",
+   "choices": [
+    "<span><span>1940</span></span>",
+    "<span><span>1950</span></span>",
+    "<span><span>1982</span></span>",
+    "<span><span>1992</span></span>"
+   ],
+   "answer": 0,
+   "explanation": "Add the Democratic and Republican shares for each year. 1940: 42 + 38 = 80%. 1950: 45 + 33 = 78%. 1982: 45 + 26 = 71%. 1992: 38 + 29 = 67%. The two parties together drew the largest share in 1940, when independents were only 20%.",
+   "source": {
+    "label": "NAEP 2006 Civics, Grade 12 · 2006-12C5 #10",
+    "naepId": "P041710",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5713",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Understands central conflict in democracy",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">Question is about the following situation.<div class=\"naep-paragraph\"><div class=\"naep-paragraph\">     Members of a community have been arguing about the subject matter taught in the local high school. This argument has led both sides to demonstrate outside city council meetings. Also, one group staged a sit-in at the local board of education. Below are quotes from two citizens who have different opinions about these protests.</div><div class=\"naep-paragraph\">      Patrick: \"Government's most important job is to maintain order and protect public safety. How can elected officials ever do their work if people are criticizing them all the time?\"</div><div class=\"naep-paragraph\">     Elena: \"I think it's important that people let their opinions be known. Protests are okay as long as they are not violent.\"</div></div></div><div class=\"naep-paragraph\">The argument between Patrick and Elena shows a debate common in American politics. This debate best reflects the conflict between</div></div></div>",
+   "choices": [
+    "<span><span>the need to maintain order and the rights of individuals</span></span>",
+    "<span><span>the will of the majority and the rights of the minority</span></span>",
+    "<span><span>representative government and direct participatory democracy</span></span>",
+    "<span><span>parental rights and governmental control of education</span></span>"
+   ],
+   "answer": 0,
+   "explanation": "Patrick stresses order and public safety. Elena defends people's right to protest and speak out. That is the classic tension between keeping order and protecting individual rights such as free speech and assembly. Nothing in their argument is about majority versus minority (B).",
+   "source": {
+    "label": "NAEP 2006 Civics, Grade 12 · 2006-12C5 #12",
+    "naepId": "P041712",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5715",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Understands Burns argument re:Const. Gov't",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Question is based on the quotation below.<div class=\"naep-blockq\">We have a constitutional system that so fragments and divides power that it's impossible to give this country effective, long-run leadership . . . . The system has led to an inability to plan and get on top of problems ahead of time. Even at best, this country has always been twenty to sixty years behind other industrial democracies in dealing with tough problems.<div>—James MacGregor Burns, 1988</div></div></div><div class=\"naep-paragraph\">Which aspect of United States government might Burns cite to support his argument?</div></div></div>",
+   "choices": [
+    "<span><span><span>The use of the electoral college in pr</span>esidential elections</span></span>",
+    "<span><span>The President's power as commander in chief</span></span>",
+    "<span><span>The division of policy-making power among national, state, and local governments</span></span>",
+    "<span><span>The role of political parties in congressional decision making</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "Burns blames a system that \"fragments and divides power.\" Splitting policy-making among national, state and local governments (federalism) is a major source of that fragmentation. Party roles (D) and the electoral college (A) do not divide power among levels of government.",
+   "source": {
+    "label": "NAEP 2006 Civics, Grade 12 · 2006-12C5 #14",
+    "naepId": "P041714",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5716",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Understands parliamentary system of government",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Question is based on the quotation below.<div class=\"naep-blockq\">We have a constitutional system that so fragments and divides power that it's impossible to give this country effective, long-run leadership . . . . The system has led to an inability to plan and get on top of problems ahead of time. Even at best, this country has always been twenty to sixty years behind other industrial democracies in dealing with tough problems.<div>—James MacGregor Burns, 1988</div></div></div><div class=\"naep-paragraph\">Parliamentary systems might not show the same fragmentation that Burns finds in the American system because in parliamentary systems</div></div></div>",
+   "choices": [
+    "<span><span>more real power is given to local governments</span></span>",
+    "<span><span>power is not divided among three branches of government</span></span>",
+    "<span><span>governments do not try to play an active role in the economy</span></span>",
+    "<span><span>political parties do not differ over important issues</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "In a parliamentary system the prime minister and cabinet come from the majority in the legislature, so lawmaking and executive power are joined rather than split among three separate branches. That makes it easier for a governing party to act.",
+   "source": {
+    "label": "NAEP 2006 Civics, Grade 12 · 2006-12C5 #15",
+    "naepId": "P041715",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5717",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Understands government spending graph",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\"><img alt=\"Line graph showing Federal, State, and Local government spending as a percentage of Gross Domestic Product from 1934 to 1994. Federal spending starts at about 10 percent in 1934, goes to 45 percent in 1945, drops to 12 percent in 1948, and then rises slowly to about 22 percent in 1994. State spending starts at 4 percent in 1934, drops to 2 percent in 1945, rises to 5 percent in 1950, and then rises slightly to about 9 percent in 1994. Local spending starts at about 7 percent in 1934, drops to about 2 percent in 1940, rises to 5 percent in 1950, and stays fairly steady at about 7 percent in 1994.\" src=\"/assets/naep/068bac571104d1eb.jpg\" height=\"444\" width=\"452\"></div><div class=\"naep-paragraph\">The graph above best supports which conclusion?</div></div></div>",
+   "choices": [
+    "<span><span>State governments increased spending at a higher rate than local or federal government.</span></span>",
+    "<span><span>The Great Depression of the 1930's saw the greatest increase in federal government spending.</span></span>",
+    "<span><span>State and local governments decreased their spending in the 1960's.</span></span>",
+    "<span><span>Since 1950, all levels of government have increased their spending.</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "After 1950 the federal, state and local lines all trend upward (federal to about 22%, state to about 9%, local to about 7% of GDP). The biggest federal jump came in World War II (1945), not the Depression (B), so B is wrong.",
+   "source": {
+    "label": "NAEP 2006 Civics, Grade 12 · 2006-12C5 #16",
+    "naepId": "P041716",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5718",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Understands Little Rock situation",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">Question is based on the passage below.<div class=\"naep-paragraph\"><div class=\"naep-paragraph\">     On May 17, 1954, in Brown v. Board of Education, the Supreme Court ruled that laws mandating racially segregated public school systems were unconstitutional. The Supreme Court later argued that federal courts should take steps to bring about the integration of segregated school systems \"with all deliberate speed.\"</div><div class=\"naep-paragraph\">     In 1957, Governor Orval Faubus of Arkansas called on the National Guard to turn away nine African American students as they attempted to enter Central High School in Little Rock. President Eisenhower, who did not support the Brown decision, called out federal troops to protect the rights of the African American students to attend the school.</div></div></div><div class=\"naep-paragraph\">The events at Central High School in Little Rock showed that</div></div></div>",
+   "choices": [
+    "<span><span>people at all levels of government supported the goal of school integration</span></span>",
+    "<span><span>the public supported the Supreme Court decision in the <strong>Brown</strong> case</span></span>",
+    "<span><span>states do not attempt to resist Supreme Court decisions</span></span>",
+    "<span><span>the Supreme Court decision by itself did not do away with segregation</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "Even after the Supreme Court ruled in 1954, a governor used the National Guard to keep Black students out in 1957. The ruling alone did not end segregation; it took federal enforcement. A, B and C all contradict the events described.",
+   "source": {
+    "label": "NAEP 2006 Civics, Grade 12 · 2006-12C5 #17",
+    "naepId": "P041717",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5719",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Why president called in troops in Little Rock",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Question is based on the passage below.<div class=\"naep-paragraph\"><div class=\"naep-paragraph\">     On May 17, 1954, in Brown v. Board of Education, the Supreme Court ruled that laws mandating racially segregated public school systems were unconstitutional. The Supreme Court later argued that federal courts should take steps to bring about the integration of segregated school systems \"with all deliberate speed.\"</div><div class=\"naep-paragraph\">     In 1957, Governor Orval Faubus of Arkansas called on the National Guard to turn away nine African American students as they attempted to enter Central High School in Little Rock. President Eisenhower, who did not support the Brown decision, called out federal troops to protect the rights of the African American students to attend the school.</div></div></div><div class=\"naep-paragraph\">President Eisenhower called out federal troops because he</div></div></div>",
+   "choices": [
+    "<span><span>had a long career in the military</span></span>",
+    "<span><span>believed that the governor needed his assistance</span></span>",
+    "<span><span>was required by the Constitution to enforce the rule of law</span></span>",
+    "<span><span>wanted to show that the federal government would protect the rights of protesters</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "The passage notes Eisenhower did not personally support Brown, yet he sent troops anyway. His duty under the Constitution is to \"take care that the laws be faithfully executed,\" including federal court orders, so he enforced the rule of law.",
+   "source": {
+    "label": "NAEP 2006 Civics, Grade 12 · 2006-12C5 #18",
+    "naepId": "P041718",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5720",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Understands state/federal conflict at Little Rock",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Question is based on the passage below.<div class=\"naep-paragraph\"><div class=\"naep-paragraph\">     On May 17, 1954, in Brown v. Board of Education, the Supreme Court ruled that laws mandating racially segregated public school systems were unconstitutional. The Supreme Court later argued that federal courts should take steps to bring about the integration of segregated school systems \"with all deliberate speed.\"</div><div class=\"naep-paragraph\">     In 1957, Governor Orval Faubus of Arkansas called on the National Guard to turn away nine African American students as they attempted to enter Central High School in Little Rock. President Eisenhower, who did not support the Brown decision, called out federal troops to protect the rights of the African American students to attend the school.</div></div></div><div class=\"naep-paragraph\">The events described in the passage suggest that early attempts at school integration</div></div></div>",
+   "choices": [
+    "<span><span>led to a power struggle between state governments and the federal government</span></span>",
+    "<span><span>were opposed by many in the South but were widely popular in other parts of the country</span></span>",
+    "<span><span>proceeded without incident after the Little Rock standoff</span></span>",
+    "<span><span>were supported by elected officials but opposed by the courts</span></span>"
+   ],
+   "answer": 0,
+   "explanation": "A state governor used state troops to block a federal court ruling, and the President answered with federal troops. That is a direct contest of power between state and federal government.",
+   "source": {
+    "label": "NAEP 2006 Civics, Grade 12 · 2006-12C5 #19",
+    "naepId": "P041719",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5728",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Understands difference in 2 Martin Luther King quotes",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\"><table><tr><td><div class=\"naep-blockq\">\"We need an intensified voter registration drive, a determined effort to integrate the public schools, lunch counters, public parks, theaters, etc.\" <div>— Martin Luther King, Jr., 1961</div></div></td></tr></table><table><tr><td><div class=\"naep-blockq\">\"These legislative and judicial victories did very little to improve the lot of millions of Negroes in the teeming ghettos of the North.... The issues which we confront are the hard core economic issues.\"<div>— Martin Luther King, Jr., 1966</div></div></td></tr></table></div><div class=\"naep-paragraph\">In what fundamental way do the two quotes above show different understandings of the rights of citizens?</div></div></div>",
+   "choices": [
+    "<span><span>In the first quote, rights are assumed to belong to individuals; in the second quote rights are assigned to groups.</span></span>",
+    "<span><span>The first quote focuses on political and legal rights; the second quote focuses on economic rights and opportunities.</span></span>",
+    "<span><span>The first quote focuses on the rights of people in rural areas; the second quote focuses on the rights of people in cities.</span></span>",
+    "<span><span>The first quote defines rights as belonging to all humans; the second quote defines rights as belonging only to citizens.</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "In 1961 King focuses on voting and integrating public places, which are political and legal rights. By 1966 he says those legal victories did little for people in Northern ghettos and turns to \"hard core economic issues\" such as jobs and income.",
+   "source": {
+    "label": "NAEP 2006 Civics, Grade 12 · 2006-12C7 #3",
+    "naepId": "P041903",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5729",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Understands president's role in foreign policy",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">In the area of United States foreign policy, Congress shares power with the</div></div></div>",
+   "choices": [
+    "<span><span>President</span></span>",
+    "<span><span>Supreme Court</span></span>",
+    "<span><span>state governments</span></span>",
+    "<span><span>United Nations</span></span>"
+   ],
+   "answer": 0,
+   "explanation": "The Constitution splits foreign-policy power. The President negotiates treaties, appoints ambassadors and commands the military, while Congress declares war, funds the military, regulates foreign trade, and the Senate approves treaties. States (C) cannot conduct foreign policy.",
+   "source": {
+    "label": "NAEP 2006 Civics, Grade 12 · 2006-12C7 #4",
+    "naepId": "P041904",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5734",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Knows strength of federalism",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the newspaper article below.<div class=\"naep-blockq\"><table><tr><td><div class=\"naep-paragraph\">MICHIGAN WELFARE PLAN DRAWS UNLIKELY SUPPORT</div></td></tr><tr><td><div class=\"naep-paragraph\">Michigan governor John Engler is pursuing changes in welfare policy that are pleasing the Clinton administration more than his Republican allies on Capitol Hill.</div></td></tr><tr><td><div class=\"naep-paragraph\">The Democrats' unlikely and somewhat unwilling hero announced an ambitious pilot project . . . that seeks to cut welfare costs by providing generous social services so that poor people can go to work. Democrats call his plan enlightened. Republicans have been caught off guard.</div></td></tr><tr><td><div class=\"naep-paragraph\">Senator Daniel Patrick Moynihan, Democrat of New York, . . . praised Mr. Engler for breaking with congressional Republicans by using child care and transportation subsidies and fashioning a more active role for social workers in an effort to turn welfare recipients into workers.</div><div>—<strong>The New York Times, January 22, 1996</strong></div></td></tr></table></div></div><div class=\"naep-paragraph\">In what way does the article show one of the strengths of federalism?</div></div></div>",
+   "choices": [
+    "<span><span>People will receive the same level of income support no matter where they live.</span></span>",
+    "<span><span>States may serve as sites for experimentation with new public policies.</span></span>",
+    "<span><span>The national government can force other states to follow Governor Engler's lead.</span></span>",
+    "<span><span>The federal government may prevent Michigan from treating its citizens unfairly.</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "Because states have their own powers, one state can try a new policy, like Michigan's welfare-to-work plan, without changing the whole country. Others can then copy what works. Justice Brandeis called states \"laboratories of democracy.\"",
+   "source": {
+    "label": "NAEP 2006 Civics, Grade 12 · 2006-12C7 #9",
+    "naepId": "P041909",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5739",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Understands Horace Mann quote",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the following passage from the 1848 report of Horace Mann, secretary to the Massachusetts Board of Education.<div class=\"naep-paragraph\">     According to the European theory, men are divided into classes—some to toil and earn, others to seize and enjoy. According to the Massachusetts theory, all are to have an equal chance for earning. Vast and overshadowing private fortunes are among the greatest dangers to which the happiness of the people in a republic can be subjected.</div><div class=\"naep-paragraph\">     The main idea set forth in the creeds of some political reformers, or revolutionizers, is, that some people are poor <span>because</span> others are rich. This idea supposes a fixed amount of property in the community, which, by fraud or force, or arbitrary law, is unequally divided among men. But education creates or develops new treasures, treasures not before possessed or dreamed of by anyone.</div></div><div class=\"naep-paragraph\">The passage implies that poor people will improve their lives through</div></div></div>",
+   "choices": [
+    "<span><span>violent revolution</span></span>",
+    "<span><span>nonviolent resistance</span></span>",
+    "<span><span>studying and learning</span></span>",
+    "<span><span>union organization</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "Mann rejects the idea that the poor are poor because the rich took a fixed amount of property. He says \"education creates or develops new treasures.\" So he expects the poor to rise through learning, not revolution or union action.",
+   "source": {
+    "label": "NAEP 2006 Civics, Grade 12 · 2006-12C7 #14",
+    "naepId": "P041914",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5740",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Understands role of public education",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the following passage from the 1848 report of Horace Mann, secretary to the Massachusetts Board of Education.<div class=\"naep-paragraph\">     According to the European theory, men are divided into classes—some to toil and earn, others to seize and enjoy. According to the Massachusetts theory, all are to have an equal chance for earning. Vast and overshadowing private fortunes are among the greatest dangers to which the happiness of the people in a republic can be subjected.</div><div class=\"naep-paragraph\">     The main idea set forth in the creeds of some political reformers, or revolutionizers, is, that some people are poor <span>because</span> others are rich. This idea supposes a fixed amount of property in the community, which, by fraud or force, or arbitrary law, is unequally divided among men. But education creates or develops new treasures, treasures not before possessed or dreamed of by anyone.</div></div><div class=\"naep-paragraph\">Mann suggests that universal public education can prevent the</div></div></div>",
+   "choices": [
+    "<span><span>accumulation of private wealth</span></span>",
+    "<span><span>formation of a rigid and permanent class system</span></span>",
+    "<span><span>need for public charity</span></span>",
+    "<span><span>formation of stable republican government</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "Mann contrasts the \"European theory,\" where classes are fixed, with the \"Massachusetts theory\" that \"all are to have an equal chance.\" Public education gives everyone that chance, so it prevents a permanent class system. He does not oppose private wealth itself (A).",
+   "source": {
+    "label": "NAEP 2006 Civics, Grade 12 · 2006-12C7 #15",
+    "naepId": "P041915",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5741",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Understands welfare chart",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\"><img alt=\"Line graph showing the trend and disparity between the poverty line and the average yearly Aid to Families with Dependent Children (AFDC) Benefit from 1960 to 1990. Poverty line rises from $3,000 in 1960 to $14,000 in 1992; AFDC Benefit starts at just over $1,000 in 1960 and goes to about $4,000 in 1992.\" src=\"/assets/naep/1290d8feb7689cee.jpg\" height=\"552\" width=\"546\"></div><div class=\"naep-paragraph\">Which of the following statements is supported by the data presented in the graph above?</div></div></div>",
+   "choices": [
+    "<span><span>In current dollars the poverty line has decreased substantially in the thirty years following 1960.</span></span>",
+    "<span><span>The average yearly AFDC benefits increased substantially during the Bush presidency, 1989-1992.</span></span>",
+    "<span><span>In current dollars the average AFDC benefit remained constant over the period covered by the graph.</span></span>",
+    "<span><span>Since about 1980, the average annual benefit of a family receiving AFDC has declined relative to the poverty line.</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "In the 1980s the poverty line kept rising steeply while the average AFDC benefit stayed nearly flat, so the gap between them widened. Benefits fell relative to the poverty line. The poverty line rose rather than fell (A), and the benefit did not stay constant over the full period (C).",
+   "source": {
+    "label": "NAEP 2006 Civics, Grade 12 · 2006-12C7 #16",
+    "naepId": "P041916",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5743",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Understands 1st Amendment Protection",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the poster below, which was produced by a government agency during the Second World War.<div class=\"naep-prose1\"><div class=\"naep-paragraph\"><img alt=\"Poster captioned Save Freedom of Worship. Buy War Bonds. Poster image: Men and women praying under the words Each according to the dictates of his own conscience. \" src=\"/assets/naep/eaa7e5980bfbcada.jpg\" height=\"590\" width=\"383\"></div></div></div><div class=\"naep-paragraph\">The freedom that is the subject of the poster is protected by the</div></div></div>",
+   "choices": [
+    "<span><span>Declaration of Independence</span></span>",
+    "<span><span>Preamble to the Constitution</span></span>",
+    "<span><span>First Amendment to the Constitution</span></span>",
+    "<span><span>Gettysburg Address</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "Freedom of worship is freedom of religion, which the First Amendment protects (\"Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof\"). The Declaration of Independence and the Preamble do not create legal protections for specific rights.",
+   "source": {
+    "label": "NAEP 2006 Civics, Grade 12 · 2006-12C7 #18",
+    "naepId": "P041918",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-7796",
+   "type": "choice",
+   "topic": "U.S. History",
+   "skill": "Hamilton's Criticism of Articles",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\"><div class=\"naep-paragraph\">\"We may indeed be said to have reached almost the last stage of national humiliation. Do we owe debts to foreigners, and to our own citizens, contracted in a time of peril? These remain without any proper provision for their repayment. Have we valuable territories in the possession of a foreign power, which ought long since to have been surrendered? Are we in a condition to repel aggression? We have neither troops, nor treasury, nor government.\"</div><div class=\"naep-paragraph\">— A criticism of the Articles of Confederation made by Alexander Hamilton in 1787</div></div><div class=\"naep-paragraph\">Hamilton said that \"We have neither troops, nor treasury, nor govern- ment\" in part because the Articles of Confederation did not give the</div></div></div>",
+   "choices": [
+    "<span><span>central government the power to protect the rights of slaveholders</span></span>",
+    "<span><span>central government the power to tax</span></span>",
+    "<span><span>states the power to make treaties with other countries</span></span>",
+    "<span><span>states the power to raise troops for war</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "Under the Articles of Confederation, Congress could only ask the states for money and could not tax. Without revenue it could not repay war debts, keep an army (\"neither troops, nor treasury\") or enforce its decisions. Fixing that was a main goal of the Constitution.",
+   "source": {
+    "label": "NAEP 2006 U.S. History, Grade 12 · 2006-12H8 #3",
+    "naepId": "H051501",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 U.S. History Assessment."
+   }
+  },
+  {
+   "id": "naep-7798",
+   "type": "choice",
+   "topic": "U.S. History",
+   "skill": "Lincoln Douglas Main Issue",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\">What was the main issue in the debates between Abraham Lincoln and Stephen A. Douglas in 1858?</div></div></div>",
+   "choices": [
+    "<span><span>Is slavery morally wrong?</span></span>",
+    "<span><span>Should slavery be allowed to expand to new territories?</span></span>",
+    "<span><span>Do Southern states have the constitutional right to leave the Union?</span></span>",
+    "<span><span>Are free African Americans citizens of the United States?</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "In 1858 Lincoln and Douglas debated whether slavery should spread into new western territories. Douglas backed \"popular sovereignty\" (let settlers vote), and Lincoln opposed any expansion. Secession (C) became the crisis later, after Lincoln's 1860 election.",
+   "source": {
+    "label": "NAEP 2006 U.S. History, Grade 12 · 2006-12H8 #5",
+    "naepId": "H051701",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 U.S. History Assessment."
+   }
+  },
+  {
+   "id": "naep-7799",
+   "type": "choice",
+   "topic": "U.S. History",
+   "skill": "Black Codes Designed to What",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">The \"Black Codes\" passed in the South early in the Reconstruction era were designed to</div></div></div>",
+   "choices": [
+    "<span><span>restrict the rights of former slaves</span></span>",
+    "<span><span>guarantee a minimum wage for former slaves</span></span>",
+    "<span><span>force former slaves to move to cities and work in industry</span></span>",
+    "<span><span>offer financial assistance to African Americans who had fought for the Confed- eracy during the Civil War</span></span>"
+   ],
+   "answer": 0,
+   "explanation": "After the Civil War, Southern legislatures passed Black Codes to control freedpeople: limiting where they could work and live, requiring labor contracts and punishing \"vagrancy.\" These laws restricted the rights of former slaves and led Congress to pass the Civil Rights Act of 1866 and the 14th Amendment.",
+   "source": {
+    "label": "NAEP 2006 U.S. History, Grade 12 · 2006-12H8 #6",
+    "naepId": "H051801",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 U.S. History Assessment."
+   }
+  },
+  {
+   "id": "naep-7729",
+   "type": "choice",
+   "topic": "U.S. History",
+   "skill": "Identify Cause of Urban Population Growth in 19th Century",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">The urban population explosion in the late 1800's was primarily a result of</div></div></div>",
+   "choices": [
+    "<span><span> immigration</span></span>",
+    "<span><span>rapid increases in family size</span></span>",
+    "<span><span>dramatic reductions in the urban death rate</span></span>",
+    "<span><span>African American migration to the North and West</span></span>"
+   ],
+   "answer": 0,
+   "explanation": "Late-1800s cities grew mainly because millions of immigrants arrived from Europe, along with rural Americans moving to factory towns. The Great Migration of African Americans to the North (D) happened mostly after 1915.",
+   "source": {
+    "label": "NAEP 2001 U.S. History, Grade 12 · 2001-12H3 #6",
+    "naepId": "H044601",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2001 U.S. History Assessment."
+   }
+  },
+  {
+   "id": "naep-10665",
+   "type": "choice",
+   "topic": "U.S. History",
+   "skill": "Interpret graphs on employment and wages during WWII.",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\"><div class=\"naep-paragraph\"><span>Part II</span>            — IMPACT OF THE WAR ON THE UNITED STATES ECONOMY          </div><div class=\"naep-paragraph\">The task of fighting the war in Europe and the Pacific had a great impact on the American economy. About 15 million men and women entered the armed services and had to be supplied. The need to mobilize America for war, therefore, affected every segment of American society.</div><div class=\"naep-paragraph\"><span>Source E :</span><strong> These graphs show various pieces of information about the wartime economy.</strong></div><div class=\"naep-paragraph\"><div class=\"naep-stdaln_img\"><img alt=\"Five graphs. In first graph, &#x27;Military Expenditures and National Debt During World War II,&#x27; military expenditures goes from $1 billion in 1940 to over $80 billion in 1945, while national debt goes from 50 billion in 1940 to 260 billion in 1945. Second graph, &#x27;Passenger Car Production, 1939-1946,&#x27; shows production going from 3.75 million in 1940 to less than .1 million in 1944. Third graph, &#x27;Military Aircraft Production, 1939-1946&#x27; shows production going from 1 thousand in 1939 to over 90 thousand in 1945. Fourth graph, &#x27;Gross National Product and Unemployment, 1940-1945,&#x27; shows GNP going from $100 billion in 1940 to over $200 billion in 1945, while the unemployment rate goes from 14.6 percent in 1940 to 1.9 percent in 1945. Final graph, &#x27;Wages, 1935-1945&#x27; goes from average weekly earnings of $22 in 1935 to $50 in 1945.\" src=\"/assets/naep/ce836f2a266e7082.png\" height=\"314\" width=\"393\" class=\"naep-inln_img\"></div><div class=\"naep-stdaln_img\"><img alt=\"Five graphs. In first graph, &#x27;Military Expenditures and National Debt During World War II,&#x27; military expenditures goes from $1 billion in 1940 to over $80 billion in 1945, while national debt goes from 50 billion in 1940 to 260 billion in 1945. Second graph, &#x27;Passenger Car Production, 1939-1946,&#x27; shows production going from 3.75 million in 1940 to less than .1 million in 1944. Third graph, &#x27;Military Aircraft Production, 1939-1946&#x27; shows production going from 1 thousand in 1939 to over 90 thousand in 1945. Fourth graph, &#x27;Gross National Product and Unemployment, 1940-1945,&#x27; shows GNP going from $100 billion in 1940 to over $200 billion in 1945, while the unemployment rate goes from 14.6 percent in 1940 to 1.9 percent in 1945. Final graph, &#x27;Wages, 1935-1945&#x27; goes from average weekly earnings of $22 in 1935 to $50 in 1945.\" src=\"/assets/naep/603f1e178af40984.png\" height=\"255\" width=\"578\" class=\"naep-inln_img\"></div><div class=\"naep-stdaln_img\"><img alt=\"Five graphs. In first graph, &#x27;Military Expenditures and National Debt During World War II,&#x27; military expenditures goes from $1 billion in 1940 to over $80 billion in 1945, while national debt goes from 50 billion in 1940 to 260 billion in 1945. Second graph, &#x27;Passenger Car Production, 1939-1946,&#x27; shows production going from 3.75 million in 1940 to less than .1 million in 1944. Third graph, &#x27;Military Aircraft Production, 1939-1946&#x27; shows production going from 1 thousand in 1939 to over 90 thousand in 1945. Fourth graph, &#x27;Gross National Product and Unemployment, 1940-1945,&#x27; shows GNP going from $100 billion in 1940 to over $200 billion in 1945, while the unemployment rate goes from 14.6 percent in 1940 to 1.9 percent in 1945. Final graph, &#x27;Wages, 1935-1945&#x27; goes from average weekly earnings of $22 in 1935 to $50 in 1945.\" src=\"/assets/naep/84d4876d35996600.png\" height=\"348\" width=\"498\" class=\"naep-inln_img\"></div><div class=\"naep-stdaln_img\"><img alt=\"Five graphs. In first graph, &#x27;Military Expenditures and National Debt During World War II,&#x27; military expenditures goes from $1 billion in 1940 to over $80 billion in 1945, while national debt goes from 50 billion in 1940 to 260 billion in 1945. Second graph, &#x27;Passenger Car Production, 1939-1946,&#x27; shows production going from 3.75 million in 1940 to less than .1 million in 1944. Third graph, &#x27;Military Aircraft Production, 1939-1946&#x27; shows production going from 1 thousand in 1939 to over 90 thousand in 1945. Fourth graph, &#x27;Gross National Product and Unemployment, 1940-1945,&#x27; shows GNP going from $100 billion in 1940 to over $200 billion in 1945, while the unemployment rate goes from 14.6 percent in 1940 to 1.9 percent in 1945. Final graph, &#x27;Wages, 1935-1945&#x27; goes from average weekly earnings of $22 in 1935 to $50 in 1945.\" src=\"/assets/naep/2ddf3998f91f2353.png\" height=\"245\" width=\"441\" class=\"naep-inln_img\"></div></div></div><div class=\"naep-paragraph\">The information in Source E supports which statement about the economy during the Second World War?</div></div></div>",
+   "choices": [
+    "<span><span>The United States was unable to shift production from civilian to military products.</span></span>",
+    "<span><span>Strains on the economy during wartime led to a recession.</span></span>",
+    "<span><span>Labor shortages and increased government spending led to rising wages.</span></span>",
+    "<span><span>The war could not remove many lingering economic effects of the Great Depression.</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "The graphs show unemployment dropping from 14.6% to 1.9%, average weekly wages rising from $22 to $50, and military spending soaring. With so much demand for war production and few idle workers, wages rose. The production graphs show a successful shift to military goods, which rules out A.",
+   "source": {
+    "label": "NAEP 2010 U.S. History, Grade 12 · 2010-12H11 #5",
+    "naepId": "H064201",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2010 U.S. History Assessment."
+   }
+  },
+  {
+   "id": "naep-7804",
+   "type": "choice",
+   "topic": "U.S. History",
+   "skill": "League of N Cartoon—What Attitude",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\"><table><tbody><tr><td><div class=\"naep-paragraph\"><div class=\"naep-stdaln_img\"><img alt=\"Political cartoon about the League of Nations and the Constitution of the United States. President Wilson is holding two boards. One board says &#x27;Proposed Constitution of the League of Nations and other board says Constitution of the United States. Caption reads, They won&#x27;t dovertail.\" src=\"/assets/naep/0c89940a2238f89b.jpg\" height=\"391\" width=\"308\" class=\"naep-inln_img\"></div>                           Library of Congress</div></td></tr></tbody></table></div><div class=\"naep-paragraph\">What does the cartoon above suggest about the attitudes of some Ameri- cans toward President Woodrow Wilson's plan for the United States to join the League of Nations?</div></div></div>",
+   "choices": [
+    "<span><span>Some Americans believed that his plan would violate the United States Constitution.</span></span>",
+    "<span><span>Some Americans believed that the United States was too weak to participate in the League of Nations.</span></span>",
+    "<span><span>Wilson's plan would lead the United States to lose its world leadership role.</span></span>",
+    "<span><span>Wilson's plan was unfair to the countries that lost the First World War.</span></span>"
+   ],
+   "answer": 0,
+   "explanation": "The cartoon shows Wilson trying to fit the League of Nations covenant to the U.S. Constitution, captioned \"They won't dovetail.\" Critics, led by Senate opponents, argued League membership would conflict with the Constitution, for example by giving up Congress's power to declare war.",
+   "source": {
+    "label": "NAEP 2006 U.S. History, Grade 12 · 2006-12H8 #11",
+    "naepId": "H052201",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 U.S. History Assessment."
+   }
+  },
+  {
+   "id": "naep-7736",
+   "type": "choice",
+   "topic": "U.S. History",
+   "skill": "Impact of Internment of American Citizens of Japanese Descent",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the statement below.<div class=\"naep-prose1\"><div class=\"naep-paragraph\"><div class=\"naep-blockq\"><div class=\"naep-paragraph\">        We now know what we should have known then—not only was the evacuation wrong but Japanese Americans were and are loyal Americans.</div><div>- Gerald R. Ford, 1976</div></div></div></div></div><div class=\"naep-paragraph\">          The \"evacuation\" that Ford refers to directly affected</div></div></div>",
+   "choices": [
+    "<span><span>Japanese Americans and German Americans</span></span>",
+    "<span><span>Japanese citizens living on the East Coast</span></span>",
+    "<span><span>United States citizens of Japanese descent</span></span>",
+    "<span><span>Japanese soldiers serving in the United States Army</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "Ford is referring to the 1942 forced removal and internment of about 120,000 people of Japanese ancestry from the West Coast. Most of them were U.S. citizens. German Americans (A) were not interned as a group, and the removal was from the West Coast, not the East (B).",
+   "source": {
+    "label": "NAEP 2001 U.S. History, Grade 12 · 2001-12H3 #13",
+    "naepId": "H045101",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2001 U.S. History Assessment."
+   }
+  },
+  {
+   "id": "naep-11672",
+   "type": "choice",
+   "topic": "Economics",
+   "skill": "Identify the equilibrium price of a product from a supply and demand graph",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\"><div class=\"naep-stdaln_img\"><img alt=\"A graph of Supply and Demand in the Digital Camera Market. The y-axis is labeled Price (in dollars) and goes in 100 dollar increments from 200 to 500. The x-axis is labeled Quantity (in thousands)  and goes in in 100 amount increments from 100 to 400. The Supply and Demand lines intersect at 200 thousand (quantity) and 400 (price).\" src=\"/assets/naep/3810863f09ee8eab.png\" height=\"378\" width=\"367\" class=\"naep-inln_img\"></div></div><br><br>According to the graph above, which of the following is the equilibrium price for digital cameras?</div></div>",
+   "choices": [
+    "<span><span>$200</span></span>",
+    "<span><span>$300</span></span>",
+    "<span><span>$400</span></span>",
+    "<span><span>$500</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "Equilibrium price is where the supply and demand lines cross. On this graph they intersect at a quantity of 200 thousand and a price of $400.",
+   "source": {
+    "label": "NAEP 2012 Economics, Grade 12 · 2012-12E10 #11",
+    "naepId": "E417901",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2012 Economics Assessment."
+   }
+  },
+  {
+   "id": "naep-5858",
+   "type": "choice",
+   "topic": "Economics",
+   "skill": "Effect of inflation on Jennifer's wage increase",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Jennifer receives a 2 percent increase in wages this year. The inflation rate is 4 percent. Which of the following is most likely to happen to Jennifer's financial situation?</div></div></div>",
+   "choices": [
+    "<span><span>She will have more income to spend and greater purchasing power.</span></span>",
+    "<span><span>She will have more income to spend and less purchasing power.</span></span>",
+    "<span><span>Her cost of living and her purchasing power will decrease.</span></span>",
+    "<span><span>Her cost of living and her purchasing power will increase.</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "Her paycheck grows 2% (more dollars), but prices grow 4%, so each dollar buys less. Her real income falls by about 2%. She has more money to spend but less purchasing power.",
+   "source": {
+    "label": "NAEP 2006 Economics, Grade 12 · 2006-12E2 #15",
+    "naepId": "E003101",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 Economics Assessment."
+   }
+  },
+  {
+   "id": "naep-11706",
+   "type": "choice",
+   "topic": "Economics",
+   "skill": "Analyze data to determine changes in comparative advantages between countries",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\"><div>OUTPUT OF RICE AND WHEAT PER ACRE (in bushels)<br><br>                  YEAR 1                                      YEAR 2</div><div class=\"naep-paragraph\"><table><tr><th>Country</th><th>Rice</th><th>Wheat</th></tr><tr><th>A</th><td>100</td><td>100</td></tr><tr><th>B</th><td>80</td><td>40</td></tr></table><table><tr><th>Country</th><th>Rice</th><th>Wheat</th></tr><tr><th>A</th><td>60</td><td>30</td></tr><tr><th>B</th><td>40</td><td>40</td></tr></table></div></div><br>The tables above show the amounts of rice and wheat (in bushels per acre) that Country A and Country B can produce each year over a two-year period. Which of the following statements about comparative advantage is correct?</div></div>",
+   "choices": [
+    "<span><span>In both years, Country A has a comparative advantage in wheat.</span></span>",
+    "<span><span>In both years, Country A has a comparative advantage in rice.</span></span>",
+    "<span><span>From year 1 to year 2, Country B's comparative advantage shifts from wheat to rice.</span></span>",
+    "<span><span>From year 1 to year 2, Country B's comparative advantage shifts from rice to wheat.</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "Use opportunity cost. In Year 1, one bushel of rice costs B only 40/80 = 0.5 wheat but costs A 1 wheat, so B's advantage is in rice. In Year 2, rice costs A 30/60 = 0.5 wheat but costs B 1 wheat, so A now has the rice advantage and B's advantage is in wheat. B's comparative advantage shifts from rice to wheat.",
+   "source": {
+    "label": "NAEP 2012 Economics, Grade 12 · 2012-12E5 #7",
+    "naepId": "E407801",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2012 Economics Assessment."
+   }
+  },
+  {
+   "id": "naep-11702",
+   "type": "choice",
+   "topic": "Economics",
+   "skill": "Determine how changes in exchange rates impact exports and imports",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Suppose that the value of the Japanese yen declines relative to the United States dollar in foreign exchange markets. United States exports to Japan and United States imports from Japan are most likely to change in which of the following ways?</div><div class=\"naep-paragraph\">United States Exports       United States Imports<br>            <span>to Japan</span>                         <span>from Japan</span></div></div></div>",
+   "choices": [
+    "<span><span>Increase                     Increase</span></span>",
+    "<span><span>Increase                     Decrease</span></span>",
+    "<span><span>Decrease                    Increase</span></span>",
+    "<span><span>Decrease                    Decrease</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "If the yen loses value, Japanese buyers need more yen to buy each dollar, so American goods get pricier for them and U.S. exports to Japan fall. Meanwhile each dollar buys more yen, so Japanese goods are cheaper for Americans and U.S. imports from Japan rise.",
+   "source": {
+    "label": "NAEP 2012 Economics, Grade 12 · 2012-12E5 #3",
+    "naepId": "E407401",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2012 Economics Assessment."
+   }
+  },
+  {
+   "id": "naep-11713",
+   "type": "choice",
+   "topic": "Economics",
+   "skill": "Identify an action the Federal Reserve can take to reduce inflation",
+   "difficulty": "Hard",
+   "html": "<div><div>Which of the following actions can the Federal Reserve take to reduce inflationary pressures in the United States?</div></div>",
+   "choices": [
+    "<span><span>Increase government spending</span></span>",
+    "<span><span>Increase the money supply</span></span>",
+    "<span><span>Increase interest rates</span></span>",
+    "<span><span>Increase taxes</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "The Fed fights inflation by raising interest rates (tightening monetary policy). Borrowing becomes more expensive, so spending slows. Raising taxes (D) and changing government spending (A) are fiscal policy, which Congress controls, and increasing the money supply (B) would make inflation worse.",
+   "source": {
+    "label": "NAEP 2012 Economics, Grade 12 · 2012-12E5 #14",
+    "naepId": "E408501",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2012 Economics Assessment."
+   }
+  },
+  {
+   "id": "naep-5895",
+   "type": "choice",
+   "topic": "Geography & the World",
+   "skill": "Table: Description of Country A",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the table below.<div class=\"naep-paragraph\">STATISTICAL COMPARISON OF TWO COUNTRIES</div><table><tbody><tr><th></th><th><div class=\"naep-paragraph\">Country A</div></th><th><div class=\"naep-paragraph\">Country B</div></th></tr><tr><th>Total Population</th><td><div class=\"naep-paragraph\">7,193,000</div></td><td><div class=\"naep-paragraph\">123,120,000</div></td></tr><tr><th>Urban-Rural<br>Urban<br>Rural</th><td><div class=\"naep-paragraph\">49.0%<br>51.0%</div></td><td><div class=\"naep-paragraph\"><div>76.7%</div><div>23.3%</div></div></td></tr><tr><th>Religious</th><td><div class=\"naep-paragraph\"><div>Roman Catholic     92.5%</div><div>Baha'i       2.6%</div><div>Other       4.9%</div></div></td><td><div class=\"naep-paragraph\"><div>Shinto*      89.5%</div><div>Buddhist*     76.4%</div><div>Christian       1.2%</div><div>Other       9.3%</div></div></td></tr><tr><th>Life Expectancy <div>at Birth (years)</div><div>  Male</div><div>  Female</div></th><td><div class=\"naep-paragraph\"><div>50.9</div><div>55.4</div></div></td><td><div class=\"naep-paragraph\"><div>75.9</div><div>82.1</div></div></td></tr><tr><th>Age Distribution<div>  Under 15</div><div>  15-29</div><div>  30-44</div><div>  45-59</div><div>  60-74</div><div>  Over 74</div></th><td><div class=\"naep-paragraph\"><div>43.4%</div><div>26.4%</div><div>15.7%</div><div>9.3%</div><div>4.4%</div><div>0.8%</div></div></td><td><div class=\"naep-paragraph\"><div>19.0%</div><div>21.6%</div><div>22.4%</div><div>20.1%</div><div>9.2%</div><div>7.7%</div></div></td></tr><tr><th><div>Percent of </div><div>Population </div><div>over 25 with No </div><div>Formal Schooling</div></th><td><div class=\"naep-paragraph\">48.6%</div></td><td><div class=\"naep-paragraph\">.03%</div></td></tr><tr><th><div>Leading Exports</div><div>(as percent of </div><div>total exports):</div></th><td><div class=\"naep-paragraph\"><div>Natural Gas     21.0%</div><div>Tin     12.0%</div><div>Zinc       5.7%</div><div>Silver       5.6%</div><div>Antimony       4.0%</div><div>Coffee       2.0%</div><div>Sugar       1.5%</div><div>Hides       1.4%</div></div></td><td><div class=\"naep-paragraph\"><div>Motor Vehicles     18.4%</div><div>Machinery     10.9%</div><div>Iron and Steel       5.8%</div><div>Chemicals       5.3%</div><div>Textiles       2.6%</div><div>Vessels       1.5%</div><div>Radios       0.8%</div><div>Televisions       0.7%</div></div></td></tr><tr><th></th><td></td><td><div>*Some persons practice</div><div>both religions</div></td></tr></tbody></table></div><div class=\"naep-paragraph\">Which of the following statements most accurately describes Country A?</div></div></div>",
+   "choices": [
+    "<span><span>It is dependent on raw material exports.</span></span>",
+    "<span><span>It probably has a high literacy rate.</span></span>",
+    "<span><span>It has a predominantly urban population.</span></span>",
+    "<span><span>It will experience slow population growth.</span></span>"
+   ],
+   "answer": 0,
+   "explanation": "Country A's top exports are natural gas, tin, zinc, silver and other raw materials and crops, with no manufactured goods. That means its economy depends on raw material exports. Nearly half its adults have no schooling (so not B), and it is only 49% urban (not C).",
+   "source": {
+    "label": "NAEP 1994 Geography, Grade 12 · 1994-12G4 #14",
+    "naepId": "G023001",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 1994 Geography Assessment."
+   }
+  },
+  {
+   "id": "naep-5896",
+   "type": "choice",
+   "topic": "Geography & the World",
+   "skill": "Table: Description of Country B",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the table below.<div class=\"naep-paragraph\">STATISTICAL COMPARISON OF TWO COUNTRIES</div><table><tbody><tr><th></th><th><div class=\"naep-paragraph\">Country A</div></th><th><div class=\"naep-paragraph\">Country B</div></th></tr><tr><th>Total Population</th><td><div class=\"naep-paragraph\">7,193,000</div></td><td><div class=\"naep-paragraph\">123,120,000</div></td></tr><tr><th>Urban-Rural<br>Urban<br>Rural</th><td><div class=\"naep-paragraph\">49.0%<br>51.0%</div></td><td><div class=\"naep-paragraph\"><div>76.7%</div><div>23.3%</div></div></td></tr><tr><th>Religious</th><td><div class=\"naep-paragraph\"><div>Roman Catholic     92.5%</div><div>Baha'i       2.6%</div><div>Other       4.9%</div></div></td><td><div class=\"naep-paragraph\"><div>Shinto*      89.5%</div><div>Buddhist*     76.4%</div><div>Christian       1.2%</div><div>Other       9.3%</div></div></td></tr><tr><th>Life Expectancy <div>at Birth (years)</div><div>  Male</div><div>  Female</div></th><td><div class=\"naep-paragraph\"><div>50.9</div><div>55.4</div></div></td><td><div class=\"naep-paragraph\"><div>75.9</div><div>82.1</div></div></td></tr><tr><th>Age Distribution<div>  Under 15</div><div>  15-29</div><div>  30-44</div><div>  45-59</div><div>  60-74</div><div>  Over 74</div></th><td><div class=\"naep-paragraph\"><div>43.4%</div><div>26.4%</div><div>15.7%</div><div>9.3%</div><div>4.4%</div><div>0.8%</div></div></td><td><div class=\"naep-paragraph\"><div>19.0%</div><div>21.6%</div><div>22.4%</div><div>20.1%</div><div>9.2%</div><div>7.7%</div></div></td></tr><tr><th><div>Percent of </div><div>Population </div><div>over 25 with No </div><div>Formal Schooling</div></th><td><div class=\"naep-paragraph\">48.6%</div></td><td><div class=\"naep-paragraph\">.03%</div></td></tr><tr><th><div>Leading Exports</div><div>(as percent of </div><div>total exports):</div></th><td><div class=\"naep-paragraph\"><div>Natural Gas     21.0%</div><div>Tin     12.0%</div><div>Zinc       5.7%</div><div>Silver       5.6%</div><div>Antimony       4.0%</div><div>Coffee       2.0%</div><div>Sugar       1.5%</div><div>Hides       1.4%</div></div></td><td><div class=\"naep-paragraph\"><div>Motor Vehicles     18.4%</div><div>Machinery     10.9%</div><div>Iron and Steel       5.8%</div><div>Chemicals       5.3%</div><div>Textiles       2.6%</div><div>Vessels       1.5%</div><div>Radios       0.8%</div><div>Televisions       0.7%</div></div></td></tr><tr><th></th><td></td><td><div>*Some persons practice</div><div>both religions</div></td></tr></tbody></table></div><div class=\"naep-paragraph\">Which of the following statements most accurately describes Country B?</div></div></div>",
+   "choices": [
+    "<span><span>It has few medical facilities.</span></span>",
+    "<span><span>It is industrialized.</span></span>",
+    "<span><span>Its primary imports are manufactured goods.</span></span>",
+    "<span><span>Its population is primarily employed in agriculture.</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "Country B's exports are motor vehicles, machinery, steel and electronics, and it is 76.7% urban, has almost universal schooling and long life expectancy. Those are signs of an industrialized economy.",
+   "source": {
+    "label": "NAEP 1994 Geography, Grade 12 · 1994-12G4 #15",
+    "naepId": "G023002",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 1994 Geography Assessment."
+   }
+  },
+  {
+   "id": "naep-5897",
+   "type": "choice",
+   "topic": "Geography & the World",
+   "skill": "Table: Identity of Country B",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the table below.<div class=\"naep-paragraph\">STATISTICAL COMPARISON OF TWO COUNTRIES</div><table><tbody><tr><th></th><th><div class=\"naep-paragraph\">Country A</div></th><th><div class=\"naep-paragraph\">Country B</div></th></tr><tr><th>Total Population</th><td><div class=\"naep-paragraph\">7,193,000</div></td><td><div class=\"naep-paragraph\">123,120,000</div></td></tr><tr><th>Urban-Rural<br>Urban<br>Rural</th><td><div class=\"naep-paragraph\">49.0%<br>51.0%</div></td><td><div class=\"naep-paragraph\"><div>76.7%</div><div>23.3%</div></div></td></tr><tr><th>Religious</th><td><div class=\"naep-paragraph\"><div>Roman Catholic     92.5%</div><div>Baha'i       2.6%</div><div>Other       4.9%</div></div></td><td><div class=\"naep-paragraph\"><div>Shinto*      89.5%</div><div>Buddhist*     76.4%</div><div>Christian       1.2%</div><div>Other       9.3%</div></div></td></tr><tr><th>Life Expectancy <div>at Birth (years)</div><div>  Male</div><div>  Female</div></th><td><div class=\"naep-paragraph\"><div>50.9</div><div>55.4</div></div></td><td><div class=\"naep-paragraph\"><div>75.9</div><div>82.1</div></div></td></tr><tr><th>Age Distribution<div>  Under 15</div><div>  15-29</div><div>  30-44</div><div>  45-59</div><div>  60-74</div><div>  Over 74</div></th><td><div class=\"naep-paragraph\"><div>43.4%</div><div>26.4%</div><div>15.7%</div><div>9.3%</div><div>4.4%</div><div>0.8%</div></div></td><td><div class=\"naep-paragraph\"><div>19.0%</div><div>21.6%</div><div>22.4%</div><div>20.1%</div><div>9.2%</div><div>7.7%</div></div></td></tr><tr><th><div>Percent of </div><div>Population </div><div>over 25 with No </div><div>Formal Schooling</div></th><td><div class=\"naep-paragraph\">48.6%</div></td><td><div class=\"naep-paragraph\">.03%</div></td></tr><tr><th><div>Leading Exports</div><div>(as percent of </div><div>total exports):</div></th><td><div class=\"naep-paragraph\"><div>Natural Gas     21.0%</div><div>Tin     12.0%</div><div>Zinc       5.7%</div><div>Silver       5.6%</div><div>Antimony       4.0%</div><div>Coffee       2.0%</div><div>Sugar       1.5%</div><div>Hides       1.4%</div></div></td><td><div class=\"naep-paragraph\"><div>Motor Vehicles     18.4%</div><div>Machinery     10.9%</div><div>Iron and Steel       5.8%</div><div>Chemicals       5.3%</div><div>Textiles       2.6%</div><div>Vessels       1.5%</div><div>Radios       0.8%</div><div>Televisions       0.7%</div></div></td></tr><tr><th></th><td></td><td><div>*Some persons practice</div><div>both religions</div></td></tr></tbody></table></div><div class=\"naep-paragraph\">Country B is most likely</div></div></div>",
+   "choices": [
+    "<span><span>Botswana</span></span>",
+    "<span><span>India</span></span>",
+    "<span><span>Ireland</span></span>",
+    "<span><span>Japan</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "The clues point to Japan: a large population (about 123 million), Shinto and Buddhist religions, exports of cars and electronics, long life expectancy and an older population. India would show Hinduism and a younger population, and Ireland's population is far smaller.",
+   "source": {
+    "label": "NAEP 1994 Geography, Grade 12 · 1994-12G4 #16",
+    "naepId": "G023003",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 1994 Geography Assessment."
+   }
+  },
+  {
+   "id": "naep-5893",
+   "type": "choice",
+   "topic": "Geography & the World",
+   "skill": "Why Caribbean from West Africa ",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Many people in the Caribbean region are of West African descent. Which of the following is the best explanation for this?</div></div></div>",
+   "choices": [
+    "<span><span>Rapid urbanization</span></span>",
+    "<span><span>The use of slaves in plantation agriculture</span></span>",
+    "<span><span>Religious persecution in the countries of origin</span></span>",
+    "<span><span>Economic opportunity in the Caribbean region</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "From the 1500s to the 1800s, European colonizers brought enslaved Africans, mostly from West Africa, to work on sugar plantations in the Caribbean. That forced migration is why so many Caribbean people trace their ancestry there.",
+   "source": {
+    "label": "NAEP 1994 Geography, Grade 12 · 1994-12G4 #12",
+    "naepId": "G022801",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 1994 Geography Assessment."
+   }
+  },
+  {
+   "id": "naep-6051",
+   "type": "choice",
+   "topic": "Geography & the World",
+   "skill": "El Niño Effect: Ecosystem",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the passage below.<div class=\"naep-prose1\"><div class=\"naep-paragraph\">When the warm ocean current El Niño replaces the cooler Peruvian, or Humboldt, current along the coast of Peru, the supplies of anchovies on which sea birds feed decrease. As a result, the number of sea birds roosting on the coastal islands decreases.</div></div></div><div class=\"naep-paragraph\">The passage describes the effect of El Niño on Peru's</div></div></div>",
+   "choices": [
+    "<span><span>wind currents</span></span>",
+    "<span><span>weather</span></span>",
+    "<span><span>ecosystem</span></span>",
+    "<span><span>coastal erosion</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "The passage describes changes in ocean currents, fish supply and the bird populations that feed on the fish: living things interacting with their environment. That is an ecosystem. It doesn't mention wind, weather or erosion.",
+   "source": {
+    "label": "NAEP 2001 Geography, Grade 12 · 2001-12G5 #14",
+    "naepId": "G017001",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2001 Geography Assessment."
+   }
+  }
+ ]
+}

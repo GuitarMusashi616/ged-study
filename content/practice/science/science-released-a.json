@@ -1,0 +1,764 @@
+{
+ "id": "science-released-a",
+ "kind": "practice",
+ "subject": "science",
+ "title": "Science · Released Questions A",
+ "description": "Real questions released from the National Assessment of Educational Progress (NAEP), chosen to match the GED content blueprint. Answer keys are the official NAEP keys.",
+ "timeMinutes": 90,
+ "provenance": "Released NAEP items (public domain). Explanations written for this study app.",
+ "passages": {},
+ "questions": [
+  {
+   "id": "naep-5249",
+   "type": "choice",
+   "topic": "Life Science",
+   "skill": "Reproduction of animals",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">Animals that reproduce sexually differ from animals that reproduce asexually in that sexually reproducing animals have</div></div></div>",
+   "choices": [
+    "<span><span>a larger number of offspring</span></span>",
+    "<span><span>more genetic variation among their offspring</span></span>",
+    "<span><span>offspring that are nearly identical to their parents</span></span>",
+    "<span><span>offspring that are perfectly adapted to their parents' habitat</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "Sexual reproduction mixes DNA from two parents (and shuffles it during meiosis), so the offspring are genetically varied. Asexual reproduction makes near-copies of one parent, which is the opposite of C. Sexual reproduction doesn't necessarily produce more offspring (A), and nothing makes offspring \"perfectly\" adapted (D).",
+   "source": {
+    "label": "NAEP 2000 Science, Grade 12 · 2000-12S11 #1",
+    "naepId": "K051301",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2000 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5257",
+   "type": "choice",
+   "topic": "Life Science",
+   "skill": "Darwin's theory of evolution",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Which of the following is NOT a part of Darwin's theory of evolution by natural selection?</div></div></div>",
+   "choices": [
+    "<span><span>Individuals in a population vary in many ways.</span></span>",
+    "<span><span>Some individuals possess features that enable them to survive better than individuals lacking those features.</span></span>",
+    "<span><span>More offspring are produced than can generally survive.</span></span>",
+    "<span><span>Changes in an individual's genetic material are usually harmful.</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "Darwin's theory rests on three ideas: individuals vary (A), more offspring are born than can survive (C), and those with helpful traits survive and reproduce more (B). Whether mutations are usually harmful (D) is a later genetics idea, not one of Darwin's principles. Darwin didn't know about DNA.",
+   "source": {
+    "label": "NAEP 2000 Science, Grade 12 · 2000-12S11 #9",
+    "naepId": "K052101",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2000 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5387",
+   "type": "choice",
+   "topic": "Life Science",
+   "skill": "Identify the function of a neuron",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Which is a function of a neuron?</div></div></div>",
+   "choices": [
+    "<span><span>It carries oxygen to other cells.</span></span>",
+    "<span><span>It secretes digestive enzymes.</span></span>",
+    "<span><span>It removes foreign particles from the bloodstream.</span></span>",
+    "<span><span>It receives signals from the internal and external environments.</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "Neurons (nerve cells) carry information: they receive signals from inside and outside the body and pass them along. Red blood cells carry oxygen (A), gland cells secrete enzymes (B), and white blood cells remove foreign particles (C).",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 12 · 2005-12S13 #3",
+    "naepId": "K058801",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5392",
+   "type": "choice",
+   "topic": "Life Science",
+   "skill": "Identify systems that regulate body function",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Which pair of systems regulate and coordinate body functions?</div></div></div>",
+   "choices": [
+    "<span><span>Excretory and digestive</span></span>",
+    "<span><span>Nervous and endocrine</span></span>",
+    "<span><span>Skeletal and muscular</span></span>",
+    "<span><span>Immune and respiratory</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "The nervous system sends fast electrical signals and the endocrine system sends slower hormone signals. Together they control and coordinate the rest of the body, for example in keeping temperature and blood sugar steady (homeostasis).",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 12 · 2005-12S13 #8",
+    "naepId": "K059601",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5403",
+   "type": "choice",
+   "topic": "Life Science",
+   "skill": "Conclusion about Paramecia",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the following investigation.<div class=\"naep-prose1\"><div class=\"naep-paragraph\">A student took a sample of water from a pond and examined it under a microscope. She identified several species of protozoans, including two species of <strong>Paramecium</strong> that are known to eat the same food. The student decided to examine the water sample every day for a week. She added food for the <strong>Paramecia</strong> each day and counted the number of each species. Her findings are summarized in the table below. </div><div class=\"naep-paragraph\">NUMBER OF <strong>PARAMECIA</strong> IN POND WATER SAMPLE</div><div class=\"naep-paragraph\"><table><tbody><tr><td>  Day </td><td>  Species <strong>S</strong></td><td>  Species <strong>T</strong></td></tr><tr><td>1</td><td>50</td><td>50</td></tr><tr><td>2</td><td>60</td><td>80</td></tr><tr><td>3</td><td>100</td><td>90</td></tr><tr><td>4</td><td>150</td><td>60</td></tr><tr><td>5</td><td>160</td><td>50</td></tr><tr><td>6</td><td>160</td><td>30</td></tr><tr><td>7</td><td>160</td><td>20</td></tr></tbody></table></div></div></div><div class=\"naep-paragraph\">Which of the following can be correctly concluded from the data?</div></div></div>",
+   "choices": [
+    "<span><span>Species <strong>S</strong> is the food for species <strong>T</strong>.</span></span>",
+    "<span><span>Species <strong>T</strong> is more common than species <strong>S</strong>.</span></span>",
+    "<span><span>Species <strong>S</strong> is a more successful competitor than species <strong>T</strong>.</span></span>",
+    "<span><span>Species <strong>T</strong> is a more successful competitor than species <strong>S</strong>.</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "Both species eat the same food, so they compete. Over the week Species S rises from 50 to 160, while Species T peaks at 90 and then falls to 20. S is winning the competition. Nothing shows S being eaten by T (A), and S ends up far more common than T, so B is wrong.",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 12 · 2005-12S14 #5",
+    "naepId": "K052902",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-10184",
+   "type": "choice",
+   "topic": "Life Science",
+   "skill": "Identify a characteristic of sexual reproduction",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">Which statement about the offspring that result from sexual reproduction is generally true?</div></div></div>",
+   "choices": [
+    "<span><span>The offspring show genetic variation from the parents.</span></span>",
+    "<span><span>The offspring have genetic material identical to that of one another.</span></span>",
+    "<span><span>The offspring have genetic material identical to that of one of the parents.</span></span>",
+    "<span><span>The offspring have twice as much genetic material as each parent.</span></span>"
+   ],
+   "answer": 0,
+   "explanation": "Each offspring gets a different mix of genes from two parents, so offspring vary from their parents and from one another. Identical genetic material (B, C) comes from asexual reproduction. Gametes carry half the DNA, so offspring don't have double (D).",
+   "source": {
+    "label": "NAEP 2009 Science, Grade 12 · 2009-12S10 #2",
+    "naepId": "K129401",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2009 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-10186",
+   "type": "choice",
+   "topic": "Life Science",
+   "skill": "Draw conclusion about population growth based on data",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the growth of bacteria.<div class=\"naep-prose1\"><div class=\"naep-paragraph\">A scientist studied the growth rate of a species of bacterium. The scientist introduced some of the bacteria into a flask of nutrient-rich solution and monitored the growth of the bacterial population by measuring the number of living cells in the solution.</div><div class=\"naep-paragraph\">The graph below shows the growth of the bacterial population over time in hours (h).<div class=\"naep-paragraph\"><img alt=\"Graph showing the population growth curve of bacteria. The X axis is labeled Time (hours) and ranges from 0 to 27 in 3 hour increments. The Y axis is labeled number of living cells and ranges from 10 to the sixth power to 10 to the tenth power in increments of 1 power. Points are plotted on the graph to indicate the bacterial growth; the points are connected by a line. Between 0 to 3 hours, there are 7 points plotted in the region of 10 to the seventh power to 10 to the 8.2 power. Between 3 and 6 hours, there are 6 points plotted from 10 to the 8.5 power to 10 to the 9.3 power. Between 6 and 9 hours, there are 4 points plotted between 10 to the 9.3 power to 10 to the 9.5 power. There are points plotted at (12, 10 to the .95 power), (16, 10 to the .95 power), (20, 10 to the .89 power), and (25, 10 to the .81 power).\" src=\"/assets/naep/a60b2e8d5b9963c5.png\" height=\"933\" width=\"1260\"></div></div></div></div><div class=\"naep-paragraph\">Over which time period did the number of living bacteria increase at the greatest rate?</div></div></div>",
+   "choices": [
+    "<span><span>Between hours 0 and 1</span></span>",
+    "<span><span>Between hours 1 and 8</span></span>",
+    "<span><span>Between hours 8 and 16</span></span>",
+    "<span><span>Between hours 16 and 24</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "The steepest climb on the growth curve comes between roughly hour 1 and hour 8. That is the exponential (\"log\") phase, when cells divide fastest. At first growth is slow while the bacteria adjust (lag phase). After about 9 hours the curve levels off and then declines as nutrients run out.",
+   "source": {
+    "label": "NAEP 2009 Science, Grade 12 · 2009-12S10 #4",
+    "naepId": "K141501",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2009 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-8364",
+   "type": "choice",
+   "topic": "Life Science",
+   "skill": "Determine relationships between species based on evolutionary tree",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the following information.<div class=\"naep-prose1\"><div class=\"naep-paragraph\">Scientists are studying the evolutionary history of a group of plants in the United States, and they develop an evolutionary tree, as shown below.<div class=\"naep-paragraph\"><img alt=\"Evolutionary diagram showing 8 separate species grouped in pairs. The result of the pairing of Species 3 and 4 is combined with the result from Species 5 and 6. This result is then combined with result of the pairing of Species 1 and 2. The result of this combination is then combined with the result of the pairing of Species 7 and 8.\" src=\"/assets/naep/d16dbacd4c772b7f.png\" height=\"577\" width=\"1039\"></div></div></div></div><div class=\"naep-paragraph\">Which statement can be inferred from the evolutionary tree?</div></div></div>",
+   "choices": [
+    "<span><span>Species 1 is most closely related to Species 8.</span></span>",
+    "<span><span>Species 2 is most closely related to Species 3.</span></span>",
+    "<span><span>Species 3 is most closely related to Species 7.</span></span>",
+    "<span><span>Species 5 is most closely related to Species 6.</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "On an evolutionary tree, two species are most closely related when they branch from the same most recent fork. Species 5 and 6 are paired directly, so they share the most recent common ancestor. Species 1 and 8 are on opposite sides of the oldest split, the most distant relationship.",
+   "source": {
+    "label": "NAEP 2009 Science, Grade 12 · 2009-12S9 #6",
+    "naepId": "K131102",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2009 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5377",
+   "type": "choice",
+   "topic": "Life Science",
+   "skill": "Identify the primary consumers in food web",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\"><div class=\"naep-paragraph\"><img alt=\"Food web in a large park. Circles marked from 1 to 7. Producers are labeled 1 and arrows are drawn from 1 to 2, 3 and 4. Arrows are also drawn from 2 to 5, 3 to 4 and 5, 4 to 6, 5 to 7, 4 to 6, and 6 to 7.\" src=\"/assets/naep/dd73421dc2b4af67.jpg\" height=\"265\" width=\"162\"></div></div><div class=\"naep-paragraph\">The diagram above shows a food web in a large park. Each circle represents a different species in the food web. Which of the organisms in the food web could be referred to as primary consumers?</div></div></div>",
+   "choices": [
+    "<span><span>7 only</span></span>",
+    "<span><span>5 and 6 only</span></span>",
+    "<span><span>2, 3, and 4 only</span></span>",
+    "<span><span>2, 5, and 7 only</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "Primary consumers eat producers directly. Arrows go from the producer (1) to organisms 2, 3 and 4, so those three eat the producer. Organisms 5, 6 and 7 eat other consumers, so they are secondary or higher-level consumers.",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 12 · 2005-12S11 #8",
+    "naepId": "K047501",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5391",
+   "type": "choice",
+   "topic": "Life Science",
+   "skill": "Identify the function of a bird beak based on its shape",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\"><div class=\"naep-paragraph\"><img alt=\"image of a bird with a long beak. Image is &#x27;approximately life-size&#x27;.\" src=\"/assets/naep/e8e9e494c69fcfae.jpg\" height=\"89\" width=\"186\"></div></div><div class=\"naep-paragraph\">The bird shown above would be most likely to eat</div></div></div>",
+   "choices": [
+    "<span><span>insects from the ground</span></span>",
+    "<span><span>nectar from tube-shaped flowers</span></span>",
+    "<span><span>fish from the ocean</span></span>",
+    "<span><span>amphibians from a pond</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "The beak is long, thin and needle-like, which is the shape of a hummingbird's beak. It reaches deep into tube-shaped flowers to sip nectar. Fish-eating and ground-feeding birds have thicker, hooked or probing beaks. Form fits function.",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 12 · 2005-12S13 #7",
+    "naepId": "K059401",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-34041",
+   "type": "choice",
+   "topic": "Life Science",
+   "skill": "Describe the genetic makeup of offspring from data",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-stdaln_img\"><img alt=\"Question refers to the following information.\nPeople with cystic fibrosis have thickened mucus and fluid buildup in their lungs. Cystic fibrosis is a recessive disorder caused by a mutation in a single gene. Individuals can be tested to determine if they are symptomless carriers of this disorder. \nA scientist tested 100 children whose parents were all symptomless carriers of the disorder to learn about the children’s genetic makeup. The table shows the scientist’s findings.\nGenetic Makeup of Children Tested\nColumn 1: Group; Column 2: Genetic makeup of children whose mothers and fathers were carriers\nGroup 1: 24 children who have the disorder\nGroup 2: 51 children who are carriers\nGroup 3: 25 children who do not have any alleles for the disorder and are not carriers\nThe scientist used F(uppercase F) to represent the dominant allele for the disorder and f (lowercase f) to represent the recessive allele.\nWhich statement correctly describes the information provided in the table?\nA. Children in group 1 have the genetic makeup FF (2 uppercase Fs).\nB. Children in group 3 have the genetic makeup ff (2 lowercase fs).\nC. Children in group 2 have the genetic makeup either FF (2 uppercase Fs) or ff (2 lowercase fs).\nD. Children in group 2 have the genetic makeup Ff (uppercase F lowercase f)\" src=\"/assets/naep/677d99fbc93fc452.png\" height=\"515\" width=\"872\" class=\"naep-inln_img\"></div></div></div>",
+   "choices": [
+    "Children in group 1 have the genetic makeup FF (2 uppercase Fs).",
+    "Children in group 3 have the genetic makeup ff (2 lowercase fs).",
+    "Children in group 2 have the genetic makeup either FF (2 uppercase Fs) or ff (2 lowercase fs).",
+    "Children in group 2 have the genetic makeup Ff (uppercase F lowercase f)"
+   ],
+   "answer": 3,
+   "explanation": "Carriers have one disorder allele and one normal allele but no symptoms, so the Group 2 carriers are Ff. Group 1 (has the disorder) must be ff, because a recessive disorder shows only with two copies. Group 3 (no disorder alleles) is FF. Note that the question labels the alleles in an unusual way, but carrier means one of each. The 1 : 2 : 1 split (24 : 51 : 25) matches a cross of two Ff parents.",
+   "source": {
+    "label": "NAEP 2019 Science, Grade 12 · 2019-12S7 #9",
+    "naepId": "K142701",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2019 Science Assessment."
+   },
+   "screenshot": true
+  },
+  {
+   "id": "naep-5495",
+   "type": "choice",
+   "topic": "Life Science",
+   "skill": "Identify method to compare the effectiveness of fertilizers",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">Pat has two kinds of plant food,\"Quickgrow\" and \"Supergrow.\" What would be the best way for Pat to find out which plant food helps a particular type of houseplant grow the most?</div></div></div>",
+   "choices": [
+    "<span><span>Put some Quickgrow on a plant in the living room, put some Supergrow on a plant of the same type in the bedroom, and see which one grows the most.</span></span>",
+    "<span><span>Find out how much each kind of plant food costs, because the more expensive kind is probably better for growing plants.</span></span>",
+    "<span><span>Put some Quickgrow on a few plants, put the same amount of Supergrow on a few other plants of the same type, put all the plants in the same place, and see which group of plants grows the most.</span></span>",
+    "<span><span>Look at the advertisements for Quickgrow, look at the advertisements for Supergrow, and see which one says it helps plants grow the most.</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "A fair test changes only one variable, the type of plant food, and keeps everything else the same: same kind of plant, same amount, same place (light and temperature). It also uses several plants per group so one odd plant doesn't skew the result. Choice A also changes the room, so you couldn't tell what caused the difference.",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 8 · 2005-8S14 #3",
+    "naepId": "K037201",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5493",
+   "type": "choice",
+   "topic": "Life Science",
+   "skill": "Compare heart rates before, during, and after running",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">Julio wanted to know how his pulse rate changed when he ran very fast. He measured his pulse rate before he started running, while he was running, and two minutes after he stopped running. Which graph best shows how Julio's pulse rate changed?</div></div></div>",
+   "choices": [
+    "<span><span><img alt=\"Pulse rate bar graph: bars from low to high: before running, during running, after running\" src=\"/assets/naep/772cae22d461a67d.jpg\" height=\"168\" width=\"268\"></span></span>",
+    "<span><span><img alt=\"Pulse rate bar graph with bars from high to low: before running, during running, after running\" src=\"/assets/naep/f44c57921bae0474.jpg\" height=\"166\" width=\"268\"></span></span>",
+    "<span><span><img alt=\"Pulse rate bar graph: bars for before running and after running with equal height higher than during running\" src=\"/assets/naep/cfbb63e3db45428d.jpg\" height=\"166\" width=\"268\"></span></span>",
+    "<span><span><img alt=\"Pulse rate bar graph: lowest, highest, and between: before running, during running, after running\" src=\"/assets/naep/e7e75f5168da0b96.jpg\" height=\"166\" width=\"268\"></span></span>"
+   ],
+   "answer": 3,
+   "explanation": "Pulse is lowest at rest before running, highest during running, and still somewhat raised two minutes later while the heart recovers. Graph D shows that low, high, then in-between pattern.",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 8 · 2005-8S14 #1",
+    "naepId": "K037001",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-34020",
+   "type": "choice",
+   "topic": "Life Science",
+   "skill": "Identify the dependent variable used to study changes in an organism's environment",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-stdaln_img\"><img alt=\"Goldfish take in oxygen (breathe) by moving water across their gills when they open and close their mouths. The breathing rate is determined by how often the goldfish opens and closes its mouth. A class set up an investigation to study how temperature affects the breathing rates of goldfish. The students put fish in three beakers. Beaker 1 contains a fish and is labeled water temperature kept at 15 degrees Celsius. Beaker 2 contains a fish and is labeled water temperature kept at 20 degrees Celsius. Beaker 3 contains a fish and is labeled water temperature kept at 25 degrees Celsius.\nAfter the students observed each goldfish for 30 seconds, the teacher instructed them to record the data in a table. The students created a table without a column heading. Data table contains one header labeled Beaker with three rows labeled Beaker 1, 2, e. the second column heading is empty.\nWhich label is the best column heading to use in the shaded cell?\na. Time (seconds)\nb. Temperature (degree Celsius) \nc. Number of Goldfish\nd. Number of Breaths\" src=\"/assets/naep/4f7eaf3e4abf094a.png\" height=\"565\" width=\"872\" class=\"naep-inln_img\"></div></div></div>",
+   "choices": [
+    "Time (seconds)",
+    "Temperature (degrees Celsius)",
+    "Number of Goldfish",
+    "Number of Breaths"
+   ],
+   "answer": 3,
+   "explanation": "Temperature is what the students change on purpose (independent variable), and it is already shown by beaker. What they observe and record for 30 seconds is the dependent variable: the number of times each fish opens and closes its mouth, or breaths.",
+   "source": {
+    "label": "NAEP 2019 Science, Grade 8 · 2019-8S7 #6",
+    "naepId": "K211701",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2019 Science Assessment."
+   },
+   "screenshot": true
+  },
+  {
+   "id": "naep-5250",
+   "type": "choice",
+   "topic": "Physical Science",
+   "skill": "Nuclear decay",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\"><span>X -&gt; Y + Z + energy</span></div><div class=\"naep-paragraph\">The equation above represents a nuclear decay, in which nucleus <strong>X</strong> decays into particle <strong>Y</strong> and nucleus <strong>Z</strong> and releases energy. Which of the following can explain why energy is released in the decay?</div></div></div>",
+   "choices": [
+    "<span><span>The mass of <strong>X</strong> is less than the sum of the masses of <strong>Y</strong> and <strong>Z</strong>.</span></span>",
+    "<span><span>The mass of <strong>X</strong> is less than the difference between the masses of <strong>Y</strong> and <strong>Z</strong>.</span></span>",
+    "<span><span>The mass of <strong>X</strong> is greater than the sum of the masses of <strong>Y</strong> and <strong>Z</strong>.</span></span>",
+    "<span><span>The mass of <strong>X</strong> is greater than the difference between the masses of <strong>Y</strong> and <strong>Z</strong>.</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "In nuclear reactions some mass is converted into energy (E = mc²). If energy is released, the products Y + Z must have less total mass than the original nucleus X, so X's mass is greater than the sum of Y and Z.",
+   "source": {
+    "label": "NAEP 2000 Science, Grade 12 · 2000-12S11 #2",
+    "naepId": "K051401",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2000 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5251",
+   "type": "choice",
+   "topic": "Physical Science",
+   "skill": "Radioactive dating",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Carbon-14 has a half-life of approximately 5,700 years. Analysis of the carbon in a piece of charred wood found in an excavation revealed that the carbon has 25 percent of the amount of carbon-14 that is found in the carbon of living trees. Which of the following is most nearly the age of the excavated wood?</div></div></div>",
+   "choices": [
+    "<span><span>160 years</span></span>",
+    "<span><span>5,700 years</span></span>",
+    "<span><span>11,400 years</span></span>",
+    "<span><span>23,000 years</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "One half-life (5,700 years) leaves 50% of the carbon-14, and two half-lives leave 25%. So the wood is about 2 × 5,700 = 11,400 years old.",
+   "source": {
+    "label": "NAEP 2000 Science, Grade 12 · 2000-12S11 #3",
+    "naepId": "K051501",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2000 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5370",
+   "type": "choice",
+   "topic": "Physical Science",
+   "skill": "Identify energy conversion in home appliances",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">Household appliances convert electricity into one or more different forms of energy. An electric fan can best be described as converting electricity into</div></div></div>",
+   "choices": [
+    "<span><span>heat energy only</span></span>",
+    "<span><span>heat energy and sound energy only</span></span>",
+    "<span><span>heat energy, sound energy, and mechanical energy only</span></span>",
+    "<span><span>heat energy, sound energy, mechanical energy, and chemical energy</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "A fan's spinning blades are mechanical energy (motion), its motor warms up (heat), and it hums (sound). Nothing in a fan stores chemical energy, so D is wrong. A and B leave out the main conversion, motion.",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 12 · 2005-12S11 #1",
+    "naepId": "K046801",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5380",
+   "type": "choice",
+   "topic": "Physical Science",
+   "skill": "Identify the property of sound waves that corresponds to loudness",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">A person produces two sound waves with a flute, one immediately after the other. Both sound waves have the same pitch, but the second one is louder. Which of the following properties is greater for the second sound wave?</div></div></div>",
+   "choices": [
+    "<span><span>Frequency</span></span>",
+    "<span><span>Amplitude</span></span>",
+    "<span><span>Wavelength</span></span>",
+    "<span><span>Speed in air</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "Loudness depends on amplitude, the height of the wave or how much energy it carries. Pitch depends on frequency. Since the pitch is the same, the frequency and wavelength are unchanged. Sound speed in air depends on the air, not the loudness.",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 12 · 2005-12S11 #11",
+    "naepId": "K047801",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5384",
+   "type": "choice",
+   "topic": "Physical Science",
+   "skill": "Properties of radio waves",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\"></div><div class=\"naep-paragraph\">A radio transmitter broadcasts a signal at a given frequency. If the broadcast frequency is increased, what happens to the speed and the wavelength of the radio waves?</div><div class=\"naep-paragraph\"><table><tr><td><div class=\"naep-paragraph\"><span>Speed</span></div></td><td><div class=\"naep-paragraph\"><span>Wavelength</span></div></td></tr></table></div></div></div>",
+   "choices": [
+    "<span><span>  Increases                                    Decreases</span></span>",
+    "<span><span>  Increases                                    Increases</span></span>",
+    "<span><span>Remains the same                       Decreases</span></span>",
+    "<span><span>Remains the same                       Increases</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "All radio waves travel at the speed of light, so the speed stays the same. Speed = frequency × wavelength, so if frequency goes up at a constant speed, the wavelength must go down.",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 12 · 2005-12S11 #15",
+    "naepId": "K059501",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5399",
+   "type": "choice",
+   "topic": "Physical Science",
+   "skill": "Elements in chemical formula",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">When sulfuric acid, H<sub>2</sub>SO<sub>4</sub>, is broken down into separate elements, how many different elements result?</div></div></div>",
+   "choices": [
+    "<span><span>Two</span></span>",
+    "<span><span>Three</span></span>",
+    "<span><span>Six</span></span>",
+    "<span><span>Seven</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "H₂SO₄ contains hydrogen (H), sulfur (S) and oxygen (O), which is three different elements. Six and seven count atoms (2 H + 1 S + 4 O = 7 atoms), not kinds of elements.",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 12 · 2005-12S14 #1",
+    "naepId": "K052601",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5400",
+   "type": "choice",
+   "topic": "Physical Science",
+   "skill": "Property of ionic solid",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Which of the following observations about a certain pure solid would indicate most strongly that the solid is ionic?</div></div></div>",
+   "choices": [
+    "<span><span>Its water solution is a good conductor of electricity.</span></span>",
+    "<span><span>It is composed of small white crystals.</span></span>",
+    "<span><span>It has a density greater than 1.0 gram/cm<sup>3</sup>.</span></span>",
+    "<span><span>It has a high melting point.</span></span>"
+   ],
+   "answer": 0,
+   "explanation": "Ionic compounds break into charged ions when dissolved, and moving ions conduct electricity. That is the most telling test. White crystals, density and a high melting point (B, C, D) also fit many substances that are not ionic.",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 12 · 2005-12S14 #2",
+    "naepId": "K052701",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5407",
+   "type": "choice",
+   "topic": "Physical Science",
+   "skill": "Identify source of heat in chemical reaction",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">When propane gas reacts with oxygen in the air to form carbon dioxide and water, heat is released. What is the source of this heat energy?</div></div></div>",
+   "choices": [
+    "<span><span>The kinetic energy of the oxygen</span></span>",
+    "<span><span>The kinetic energy of the propane</span></span>",
+    "<span><span>The nuclear energy stored in the oxygen and propane</span></span>",
+    "<span><span>The chemical energy stored in the oxygen and propane</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "Combustion releases energy stored in the chemical bonds of the fuel and oxygen. The bonds in the products (CO₂ and H₂O) hold less energy, and the difference comes out as heat. No nuclear reaction is involved (C).",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 12 · 2005-12S14 #9",
+    "naepId": "K053401",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-10183",
+   "type": "choice",
+   "topic": "Physical Science",
+   "skill": "Explain example of buoyancy based on applied forces",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\">When a cork is added to a glass of water, the cork floats at the top of the water instead of sinking to the bottom of the glass. Which statement helps explain why this happens?</div></div></div>",
+   "choices": [
+    "<span><span>The cork absorbs the water, so it cannot sink.</span></span>",
+    "<span><span>The water is exerting an upward force on the cork.</span></span>",
+    "<span><span>The water stops the force of gravity from acting on the cork.</span></span>",
+    "<span><span>The density of the cork is greater than that of the water.</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "Water pushes up on anything placed in it (the buoyant force). The cork floats because that upward force balances its weight before it sinks very far. That happens because cork is less dense than water, so D has it backwards. Gravity never stops acting (C).",
+   "source": {
+    "label": "NAEP 2009 Science, Grade 12 · 2009-12S10 #1",
+    "naepId": "K118201",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2009 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-10196",
+   "type": "choice",
+   "topic": "Physical Science",
+   "skill": "Recognize the relationship between solubility and molecular properties",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">What is the main reason that water has the ability to dissolve many different substances?</div></div></div>",
+   "choices": [
+    "<span><span>Water has a lower molecular mass than many substances.</span></span>",
+    "<span><span>Water molecules attract ions and the charged parts of molecules.</span></span>",
+    "<span><span>Water molecules are larger than the ions or molecules they dissolve.</span></span>",
+    "<span><span>Water is more dense in the liquid phase than in the solid phase.</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "Water is a polar molecule: its oxygen end is slightly negative and its hydrogen ends slightly positive. These charged ends attract ions and other polar molecules and pull them apart into solution, which is why water is called the \"universal solvent.\"",
+   "source": {
+    "label": "NAEP 2009 Science, Grade 12 · 2009-12S10 #14",
+    "naepId": "K139501",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2009 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-8359",
+   "type": "choice",
+   "topic": "Physical Science",
+   "skill": "Recognize atomic particles in an ion",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Which particle is a negatively charged ion?</div></div></div>",
+   "choices": [
+    "<span><span>Hydrogen (H) with 1 proton, 0 neutrons, and 1 electron</span></span>",
+    "<span><span>Sodium (Na) with 11 protons, 12 neutrons, and 10 electrons</span></span>",
+    "<span><span>Chlorine (Cl) with 17 protons, 18 neutrons, and 18 electrons</span></span>",
+    "<span><span>Magnesium (Mg) with 12 protons, 12 neutrons, and 12 electrons</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "An ion is negative when it has more electrons than protons. Chlorine with 17 protons and 18 electrons has a −1 charge. Sodium with 11 protons and 10 electrons is a positive ion (+1). Hydrogen and magnesium here have equal numbers, so they are neutral.",
+   "source": {
+    "label": "NAEP 2009 Science, Grade 12 · 2009-12S9 #1",
+    "naepId": "K139401",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2009 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-8371",
+   "type": "choice",
+   "topic": "Physical Science",
+   "skill": "Relate strength of gravitational force to distance",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\">If the Sun were twice as far away from Earth as it is now, what would happen to the strength of the gravitational force between the Sun and Earth?</div></div></div>",
+   "choices": [
+    "<span><span>It would be the same strength as it is now.</span></span>",
+    "<span><span>It would be two times as strong as it is now.</span></span>",
+    "<span><span>It would be one-half as strong as it is now.</span></span>",
+    "<span><span>It would be one-fourth as strong as it is now.</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "Gravity follows an inverse-square law: force ∝ 1/distance². Doubling the distance makes the force 1/2² = 1/4 as strong, not 1/2.",
+   "source": {
+    "label": "NAEP 2009 Science, Grade 12 · 2009-12S9 #13",
+    "naepId": "K138201",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2009 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-34033",
+   "type": "choice",
+   "topic": "Physical Science",
+   "skill": "Describe the motion of a substance from a graph of the substance heated at a constant rate",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-stdaln_img\"><img alt=\"The graph shows the temperature of a sample of a liquid substance as it is heated at a constant rate.\nHeating Curve of a Liquid Substance\nX axis shows time in seconds. Time is marked out in 30 second increments. Labels show 0, 60, 120, 180 and 240.\nY axis shows temperature in Celsius. Temperature is marked in 30 degree increments. Labels show 0, 60, 90, 120, 150, 180.\nAt 0 seconds, the temperature a little above the 30 degrees mark. At 30 seconds, the temperature is a little below the 60 degree mark. At 60 seconds, the temperature is between 60 and 90 degrees. At 90 seconds, the temperature is at 90 degrees. At 120 seconds, the temperature is right below 120 degrees. At 150 seconds, the temperature is between 120 and 150 degrees. At 180 seconds, the temperature is right below 150 degrees. At 210 seconds, the temperature is right above 150 degrees. At 240 seconds, the temperature is right below 150 degrees as it was at 180 seconds.\nWhich statement about the liquid is correct after 180 seconds?\nA. The liquid is boiling.\nB. The liquid has all evaporated.\nC. The liquid has stopped absorbing thermal energy.\nD. The molecules of the liquid have started to lose kinetic energy.\" src=\"/assets/naep/9d99a65131a100fe.png\" height=\"337\" width=\"872\" class=\"naep-inln_img\"></div></div></div>",
+   "choices": [
+    "The liquid is boiling.",
+    "The liquid has all evaporated.",
+    "The liquid has stopped absorbing thermal energy.",
+    "The molecules of the liquid have started to lose kinetic energy."
+   ],
+   "answer": 0,
+   "explanation": "Heat is being added at a constant rate, but after about 180 seconds the temperature stops rising and levels off near 150 °C. A flat section on a heating curve means the energy is going into changing phase, so the liquid is boiling. It is still absorbing energy, which rules out C.",
+   "source": {
+    "label": "NAEP 2019 Science, Grade 12 · 2019-12S7 #1",
+    "naepId": "K136601",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2019 Science Assessment."
+   },
+   "screenshot": true
+  },
+  {
+   "id": "naep-5490",
+   "type": "choice",
+   "topic": "Physical Science",
+   "skill": "State direction of motion after collision of two objects",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\"><img alt=\"Image of two cars approaching center of intersection that is marked A. Letter B is in front of Car 2, Letter D is in front of Car 1, and letter C is to the right of the intersection\" src=\"/assets/naep/fefc89a8be4acdd9.jpg\" height=\"233\" width=\"282\"></div><div class=\"naep-paragraph\">Two identical cars travel at 45 miles per hour toward the center of the intersection (point A, as shown above) with equal force. The cars collide at the intersection. If after they collide the cars stick to each other and move together, they will come to rest closest to</div></div></div>",
+   "choices": [
+    "<span><span>point A</span></span>",
+    "<span><span>point B</span></span>",
+    "<span><span>point C</span></span>",
+    "<span><span>point D</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "Car 1 moves right (east) and Car 2 moves up (north) with equal speed and mass. When they stick together, their momentums combine into a diagonal toward the upper right, between the two directions. Point C lies in that direction.",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 8 · 2005-8S13 #15",
+    "naepId": "K036901",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5372",
+   "type": "choice",
+   "topic": "Earth & Space Science",
+   "skill": "Evidence from fossil record",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">An unusual type of fossil clam is found in rock layers high in the Swiss Alps. The same type of fossil clam is also found in the Rocky Mountains of North America. From this, scientists conclude that</div></div></div>",
+   "choices": [
+    "<span><span>glaciers carried the fossils up the mountains</span></span>",
+    "<span><span>the Rocky Mountains and the Swiss Alps are both volcanic in origin</span></span>",
+    "<span><span>clams once lived in mountains, but have since evolved into sea-dwelling creatures</span></span>",
+    "<span><span>the layers of rocks in which the fossils were found are from the same geologic age</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "Finding the same distinctive fossil in rock layers in different places lets geologists match those layers in age (index fossils). Because the clam is a sea creature, it also shows that both rock layers formed under the sea and were later raised into mountains.",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 12 · 2005-12S11 #3",
+    "naepId": "K047001",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5388",
+   "type": "choice",
+   "topic": "Earth & Space Science",
+   "skill": "Relate properties of rock layers to radioactive dating of a fossil",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">A newspaper article reported that a fossil was found that was 200,000 years old according to generally accepted radioactive dating procedures. A letter to the editor of the newspaper disputed the accuracy of the age determination because the fossil was found closer to the Earth's surface than were previously discovered fossils of the same age.</div><div class=\"naep-paragraph\">Which of the following would be an appropriate argument against the letter writer's claim?</div></div></div>",
+   "choices": [
+    "<span><span>Older rock layers commonly lie deeper underground than younger ones.</span></span>",
+    "<span><span>Older rock layers may be pushed closer to the surface by geologic processes.</span></span>",
+    "<span><span>The age of a rock layer can often help in determining the age of the fossils it contains.</span></span>",
+    "<span><span>Fossils form only under certain conditions.</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "Older layers are usually deeper, but folding, faulting, uplift and erosion can bring old rock close to the surface. So a shallow 200,000-year-old fossil is not proof of an error. Choice A supports the letter writer rather than arguing against him.",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 12 · 2005-12S13 #4",
+    "naepId": "K058901",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5401",
+   "type": "choice",
+   "topic": "Earth & Space Science",
+   "skill": "Movement of tectonic plates",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">According to the theory of plate tectonics, the movement of plates can form mountain ranges and valleys. Within the next 100 million years, the Great Rift Valley in Africa will most likely become a</div></div></div>",
+   "choices": [
+    "<span><span>folded mountain range</span></span>",
+    "<span><span>flat eroded plain</span></span>",
+    "<span><span>desert covered with lava</span></span>",
+    "<span><span>wider and deeper valley</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "The Great Rift Valley is a divergent boundary, where plates pull apart. As they keep separating the valley widens and deepens and may eventually flood to become a sea, like the Red Sea. Folded mountains (A) form where plates collide.",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 12 · 2005-12S14 #3",
+    "naepId": "K052801",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-10197",
+   "type": "choice",
+   "topic": "Earth & Space Science",
+   "skill": "Identify how fossil fuels form",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Coal, petroleum, and natural gas found underground in certain parts of Earth are primarily formed from which process?</div></div></div>",
+   "choices": [
+    "<span><span>Decay of radioactive elements</span></span>",
+    "<span><span>Collision of tectonic plates in earthquakes</span></span>",
+    "<span><span>Transformation of dead plants and animals under heat and pressure</span></span>",
+    "<span><span>Intrusion of water into the soil that breaks up rocks and minerals</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "Coal, oil and gas are \"fossil\" fuels: they formed from the remains of ancient plants and tiny sea organisms, buried and changed by heat and pressure over millions of years. That's why burning them releases stored solar energy and CO₂.",
+   "source": {
+    "label": "NAEP 2009 Science, Grade 12 · 2009-12S10 #15",
+    "naepId": "K140901",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2009 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-8361",
+   "type": "choice",
+   "topic": "Earth & Space Science",
+   "skill": "Compare methods for determining age of Earth",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Why does radioactive dating of meteorites give a more accurate age for Earth than radioactive dating of rocks at Earth's surface?</div></div></div>",
+   "choices": [
+    "<span><span>Most rocks that first formed on Earth's surface have since undergone major geologic changes.</span></span>",
+    "<span><span>Most rocks found on Earth's surface are older than most meteorites.</span></span>",
+    "<span><span>Most meteorites contain minerals that are the same age as those found on Earth's surface.</span></span>",
+    "<span><span>Most meteorites are made of the same type of iron that is found in Earth's core.</span></span>"
+   ],
+   "answer": 0,
+   "explanation": "Earth's original crust has been melted, eroded and recycled by plate tectonics, so surface rocks are younger than the planet. Many meteorites formed with the early solar system and haven't changed since, so they preserve the original age, about 4.6 billion years.",
+   "source": {
+    "label": "NAEP 2009 Science, Grade 12 · 2009-12S9 #3",
+    "naepId": "K126701",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2009 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-34035",
+   "type": "choice",
+   "topic": "Earth & Space Science",
+   "skill": "Explain the tectonic plate motion shown in a diagram",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-stdaln_img\"><img alt=\"The diagram shows a cross section of the top layers of the Earth. There are three colors in the legend. Gray is lithosphere. Orange is asthenosphere. Blue is ocean. Not noted in the legend is the color of the sky which starts at darker blue and fades to lighter blue until it reaches a line labeled Sea Level. There are three structures noted in the diagram: Island, Mid-Ocean Ridge, and Continent. \nIsland has an orange core starting above sea level down through the to an orange layer. The orange core is surrounded by gray. At the gray level, there is an arrow that points to the left. \nMid-Ocean Ridge is all below sea level. There is a gray level surrounding an orange core. There is a small opening where the orange meets the blue level below sea level. \nContinent starts above sea level. It has a gray mound with a vertical orange line. At sea level another mound of gray where the orange vertical line widens then narrows before it widens to just below the gray layer. There is an arrow that points to the right.\nWhich statement best explains the tectonic plates that carry the continent and the island are moving away form each other as shown in the diagram?\nA. Gravitational force between the Sun and Earth is breaking up the plates.\nB. Convection currents in Earth’s mantle are pulling the plates in opposite directions.\nC. Magnetic materials in Earth’s mantle is pulling each plate into a subduction zone.\nD. Water currents in the ocean are pushing the ocean floor in opposite directions.\" src=\"/assets/naep/17595354fc10ac4d.png\" height=\"369\" width=\"872\" class=\"naep-inln_img\"></div></div></div>",
+   "choices": [
+    "Gravitational force between the Sun and Earth is breaking up the plates.",
+    "Convection currents in Earth’s mantle are pulling the plates in opposite directions.",
+    "Magnetic materials in Earth’s mantle is pulling each plate into a subduction zone.",
+    "Water currents in the ocean are pushing the ocean floor in opposite directions."
+   ],
+   "answer": 1,
+   "explanation": "Heat from Earth's interior drives slow convection currents in the mantle. Hot material rises at the mid-ocean ridge and spreads sideways, carrying the plates on either side apart. The Sun's gravity (A) and ocean water currents (D) are far too weak to move plates.",
+   "source": {
+    "label": "NAEP 2019 Science, Grade 12 · 2019-12S7 #3",
+    "naepId": "K131401",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2019 Science Assessment."
+   },
+   "screenshot": true
+  }
+ ]
+}

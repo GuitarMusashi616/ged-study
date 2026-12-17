@@ -1,0 +1,417 @@
+{
+ "id": "written-social-studies",
+ "kind": "written",
+ "subject": "social-studies",
+ "title": "Social Studies: Written Answers",
+ "description": "Short constructed-response questions in civics, U.S. history, economics and geography, the kind of explaining you do on GED Social Studies. An AI grader compares your answer with the model answer and the official NAEP scoring levels.",
+ "provenance": "Prompts and scoring levels adapted from released NAEP constructed-response items (public domain); model answers written for this study app.",
+ "passages": {},
+ "questions": [
+  {
+   "id": "naep-5732",
+   "type": "written",
+   "topic": "Civics",
+   "skill": "Explains checks/balances of president's power",
+   "html": "<div><div><div class=\"naep-paragraph\">Explain three ways in which the power of the President can be checked by the legislative or the judicial branch.</div>   </div></div>",
+   "maxScore": 3,
+   "rubric": [
+    {
+     "points": 3,
+     "label": "Complete",
+     "description": "Gives three accurate ways the President's power is checked by Congress or the courts, each explained."
+    },
+    {
+     "points": 2,
+     "label": "Acceptable",
+     "description": "Gives two accurate, explained checks."
+    },
+    {
+     "points": 1,
+     "label": "Partial",
+     "description": "Gives one accurate, explained check."
+    },
+    {
+     "points": 0,
+     "label": "Unacceptable",
+     "description": "Gives no accurate checks."
+    }
+   ],
+   "keyPoints": [
+    "Congress can override a presidential veto with a two-thirds vote in both houses",
+    "The Senate must approve (confirm) the President's appointments to the Cabinet, federal courts and other offices",
+    "The Senate must ratify treaties by a two-thirds vote",
+    "Congress controls spending (the power of the purse) and can refuse to fund the President's programs",
+    "The House can impeach and the Senate can remove the President",
+    "Only Congress can declare war",
+    "The Supreme Court/federal courts can rule the President's actions or executive orders unconstitutional (judicial review)",
+    "Congress can investigate the executive branch"
+   ],
+   "modelAnswer": "1) Congress can override a presidential veto: if two-thirds of both the House and Senate vote for a bill again, it becomes law even though the President rejected it.\n2) The Senate must confirm the President's appointments, like Cabinet secretaries and federal judges, and must approve treaties by a two-thirds vote, so the President can't act alone on these.\n3) The courts can use judicial review to strike down an executive order or action that violates the Constitution. (Also acceptable: impeachment and removal, Congress's control over the budget, or Congress's sole power to declare war.)",
+   "source": {
+    "label": "NAEP 2006 Civics, Grade 12 · 2006-12C7 #7",
+    "naepId": "P041907",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5714",
+   "type": "written",
+   "topic": "Civics",
+   "skill": "Understands constitution protects individual rights",
+   "html": "<div><div><div class=\"naep-paragraph\">Question is about the following situation.<div class=\"naep-paragraph\"><div class=\"naep-paragraph\">     Members of a community have been arguing about the subject matter taught in the local high school. This argument has led both sides to demonstrate outside city council meetings. Also, one group staged a sit-in at the local board of education. Below are quotes from two citizens who have different opinions about these protests.</div><div class=\"naep-paragraph\">      Patrick: \"Government's most important job is to maintain order and protect public safety. How can elected officials ever do their work if people are criticizing them all the time?\"</div><div class=\"naep-paragraph\">     Elena: \"I think it's important that people let their opinions be known. Protests are okay as long as they are not violent.\"</div></div></div><div class=\"naep-paragraph\">What constitutional principle could Elena cite to argue against Patrick? Explain why the principle supports Elena's view.</div> </div></div>",
+   "maxScore": 2,
+   "rubric": [
+    {
+     "points": 2,
+     "label": "Complete",
+     "description": "Names an appropriate constitutional principle and clearly explains why it supports Elena."
+    },
+    {
+     "points": 1,
+     "label": "Partial",
+     "description": "Names an appropriate principle but doesn't clearly explain how it supports Elena."
+    },
+    {
+     "points": 0,
+     "label": "Unacceptable",
+     "description": "No appropriate constitutional principle."
+    }
+   ],
+   "keyPoints": [
+    "First Amendment freedom of speech",
+    "First Amendment right to peaceably assemble",
+    "Right to petition the government for a redress of grievances",
+    "Peaceful (nonviolent) protest is protected, which matches Elena's condition 'as long as they are not violent'",
+    "Criticism of elected officials is exactly what free speech protects in a democracy; government can't silence it just to keep order"
+   ],
+   "modelAnswer": "Elena could cite the First Amendment, which protects freedom of speech, the right of the people to peaceably assemble, and the right to petition the government. Demonstrating outside city council meetings and holding a peaceful sit-in are ways of assembling and expressing opinions to the government. The amendment protects peaceful assembly, which matches Elena's point that protests are fine as long as they aren't violent. Patrick's idea that officials shouldn't be criticized conflicts with the First Amendment, which exists so citizens can criticize their government.",
+   "source": {
+    "label": "NAEP 2006 Civics, Grade 12 · 2006-12C5 #13",
+    "naepId": "P041713",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5707",
+   "type": "written",
+   "topic": "Civics",
+   "skill": "Knows how citizen can change laws",
+   "html": "<div><div><div class=\"naep-paragraph\">Assume that you are a member of Students Against Drunk Driving (SADD) and that you believe that laws against drunk driving should be strengthened.</div><div class=\"naep-paragraph\">Identify two ways that you could try to get the laws changed. For each way explain why you think your actions could be effective.</div>  </div></div>",
+   "maxScore": 3,
+   "rubric": [
+    {
+     "points": 3,
+     "label": "Complete",
+     "description": "Identifies two practical ways to try to change the law and explains why each could work."
+    },
+    {
+     "points": 2,
+     "label": "Acceptable",
+     "description": "Identifies one or two ways but explains only one."
+    },
+    {
+     "points": 1,
+     "label": "Partial",
+     "description": "Identifies ways but gives no convincing explanation."
+    },
+    {
+     "points": 0,
+     "label": "Unacceptable",
+     "description": "No practical way to change laws."
+    }
+   ],
+   "keyPoints": [
+    "Contact/lobby/write to state legislators or members of Congress: they are the people who write and vote on laws and respond to constituents",
+    "Start or sign a petition to show broad public support (or to put an initiative on the ballot where allowed)",
+    "Testify at a public hearing",
+    "Organize a peaceful rally or awareness campaign or use the media to build public pressure",
+    "Vote for, or campaign for, candidates who support stronger laws",
+    "Work with an interest group (like SADD or MADD) to lobby, since organized groups have more influence"
+   ],
+   "modelAnswer": "1) Write letters, call or meet with our state legislators and ask them to sponsor or vote for a tougher drunk-driving bill. This could work because legislators are the ones who make the laws, and they pay attention to what voters in their district want.\n2) Start a petition and organize a public awareness campaign with local news coverage. Showing that thousands of people support stronger laws creates public pressure, and lawmakers are more likely to act when an issue is popular and in the news.",
+   "source": {
+    "label": "NAEP 2006 Civics, Grade 12 · 2006-12C5 #6",
+    "naepId": "P041706",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-11674",
+   "type": "written",
+   "topic": "Economics",
+   "skill": "Identify two economic costs of unemployment",
+   "html": "<div><div>A high rate of unemployment that lasts for several years has economic costs for a nation. What are two of these economic costs?  </div></div>",
+   "maxScore": 2,
+   "rubric": [
+    {
+     "points": 2,
+     "label": "Correct",
+     "description": "Gives two economic costs of long-term high unemployment."
+    },
+    {
+     "points": 1,
+     "label": "Partially correct",
+     "description": "Gives one economic cost."
+    },
+    {
+     "points": 0,
+     "label": "Incorrect",
+     "description": "Gives no economic costs."
+    }
+   ],
+   "keyPoints": [
+    "Lost output: goods and services that unemployed workers could have produced are never made (lower GDP)",
+    "Lower total spending / aggregate demand",
+    "Lower per-person GDP and lower standard of living",
+    "More poverty",
+    "Loss of human capital: skills decline the longer people are out of work",
+    "Government collects less tax revenue",
+    "Government spends more on unemployment benefits, welfare and social programs"
+   ],
+   "modelAnswer": "1) The nation loses output: the goods and services that unemployed people could have produced are never made, so GDP and the overall standard of living are lower than they could be.\n2) Government budgets suffer: unemployed workers pay less in income taxes, while the government has to spend more on unemployment benefits and other assistance programs. (Also acceptable: loss of workers' skills, lower consumer spending, increased poverty.)",
+   "source": {
+    "label": "NAEP 2012 Economics, Grade 12 · 2012-12E10 #13",
+    "naepId": "E418101",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2012 Economics Assessment."
+   }
+  },
+  {
+   "id": "naep-11665",
+   "type": "written",
+   "topic": "Economics",
+   "skill": "Identify and explain how a change in the price of a product affects quantity demanded ",
+   "html": "<div><div><div class=\"naep-paragraph\">Suppose that the price of grapes increases by a large amount. What will happen in the short term to the quantity of grapes demanded? Explain why.</div> </div></div>",
+   "maxScore": 2,
+   "rubric": [
+    {
+     "points": 2,
+     "label": "Correct",
+     "description": "States that the quantity demanded decreases and gives a valid reason (law of demand, costs vs. benefits, or substitutes)."
+    },
+    {
+     "points": 1,
+     "label": "Partially correct",
+     "description": "Says quantity demanded decreases but gives no or an incorrect reason, OR just says 'the law of demand' without saying what happens to quantity."
+    },
+    {
+     "points": 0,
+     "label": "Incorrect",
+     "description": "Neither point is made."
+    }
+   ],
+   "keyPoints": [
+    "The quantity of grapes demanded will decrease",
+    "Law of demand: price and quantity demanded move in opposite directions (inverse relationship)",
+    "At the higher price, the cost of grapes outweighs the benefit for some buyers",
+    "Consumers switch to substitutes such as other fruit"
+   ],
+   "modelAnswer": "The quantity of grapes demanded will go down. According to the law of demand, when the price of a good rises, people buy less of it. At the higher price, some shoppers decide grapes aren't worth the cost and buy substitutes such as apples or bananas instead.",
+   "source": {
+    "label": "NAEP 2012 Economics, Grade 12 · 2012-12E10 #4",
+    "naepId": "E417201",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2012 Economics Assessment."
+   }
+  },
+  {
+   "id": "naep-5830",
+   "type": "written",
+   "topic": "Economics",
+   "skill": "Effect, higher real interest rate on borrowing",
+   "html": "<div><div><div class=\"naep-paragraph\">How will an increase in real interest rates affect the amount of money that people will borrow? Explain why this will occur.</div> </div></div>",
+   "maxScore": 2,
+   "rubric": [
+    {
+     "points": 2,
+     "label": "Correct",
+     "description": "Says people will borrow less AND explains that higher real interest rates make borrowing more expensive."
+    },
+    {
+     "points": 1,
+     "label": "Partially correct",
+     "description": "Gives only one of those two parts. (If the effect is wrong, the explanation gets no credit.)"
+    },
+    {
+     "points": 0,
+     "label": "Incorrect",
+     "description": "Wholly incorrect."
+    }
+   ],
+   "keyPoints": [
+    "People will borrow less",
+    "A higher real interest rate means borrowers pay more to borrow (the real cost of a loan rises)",
+    "Some purchases and investments are no longer worth it at the higher cost, such as homes, cars or business equipment"
+   ],
+   "modelAnswer": "People will borrow less money. A higher real interest rate means a loan costs more: you have to pay back more in interest, even after adjusting for inflation. Because borrowing is more expensive, some people and businesses will decide a loan for a car, house or new equipment isn't worth it, or they will borrow smaller amounts.",
+   "source": {
+    "label": "NAEP 2006 Economics, Grade 12 · 2006-12E1 #4",
+    "naepId": "E000301",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 Economics Assessment."
+   }
+  },
+  {
+   "id": "naep-7745",
+   "type": "written",
+   "topic": "U.S. History",
+   "skill": "3/5 Compromise",
+   "html": "<div><div><div class=\"naep-paragraph\"><div class=\"naep-blockq\"><div class=\"naep-paragraph\">Article I, Section 2, United States Constitution</div><div class=\"naep-paragraph\">\"[The population of states] shall be determined by adding to the whole number of free persons . . . three-fifths of all other persons.\"</div></div></div><div class=\"naep-paragraph\">An important debate led to the writing of this section of the Constitution. Identify the issue being debated.</div> <div class=\"naep-paragraph\">Describe the northern position in this debate and explain why many northerners took it.</div> <div class=\"naep-paragraph\">Describe the southern position in this debate and explain why many southerners took it.</div> </div></div>",
+   "maxScore": 3,
+   "rubric": [
+    {
+     "points": 3,
+     "label": "Appropriate",
+     "description": "Identifies the debate over counting enslaved people for representation, gives both the northern and southern positions, and connects them to political power in the House."
+    },
+    {
+     "points": 2,
+     "label": "Essential",
+     "description": "Identifies the debate and both positions but doesn't mention the South's goal of more votes/representation."
+    },
+    {
+     "points": 1,
+     "label": "Partial",
+     "description": "Identifies the issue, or one side's position, but not both correctly."
+    },
+    {
+     "points": 0,
+     "label": "Inappropriate",
+     "description": "Doesn't identify the debate or either position."
+    }
+   ],
+   "keyPoints": [
+    "Issue: whether enslaved people should be counted in a state's population when deciding representation in the House (and direct taxes)",
+    "Southern position: count enslaved people fully, because that would give the South more seats in the House and more electoral votes and political power",
+    "Northern position: don't count enslaved people, because they had no rights or vote and were treated as property; counting them would unfairly boost slave states' power",
+    "Compromise: count three-fifths of enslaved people"
+   ],
+   "modelAnswer": "Issue: At the Constitutional Convention, delegates debated whether enslaved people should be counted as part of a state's population when deciding how many representatives it gets in the House.\nNorthern position: Many northerners argued that enslaved people should not be counted. Southern states treated them as property and denied them any rights or vote, and counting them would give slaveholding states extra seats and power in Congress.\nSouthern position: Many southerners wanted enslaved people counted fully, because their states had large enslaved populations and counting them would greatly increase the South's representation and influence in the House.\nThe Three-Fifths Compromise settled it by counting three-fifths of the enslaved population.",
+   "source": {
+    "label": "NAEP 2001 U.S. History, Grade 12 · 2001-12H7 #2",
+    "naepId": "H050101",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2001 U.S. History Assessment."
+   }
+  },
+  {
+   "id": "naep-7822",
+   "type": "written",
+   "topic": "U.S. History",
+   "skill": "Restricted Immigration",
+   "html": "<p><b>Immigration to the United States from Southern and Eastern Europe, 1901–1930</b></p><table><thead><tr><th>Period</th><th>Immigrants</th></tr></thead><tbody><tr><td>1901–1910</td><td>6,225,981</td></tr><tr><td>1911–1920</td><td>3,379,126</td></tr><tr><td>1921–1930</td><td>1,193,830</td></tr></tbody></table><p>Briefly identify the pattern of southern- and eastern-European migration between 1901 and 1930 shown in the table. Give one reason why this pattern occurred.</p>",
+   "maxScore": 2,
+   "rubric": [
+    {
+     "points": 2,
+     "label": "Appropriate",
+     "description": "Says immigration declined AND gives a reason (restrictive immigration laws and/or World War I)."
+    },
+    {
+     "points": 1,
+     "label": "Partial",
+     "description": "Identifies the decline without a reason, OR gives a reason without identifying the trend."
+    },
+    {
+     "points": 0,
+     "label": "Inappropriate",
+     "description": "Neither."
+    }
+   ],
+   "keyPoints": [
+    "Immigration from southern and eastern Europe declined sharply each decade (about 6.2 million, then 3.4 million, then 1.2 million)",
+    "World War I (1914–1918) disrupted travel across the Atlantic",
+    "Restrictive laws: the Emergency Quota Act of 1921 and the Immigration Act of 1924 (National Origins Act) set quotas that sharply limited immigrants from southern and eastern Europe",
+    "Nativism and anti-immigrant sentiment drove these laws"
+   ],
+   "modelAnswer": "Immigration from southern and eastern Europe dropped steadily and sharply, from about 6.2 million in 1901–1910 to about 1.2 million in 1921–1930. One reason is that Congress passed restrictive quota laws in the 1920s (the Emergency Quota Act of 1921 and the Immigration Act of 1924). Driven by nativist feelings, these laws deliberately limited the number of immigrants allowed from southern and eastern European countries. World War I also made it hard to cross the Atlantic in the 1910s.",
+   "source": {
+    "label": "NAEP 2006 U.S. History, Grade 12 · 2006-12H9 #13",
+    "naepId": "H061601",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 U.S. History Assessment."
+   }
+  },
+  {
+   "id": "naep-6124",
+   "type": "written",
+   "topic": "Geography",
+   "skill": "Tropical Forests",
+   "html": "<div><div><div class=\"naep-paragraph\">Tropical forests are being destroyed at the rate of at least eleven million hectares each year, an area the size of Pennsylvania. About half of all tropical forests are already gone.</div><div class=\"naep-paragraph\">Discuss two major reasons for this high rate of tropical deforestation.</div> </div></div>",
+   "maxScore": 2,
+   "rubric": [
+    {
+     "points": 2,
+     "label": "Complete",
+     "description": "Gives two real reasons for tropical deforestation."
+    },
+    {
+     "points": 1,
+     "label": "Partial",
+     "description": "Gives one reason."
+    },
+    {
+     "points": 0,
+     "label": "Inappropriate",
+     "description": "Gives no appropriate reason. (Simply saying 'people are cutting down trees' doesn't count.)"
+    }
+   ],
+   "keyPoints": [
+    "Clearing land for agriculture: farms, plantations (e.g., palm oil, soy) and cattle ranching",
+    "Slash-and-burn farming by a growing rural population",
+    "Commercial logging for valuable tropical timber",
+    "Mining and oil extraction",
+    "Building roads, dams, settlements and cities as populations grow",
+    "Economic pressure: poor countries sell resources and land for income and export earnings"
+   ],
+   "modelAnswer": "1) Agriculture: Large areas of rain forest are cleared and burned to create cattle ranches, crop farms and plantations such as soybeans and palm oil. Growing populations and global demand for these products make clearing land profitable.\n2) Logging and development: Companies cut tropical hardwoods to sell as timber, and new roads, mines and settlements open up more forest to clearing. Many tropical countries depend on this income for their economies.",
+   "source": {
+    "label": "NAEP 2001 Geography, Grade 8 · 2001-8G5 #11",
+    "naepId": "G016701",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2001 Geography Assessment."
+   }
+  },
+  {
+   "id": "naep-7890",
+   "type": "written",
+   "topic": "U.S. History",
+   "skill": "Gettysburg Address—Lincoln's Message",
+   "html": "<blockquote>“. . . we here highly resolve that these dead shall not have died in vain; that this nation, under God, shall have a new birth of freedom; and that government of the people, by the people, for the people, shall not perish from the earth.”<br>— Abraham Lincoln, Gettysburg Address, 1863</blockquote><p>Why did Lincoln think that the nation was in danger?</p>",
+   "maxScore": 2,
+   "rubric": [
+    {
+     "points": 2,
+     "label": "Appropriate",
+     "description": "Explains that the Civil War, with the split between North and South, threatened the nation's survival."
+    },
+    {
+     "points": 1,
+     "label": "Partial",
+     "description": "Mentions the Civil War without linking it to the threat, OR mentions the split without the war, OR has a significant inaccuracy."
+    },
+    {
+     "points": 0,
+     "label": "Inappropriate",
+     "description": "Doesn't explain why the nation was in danger."
+    }
+   ],
+   "keyPoints": [
+    "The Civil War was being fought (1863)",
+    "Southern states had seceded, splitting the Union between North and South",
+    "If the Confederacy won, the United States would be permanently divided and might not survive as one nation",
+    "Lincoln saw the war as a test of whether a democracy ('government of the people') could survive"
+   ],
+   "modelAnswer": "Lincoln gave the speech in 1863, in the middle of the Civil War. Southern states had seceded and formed the Confederacy, splitting the country in two. If the South won, the United States would be permanently broken apart. Lincoln saw the war as a test of whether a democratic government, 'of the people, by the people, for the people,' could survive at all.",
+   "source": {
+    "label": "NAEP 2006 U.S. History, Grade 8 · 2006-8H8 #8",
+    "naepId": "H034702",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 U.S. History Assessment."
+   }
+  }
+ ]
+}

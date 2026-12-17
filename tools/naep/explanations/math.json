@@ -1,0 +1,387 @@
+{
+ "6741": {
+  "why": "Round 2.7 ounces up to 3 ounces. The first ounce costs 33¢ and the other 2 ounces cost 22¢ each: 33 + 2 × 22 = 77 cents. Answer A (55¢) rounds down to 2 ounces, and B (66¢) charges 22¢ for all three ounces."
+ },
+ "6759": {
+  "why": "40% of 13 is 0.40 × 13 = 5.2, or about 5 people. Answer D (7) is the number who would keep their reservations (60% of 13 ≈ 7.8 rounds to 8, and 13 − 5 = 8)."
+ },
+ "6764": {
+  "why": "Raising the tens digit by one adds 10. Lowering the thousands digit by one subtracts 1,000. Net change: +10 − 1,000 = −990, so the number decreased by 990 (37,241 becomes 36,251). B ignores the tens change, and C subtracts the 10 instead of adding it."
+ },
+ "7313": {
+  "why": "Multiply each drawing length by 3 feet per inch: 5 × 3 = 15 feet and 3 × 3 = 9 feet. The other choices scale only one side, or neither."
+ },
+ "7318": {
+  "why": "The tax is $42 per $1,000. Divide the tax by the rate: $5,250 ÷ 42 = 125, so the property is worth 125 thousands, or $125,000."
+ },
+ "9823": {
+  "why": "Floor area = 25 × 35 = 875 square feet. 875 ÷ 64 ≈ 13.7 rolls. You can't buy part of a roll, and 13 rolls would leave a gap, so round up to 14."
+ },
+ "9826": {
+  "why": "The truck still needs 150,000 − 119,866 = 30,134 miles. At 40,000 miles a year, that is 40,000 ÷ 12 ≈ 3,333 miles a month. 30,134 ÷ 3,333 ≈ 9 months, which is between 8 and 10 months."
+ },
+ "6743": {
+  "why": "The rectangle's area is 2 × 18 = 36. A square with area 36 has sides of √36 = 6, because 6 × 6 = 36. Check the others: 4 × 4 = 16 and 8 × 8 = 64, so neither matches."
+ },
+ "6746": {
+  "why": "Find the total number of boxes, not the average of the two averages. Class A sold 10 × 4 = 40 and class B sold 15 × 9 = 135, a total of 175 boxes. 175 ÷ 25 students = 7. Answer C (6½) is the trap: it averages 4 and 9 as if the classes were the same size."
+ },
+ "7314": {
+  "why": "The two patients are independent, so multiply the probabilities: 0.90 × 0.90 = 0.81. Answer E (0.90) is the chance for just one patient."
+ },
+ "9822": {
+  "why": "Range = high − low. A: 72 − 50 = 22. B: 15. C: 11. D: 13. E: 20. City A has the largest range. City E has the highest temperature, but that isn't the same as the largest range."
+ },
+ "11573": {
+  "why": "Mean = total ÷ number of tests, so number of tests = total ÷ mean = 581 ÷ 83 = 7."
+ },
+ "11571": {
+  "why": "A ratio of 8 to 7 splits the tokens into 8 + 7 = 15 equal parts. 135 ÷ 15 = 9 tokens per part, so Rima has 8 × 9 = 72 (and Eric has 63). Answer E (120) is 135 × 8 ÷ 9, which is a misreading."
+ },
+ "11542": {
+  "why": "Moving the decimal point one place left divides by 10, which gives 10%. Doubling that gives 20%. For example, a $30.00 bill becomes $3.00, then $6.00, and $6 is 20% of $30."
+ },
+ "10150": {
+  "why": "Hourly rate = $288 ÷ 40 = $7.20. This week: 29 × $7.20 = $208.80. Answer C ($203) uses $7.00 per hour."
+ },
+ "25231": {
+  "why": "30% off means you pay 70%: 0.70 × $49.99 = $34.993, or $34.99. Answer A ($14.99) is the discount itself, not the new price.",
+  "choices": [
+   "$14.99",
+   "$19.99",
+   "$34.99",
+   "$48.49",
+   "$49.69"
+  ]
+ },
+ "10158": {
+  "why": "The largest circle that fits in a square touches all four sides, so its diameter equals the side, 36 inches. The radius is half the diameter: 18 inches. E (36) is the diameter, not the radius."
+ },
+ "6844": {
+  "why": "10% of 90 is 9, so the company grew by 9 employees: 90 + 9 = 99. (Or multiply by 1.10: 90 × 1.1 = 99.) Answer A is only the increase, and B subtracts it."
+ },
+ "25236": {
+  "why": "Use V = πr²h. The radius is half the diameter: 8 ÷ 2 = 4 inches. V = π × 4² × 12 = 192π ≈ 603 cubic inches. E (2,413) uses 8 as the radius, which is a common mistake.",
+  "choices": [
+   "151 cubic inches",
+   "302 cubic inches",
+   "452 cubic inches",
+   "603 cubic inches",
+   "2,413 cubic inches"
+  ]
+ },
+ "11576": {
+  "why": "The mean uses every value, so lowering one weight by 4 pounds lowers the mean. The changed dog was the lightest (31 lb), and it is still the lightest, so the maximum, the mode, the median and the quartiles all stay put. (The minimum changed, but it's not a choice.)"
+ },
+ "6744": {
+  "why": "In a box plot, the right edge of the box is the third quartile (Q3). Three-fourths (75%) of the data falls below it. Here Q3 = 33 mpg. 24 is Q1, the point a quarter of the cars fall below."
+ },
+ "10152": {
+  "why": "There are 3 choices for the first digit, then 2 left for the second and 1 for the third: 3 × 2 × 1 = 6 (456, 465, 546, 564, 645, 654). Answer E (27) allows repeated digits, but each digit is used exactly once."
+ },
+ "45660": {
+  "choices": [
+   "−11",
+   "−5",
+   "5",
+   "11",
+   "24"
+  ],
+  "why": "Subtracting 8 means moving 8 steps left on the number line from −3: −3 − 8 = −11. Another way: −3 − 8 = −3 + (−8) = −11. Answer B (−5) adds 8 instead of subtracting it."
+ },
+ "11750": {
+  "why": "A ½ power means square root: 16^(1/2) = 4. Then cube it: 4³ = 4 × 4 × 4 = 64. Answer C (48) is 16 × 3, which treats the exponents as multiplication."
+ },
+ "7310": {
+  "why": "Apply the rule \"double it and add 1\" three times. Term 1 = ½. Term 2 = 2(½) + 1 = 2. Term 3 = 2(2) + 1 = 5. Term 4 = 2(5) + 1 = 11. Answer C (5) is the 3rd term."
+ },
+ "7311": {
+  "why": "Fred is one year older than Byron, so Byron = F − 1. Rosa is twice Byron's age, so Rosa = 2(F − 1). Pay attention to the order: Rosa first, then Byron."
+ },
+ "7319": {
+  "why": "\"Initial\" means t = 0. Any number to the 0 power is 1, so 500 × 2⁰ = 500 × 1 = 500 bacteria."
+ },
+ "7322": {
+  "why": "In C = 2.50y + 13, the 2.50 is the slope, meaning the price goes up $2.50 each year. Over 2 years that is 2 × $2.50 = $5. The 13 is today's starting price, not part of the increase. D ($18) is the total price after two years, not the increase."
+ },
+ "6745": {
+  "why": "Add the two equations so the y-terms cancel: (x + 2y) + (x − 2y) = 17 + 3, so 2x = 20 and x = 10. (Then y = 3.5, which gives the distractor 3½ in A.)"
+ },
+ "6766": {
+  "why": "From the second equation, y = 2x − 7. Substitute into the first: x + 2(2x − 7) = 1, so 5x − 14 = 1 and x = 3. Check: y = −1, and 3 + 2(−1) = 1 ✓, 2(3) − (−1) = 7 ✓."
+ },
+ "10122": {
+  "why": "Expanding gives (a + b)(x + y) = ax + ay + bx + by, which is four terms. D (ax + by) leaves out ay and bx, so it isn't equal. A, B and E are partial or full expansions, and C just swaps the order inside each parentheses."
+ },
+ "9827": {
+  "why": "Start with n, take away the 4 she gave away and the 5 she kept: n − 4 − 5. Split what's left among 3 friends: (n − 4 − 5) ÷ 3. The subtraction happens before the division, so it all goes on top of the fraction (choice B)."
+ },
+ "11749": {
+  "why": "Replace every x with 5: f(5) = (5 − 1) ÷ 5 = 4/5."
+ },
+ "10834": {
+  "why": "Robert has x books and Marie has twice as many, 2x. Together: x + 2x = 18. B adds 2 instead of doubling, and D leaves out Robert's books."
+ },
+ "10836": {
+  "why": "In y = mx + b, b is the y-intercept and m is the slope. Passing through (0, 5) means b = 5. A negative slope means m < 0. Only y = −5x + 5 has both."
+ },
+ "10841": {
+  "why": "Substitute x = 4 and y = k: 3(4) + 2k = 12, so 12 + 2k = 12, 2k = 0 and k = 0."
+ },
+ "10844": {
+  "why": "In y = 800 − 50x, the starting amount is 800 gallons. The −50 is the rate of change: each hour the tank loses 50 gallons. So it's emptying at 50 gallons per hour. 800 is how much is in the tank at the start, not a rate."
+ },
+ "10134": {
+  "why": "Each adult costs $7.50, so x adults cost 7.50x. Each child costs $4.75, so y children cost 4.75y. Total: T = 7.50x + 4.75y. C mixes up which price goes with which group."
+ },
+ "10143": {
+  "why": "d = 0.055r² = 0.055 × 60² = 0.055 × 3,600 = 198 feet. Square the speed before multiplying. A (330) comes from (0.055 × 60) × 100, and D (6.6) skips the squaring."
+ },
+ "11562": {
+  "why": "Each time x goes up 1, y goes up 2, so the slope is 2. Going back one step from (1, 3) gives (0, 1), so the y-intercept is 1. That makes y = 2x + 1. Check: 2(4) + 1 = 9 ✓."
+ },
+ "25239": {
+  "why": "In d = 375 + 50n, when n = 0 (no bowls) the cost is d = 375. That's a fixed starting cost of $375. Each bowl adds $50, so C (decreases) and D ($375 per bowl) are backwards, and E adds the two numbers together.",
+  "choices": [
+   "Without making any clay bowls, Jessica's total cost is $50.",
+   "Without making any clay bowls, Jessica's total cost is $375.",
+   "Each clay bowl Jessica makes decreases her total cost by $50.",
+   "Each clay bowl Jessica makes increases her total cost by $375.",
+   "Each clay bowl Jessica makes costs $425."
+  ]
+ },
+ "10120": {
+  "why": "The points rise from about $35,000 at age 20 to about $60,000 at age 45, an increase of about $1,000 per year. That makes the slope about 1,000. Check C: y = 1,000(20) + 15,000 = $35,000 ✓, and y = 1,000(45) + 15,000 = $60,000 ✓. B would put a 20-year-old at only $20,000, and the 10,000 slopes are far too steep."
+ },
+ "10838": {
+  "why": "The curve gets steeper as the interest rate rises (it bends upward), so the biggest jump in months over any 2-percentage-point interval is at the high end, from 15% to 17%."
+ },
+ "11574": {
+  "why": "At first two hoses fill the tank, so the depth rises quickly (a steep line). After one hose is turned off, water comes in at half the rate, so the line keeps rising but is less steep. The tank is rectangular, so each piece is straight, not curved. That's graph C."
+ },
+ "6738": {
+  "why": "As minutes go up, calories go up by fairly steady amounts (37, 42, 49, 58, 64, 70), so the graph should be a line rising to the right. A is flat and B and D decrease, so they show the opposite."
+ },
+ "11544": {
+  "why": "−2n ≥ n + 6. Subtract n from both sides: −3n ≥ 6. Divide by −3 and flip the inequality sign, because dividing by a negative reverses it: n ≤ −2. B is the answer you get if you forget to flip the sign."
+ },
+ "10123": {
+  "why": "Convert everything to gallons. 64 ounces = ½ gallon. 16 pints = 2 gallons. 5 quarts = 1¼ gallons. 2 quarts = ½ gallon. The 1-gallon bottle is 1 gallon. The 16-pint jug holds the most."
+ },
+ "11547": {
+  "why": "6 : 5 : 2 makes 6 + 5 + 2 = 13 equal parts. 78 ÷ 13 = 6 people per part, so adults = 2 parts × 6 = 12. Answer A (6) is the size of one part."
+ },
+ "11536": {
+  "why": "$0.99 buys 20 pencils. $3.00 covers three groups of $0.99 ($2.97), with only 3¢ left over. 3 × 20 = 60 pencils."
+ },
+ "25238": {
+  "choices": [
+   "32 grams",
+   "450 grams",
+   "670 grams",
+   "1,250 grams",
+   "8,800 grams"
+  ],
+  "why": "Sugar per liter = 750 ÷ 20 = 37.5 grams. For 12 liters: 12 × 37.5 = 450 grams. (Or scale by 12/20 = 0.6, and 0.6 × 750 = 450.) D (1,250) scales up instead of down."
+ },
+ "11555": {
+  "why": "Perimeter = 2(length + width), so 44 = 2(14 + w), which gives 22 = 14 + w and w = 8. Area = 14 × 8 = 112 m². E (196) treats the rectangle as a 14 × 14 square."
+ },
+ "7306": {
+  "why": "Similar figures have the same shape, meaning equal angles and proportional sides. Every equilateral triangle has three 60° angles, so any two are similar. Two isosceles or two right triangles can have different angles, and rectangles or parallelograms can have different length-to-width ratios."
+ },
+ "6756": {
+  "why": "The back wall is 48 ft. The front is made of the 12-ft jut plus the unlabeled wall, and together they must also span 48 ft: 48 − 12 = 36 ft. (The 6-ft step is why the left side, 30, is 6 ft longer than the right side, 24.)"
+ },
+ "6739": {
+  "why": "The angles of any triangle add up to 180°. ∠B = 180° − 55° − 75° = 50°."
+ },
+ "10145": {
+  "why": "Matching sides of similar figures share one scale factor. PQ corresponds to AB: 9 ÷ 6 = 1.5. QR corresponds to BC, so QR = 12 × 1.5 = 18."
+ },
+ "10155": {
+  "why": "Count the full squares in the shaded region, then pair up partial squares into whole ones. The region covers about 42 squares. Each square is 25 m², so the area is about 42 × 25 = 1,050 m²."
+ },
+ "45649": {
+  "choices": [
+   "Maximum",
+   "Mean",
+   "Median",
+   "Mode",
+   "Range"
+  ],
+  "why": "Add 240 to 80, 80, 90, 100, 120, 160. The maximum (160 → 240) and range (80 → 160) change. The mean rises because the sum grows. The median moves from 95 to 100. The mode is still 80, because 80 is still the only value that appears twice."
+ },
+ "25233": {
+  "choices": [
+   "2",
+   "3",
+   "6",
+   "12",
+   "20"
+  ],
+  "why": "Old mean: (83 + 97 + 80 + 87 + 93) ÷ 5 = 440 ÷ 5 = 88. New mean: (440 + 100) ÷ 6 = 540 ÷ 6 = 90. The mean increased by 90 − 88 = 2 points. Answer D (12) is how far 100 is above the old mean, but that extra is spread over 6 tests."
+ },
+ "11554": {
+  "why": "\"More than 25 seconds\" means 26 or higher. In the 2| row, the four 7s are 27, 27, 27, 27 (the 25 itself doesn't count). In the 3| row, 32 and 33 also count. 4 + 2 = 6 students."
+ },
+ "7315": {
+  "why": "Vote percentages are parts of one whole that add up to 100%, and a circle (pie) graph shows exactly that. Line graphs show change over time, and scatterplots show two variables for each item."
+ },
+ "6740": {
+  "why": "Out of 1,000 spins, R came up 491 times (about ½), Y 352 times (about ⅓), and G 157 times (about ⅙). So the spinner should be half R, with Y bigger than G. That's spinner A. B and C have equal Y and G sections, and E has three equal sections."
+ },
+ "11537": {
+  "why": "Of the 6 equal sectors, 3 are red and 2 are blue, so 5 sectors are red or blue. P = 5/6. B (2/3) counts only red and blue as two out of three colors, ignoring how many of each there are."
+ },
+ "106259": {
+  "choices": [
+   "{(H, T), (1, 2, 3, 4)}",
+   "{(H, T), (1, 3), (2, 4)}",
+   "{(H, 1), (H, 3), (T, 2), (T, 4)}",
+   "{(H, 2), (H, 4), (T, 1), (T, 3)}",
+   "{(H, 1), (H, 2), (H, 3), (H, 4), (T, 1), (T, 2), (T, 3), (T, 4)}"
+  ],
+  "why": "A sample space lists every possible (coin, marble) result. Heads sends you to bag A, which only has marbles 1 and 3, and tails sends you to bag B, which has 2 and 4. So the outcomes are (H,1), (H,3), (T,2), (T,4). E includes impossible pairs like (H,2), and D pairs each coin side with the wrong bag.",
+  "alt": "Bag A holds two marbles labeled 1 and 3. Bag B holds two marbles labeled 2 and 4. In a game, a player first tosses a fair coin and then picks a marble from one of the bags. Heads (H): choose a marble from bag A. Tails (T): choose a marble from bag B. Which of the following sets shows the sample space for the game?"
+ },
+ "10135": {
+  "why": "After 2 marbles are taken, 10 remain. A 2/10 chance of green means exactly 2 green marbles are left. There were 3, so exactly one of the first two marbles was green. Only A (one yellow, one green) fits."
+ },
+ "11565": {
+  "why": "A year and a half is 18 months. 18 × ¼ = 4.5 pounds gained. Going back in time, subtract: 75.5 − 4.5 = 71.0 pounds. E adds the gain instead of subtracting it."
+ },
+ "25214": {
+  "choices": [
+   "1/25 off the regular price",
+   "1/5 off the regular price",
+   "1/4 off the regular price",
+   "1/3 off the regular price",
+   "2/5 off the regular price"
+  ],
+  "why": "25 percent means 25 out of 100, and 25/100 simplifies to 1/4. So 25% off is the same as one-fourth off. A (1/25) is the usual trap of reading the 25 as the denominator."
+ },
+ "45659": {
+  "choices": [
+   "3 to 5",
+   "5 to 3",
+   "5 to 8",
+   "8 to 3",
+   "8 to 5"
+  ],
+  "why": "8 students − 3 girls = 5 boys. Girls to boys, in that order, is 3 to 5. B reverses the order, and E compares all students to boys."
+ },
+ "10139": {
+  "why": "2n is always even, because any integer times 2 is even. Adding 1 to an even number always gives an odd number, so 2n + 1 is always odd. The others depend on n: for example, n + 1 is even when n = 1, and 3n is even when n = 2."
+ },
+ "10141": {
+  "why": "Profit = Income − Expenses = $1,000,000 − $800,000 = $200,000. Convert to yen: 200,000 × 127 ≈ 25,400,000, or about 25,000,000 yen. B is the profit in dollars, not yen."
+ },
+ "7307": {
+  "why": "\"Given that it's brown\" means you only look at the brown puppies: 1 male + 3 female = 4. P(male | brown) = 1/4. B (2/7) is the fraction of all puppies that are male."
+ },
+ "6771": {
+  "why": "Factor: x² + 7x + 6 = (x + 1)(x + 6). It equals 0 at x = −6 and x = −1. This parabola opens upward, so it's ≥ 0 outside those roots: x ≤ −6 or x ≥ −1. A is the interval where it's negative, and E uses the wrong signs on the roots."
+ },
+ "10128": {
+  "why": "Common denominator (x + 2)(x + 1) = x² + 3x + 2. The numerator is 1(x + 1) − 2(x + 2) = x + 1 − 2x − 4 = −x − 3. Result: (−x − 3)/(x² + 3x + 2). E forgets to distribute the minus sign to the −4."
+ },
+ "9829": {
+  "why": "Keep averaging the last two terms: (24 + 16)/2 = 20 (5th), (16 + 20)/2 = 18 (6th), (20 + 18)/2 = 19 (7th). 19 is the first odd term, so the answer is the 7th term."
+ },
+ "10846": {
+  "why": "Subtracting a negative is the same as adding a positive: a − b = a + |b|. That's a positive number plus a positive number, which is always positive. ab is negative, and a + b can be either sign (try a = 1, b = −5 or a = 5, b = −1)."
+ },
+ "10136": {
+  "why": "n + 18 = 23 means n = 5. Rewriting it as 23 = n − 18 changes the meaning: that would make n = 41. Every other choice is just a rearrangement and still gives n = 5."
+ },
+ "10156": {
+  "why": "Perimeter means adding all four sides: m + k + m + k = 2m + 2k = 2(m + k). So 2(m + k) = 1,523. B doubles only the width, C is half the perimeter, and D (mk) is the area."
+ },
+ "11556": {
+  "why": "The line crosses the y-axis at 4 and rises 1 for every 1 to the right, so its equation is y = x + 4. Check D: 3 + 4 = 7 ✓, 2 + 4 = 6 ✓, −2 + 4 = 2 ✓. Every other group contains a point that fails, for example (2, 2) in C."
+ },
+ "45668": {
+  "choices": [
+   "m = 45d",
+   "m = 315d",
+   "m = 315 + d",
+   "m = 315/d",
+   "m = 45/d"
+  ],
+  "why": "Minutes per day = 315 ÷ 7 = 45. After d days she has exercised 45 times d minutes, so m = 45d. B would mean 315 minutes every day, and D gets smaller as days increase, which makes no sense."
+ },
+ "106266": {
+  "choices": [
+   "T = 340,080m",
+   "T = 340,000.80m",
+   "T = 0.80m × 340,000",
+   "T = 0.80m + 340,000",
+   "T = 0.80 + 340,000m"
+  ],
+  "why": "The bus costs $340,000 once, plus $0.80 for every mile. Fuel for m miles is 0.80m, so the total is T = 0.80m + 340,000. Multiplying the two (C) or attaching m to the purchase price (E) treats the one-time cost as if it repeats every mile.",
+  "alt": "Cost information for a traditional bus: fuel cost $0.80 per mile; purchase cost $340,000. Which equation represents the total cost, T, of the traditional bus based on the fuel cost when it has traveled m miles and on the purchase cost?"
+ },
+ "11575": {
+  "why": "y goes up 6 when x goes up 2, so the slope must be 6 ÷ 2 = 3. y = 3x has slope 3. The others have slope 4 or 6. Check: x = 0 gives 0, x = 2 gives 6 ✓."
+ },
+ "6765": {
+  "why": "−f(x) flips every y-value to its opposite, which reflects the graph across the x-axis. f(x) = 2x³ rises from lower left to upper right through the origin, so −f(x) falls from upper left to lower right through the origin. That's graph A. The other choices are reflections across the y-axis, sideways stretches, or shifts away from the origin."
+ },
+ "7316": {
+  "why": "(x + 2)(x + 4) is the area of a rectangle with sides x + 2 and x + 4. Splitting each side into its parts makes four regions: x·x, 2·x, 4·x and 2·4 = 8. That's the area model in E."
+ },
+ "45657": {
+  "choices": [
+   "Graph A",
+   "Graph B",
+   "Graph C",
+   "Graph D",
+   "Graph E"
+  ],
+  "why": "A linear function's graph is a single straight line that isn't vertical. Graph E is the only straight line. A and B zigzag, C bends at two corners, and D is a V shape (an absolute-value graph), so none of those are linear."
+ },
+ "106260": {
+  "choices": [
+   "x = 3y + 4",
+   "x = 7",
+   "y = 5",
+   "y = x²",
+   "y + 2 = 3x"
+  ],
+  "why": "y = x² has a squared variable, so its graph is a curve (a parabola), not a line. x = 7 is a vertical line, y = 5 is horizontal, and A and E can be rearranged into y = mx + b form, so all of those are lines.",
+  "alt": "Which of the following equations does NOT represent a line in the xy-plane?"
+ },
+ "106262": {
+  "choices": [
+   "(−2, 1)",
+   "(1, 0)",
+   "(1, −3)",
+   "(2, 2)",
+   "(3, 1)"
+  ],
+  "why": "Find each distance from (1, 1). (−2, 1) is 3 units left. (1, 0) is 1 unit down. (1, −3) is 4 units down. (3, 1) is 2 units right. (2, 2) is a diagonal of √2 ≈ 1.4. The farthest is (1, −3), at 4 units.",
+  "alt": "Which of the following points is farthest from (1, 1) on the xy-plane? (A blank coordinate grid from -5 to 5 is provided for sketching.)"
+ },
+ "11552": {
+  "why": "\"Twice as many as the car\" is 2c. \"4 more than\" that is 2c + 4. Watch the order: E (4c + 2) swaps the numbers, and C subtracts instead of adding."
+ },
+ "11540": {
+  "why": "80n means 80 times n. If each candy bar costs 80¢ and you buy n of them, the total is 80 × n cents. An increase or decrease of 80 (A, B) would be n + 80 or n − 80, and splitting a cost (C, D) would mean dividing."
+ },
+ "10149": {
+  "why": "Constant speed means the speed doesn't change, so the graph is a flat line at some positive speed (she's already running, so it doesn't start at 0). Then speed gradually increases, so the line rises. That's graph D. B starts at speed 0 and rises from the start."
+ },
+ "11580": {
+  "why": "h = 73 + 2.5t = 73 + 2.5(400) = 73 + 1,000 = 1,073 cm. Multiply before adding (order of operations). D (1,000) forgets the 73."
+ },
+ "10837": {
+  "why": "Reflecting over the y-axis flips left and right: the x-coordinate changes sign and y stays the same. (3, 7) → (−3, 7). C is a reflection over the x-axis, and A is a rotation of 180°."
+ },
+ "11572": {
+  "why": "The midpoint is the average of the endpoints: (A + 3) ÷ 2 = −5, so A + 3 = −10 and A = −13. Check: B is 8 units to the right of −5, so A must be 8 units to the left: −5 − 8 = −13."
+ },
+ "11545": {
+  "why": "Line ℓ rises from lower left to upper right, so its slope is positive. It crosses the y-axis below the x-axis, so the y-intercept is negative. That's answer B."
+ }
+}

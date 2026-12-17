@@ -1,0 +1,245 @@
+{
+  "id": "science-generated-2-quick",
+  "title": "Science · AI Quick Check",
+  "description": "A 16-question check of the core skills the Science test rewards: reading graphs, reasoning about experiments, and applying a few key formulas and concepts.",
+  "timeMinutes": 35,
+  "difficulty": "Mixed",
+  "generatedBy": "Claude Opus 5.5",
+  "createdAt": "2026-12-17",
+  "passages": {
+    "p-enzyme": "<h4>Enzyme activity and temperature</h4><p>Enzymes are proteins that speed up chemical reactions in living things. A student measured how active a human digestive enzyme was at different temperatures. The results are shown in the graph.</p>"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "topic": "Life Science",
+      "skill": "Interpret a graph",
+      "difficulty": "Medium",
+      "passage": "p-enzyme",
+      "html": "<p>Which conclusion is best supported by the graph?</p>",
+      "chart": {
+        "type": "line",
+        "title": "Enzyme activity at different temperatures",
+        "xLabel": "Temperature (°C)",
+        "yLabel": "Relative activity",
+        "labels": ["10", "20", "30", "37", "45", "55"],
+        "series": [{ "name": "Activity", "values": [15, 35, 60, 90, 50, 10] }]
+      },
+      "choices": [
+        "The enzyme is most active near 37 °C, and its activity drops at higher temperatures.",
+        "The enzyme's activity always increases as temperature rises.",
+        "The enzyme works best at 10 °C.",
+        "Temperature has no effect on the enzyme."
+      ],
+      "answer": 0,
+      "explanation": "Activity climbs to a peak of 90 at 37 °C, which is normal human body temperature, then falls to 50 at 45 °C and 10 at 55 °C. So it doesn't always increase, and it is lowest near the ends of the range."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "topic": "Life Science",
+      "skill": "Explain a result",
+      "difficulty": "Medium",
+      "passage": "p-enzyme",
+      "html": "<p>What is the best explanation for why the enzyme's activity drops sharply above 45 °C?</p>",
+      "choices": [
+        "The enzyme gets used up faster at low temperatures.",
+        "Higher temperatures always speed up reactions.",
+        "High heat changes the enzyme's shape, so it can no longer work well.",
+        "The enzyme turns into glucose when heated."
+      ],
+      "answer": 2,
+      "explanation": "An enzyme's shape lets it fit the molecules it acts on. Too much heat breaks the bonds that hold that shape, which is called denaturing, so the enzyme stops working. If heat always sped up reactions, activity would keep rising."
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "topic": "Life Science",
+      "skill": "Causes of disease",
+      "difficulty": "Medium",
+      "html": "<p>Which <b>two</b> diseases are caused by viruses?</p>",
+      "choices": ["Strep throat", "Influenza (the flu)", "Type 2 diabetes", "COVID-19", "Scurvy"],
+      "answer": [1, 3],
+      "explanation": "Influenza and COVID-19 are caused by viruses. Strep throat is a bacterial infection, type 2 diabetes is a non-infectious metabolic disease, and scurvy is caused by a lack of vitamin C."
+    },
+    {
+      "id": "q4",
+      "type": "dropdown",
+      "topic": "Life Science",
+      "skill": "Genes and DNA",
+      "difficulty": "Easy",
+      "html": "<p>Genes are segments of [[1]] that are found mainly in the [[2]] of a cell.</p>",
+      "blanks": [
+        { "options": ["DNA", "glucose", "fat"], "answer": 0 },
+        { "options": ["cell membrane", "nucleus", "vacuole"], "answer": 1 }
+      ],
+      "explanation": "Genes are sections of DNA that code for traits. In plant and animal cells, most DNA is stored in the nucleus."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "topic": "Life Science",
+      "skill": "Body systems",
+      "difficulty": "Easy",
+      "html": "<p>Which body system carries oxygen from the lungs to cells throughout the body?</p>",
+      "choices": ["Digestive system", "Circulatory system", "Nervous system", "Skeletal system"],
+      "answer": 1,
+      "explanation": "The circulatory system (the heart, blood, and blood vessels) moves oxygen-rich blood from the lungs to every cell. The respiratory system brings oxygen into the lungs, and the circulatory system delivers it."
+    },
+    {
+      "id": "q6",
+      "type": "choice",
+      "topic": "Life Science",
+      "skill": "Ecosystem effects",
+      "difficulty": "Medium",
+      "html": "<p>Zebra mussels are an invasive species in the Great Lakes. They filter huge amounts of plankton out of the water. What is the most likely effect on native fish that feed on plankton?</p>",
+      "choices": [
+        "They will have more food to eat.",
+        "There will be no effect on them.",
+        "They will switch to eating sand.",
+        "Their food supply will shrink, so their numbers may decline."
+      ],
+      "answer": 3,
+      "explanation": "Zebra mussels compete with the native fish for the same food. With less plankton available, fewer fish can be supported, so their populations are likely to fall."
+    },
+    {
+      "id": "q7",
+      "type": "number",
+      "topic": "Physical Science",
+      "skill": "Calculate work",
+      "difficulty": "Easy",
+      "html": "<p>A worker pushes a box across the floor with a force of 50 newtons for a distance of 8 meters. How much work does the worker do, in joules? (Work = force × distance)</p>",
+      "answer": 400,
+      "unit": "J",
+      "explanation": "Work = force × distance = 50 N × 8 m = 400 J."
+    },
+    {
+      "id": "q8",
+      "type": "choice",
+      "topic": "Physical Science",
+      "skill": "pH scale",
+      "difficulty": "Easy",
+      "html": "<p>A solution has a pH of 3. How is it classified?</p>",
+      "choices": ["Acidic", "Neutral", "Basic", "It can't be classified without more information"],
+      "answer": 0,
+      "explanation": "The pH scale runs from 0 to 14. Below 7 is acidic, 7 is neutral (pure water), and above 7 is basic. A pH of 3 is strongly acidic, like lemon juice or vinegar."
+    },
+    {
+      "id": "q9",
+      "type": "choice",
+      "topic": "Physical Science",
+      "skill": "Series circuits",
+      "difficulty": "Medium",
+      "html": "<p>Two light bulbs are connected in a <b>series</b> circuit with a battery. One bulb burns out. What happens to the other bulb?</p>",
+      "choices": [
+        "It stays lit at the same brightness.",
+        "It goes out, because the circuit is now broken.",
+        "It gets brighter.",
+        "It flickers on and off."
+      ],
+      "answer": 1,
+      "explanation": "A series circuit has only one path for the current. A burned-out bulb breaks that path, so current stops flowing to every part of the circuit. In a parallel circuit, the other bulb would stay lit."
+    },
+    {
+      "id": "q10",
+      "type": "dropdown",
+      "topic": "Physical Science",
+      "skill": "Changes of state",
+      "difficulty": "Easy",
+      "html": "<p>When a gas cools and turns into a liquid, the process is called [[1]]. During this change, the gas particles [[2]] energy.</p>",
+      "blanks": [
+        { "options": ["evaporation", "condensation", "sublimation", "melting"], "answer": 1 },
+        { "options": ["gain", "lose"], "answer": 1 }
+      ],
+      "explanation": "Condensation is a gas becoming a liquid. It happens when particles lose energy, slow down, and move closer together. Evaporation is the reverse, liquid to gas, and particles gain energy."
+    },
+    {
+      "id": "q11",
+      "type": "choice",
+      "topic": "Physical Science",
+      "skill": "Heat transfer",
+      "difficulty": "Easy",
+      "html": "<p>A metal spoon is left in a pot of hot soup, and soon the handle feels hot. How did the heat reach the handle?</p>",
+      "choices": ["Conduction", "Convection", "Radiation", "Insulation"],
+      "answer": 0,
+      "explanation": "Conduction is heat moving through direct contact, from particle to particle, which is how heat travels along a solid metal spoon. Convection happens in moving fluids, and radiation travels as waves, like heat from the Sun."
+    },
+    {
+      "id": "q12",
+      "type": "choice",
+      "topic": "Physical Science",
+      "skill": "Half-life",
+      "difficulty": "Medium",
+      "html": "<p>A radioactive isotope has a half-life of 5 years. A sample starts with 80 grams. How much of the isotope is left after 15 years?</p>",
+      "choices": ["40 g", "20 g", "10 g", "0 g"],
+      "answer": 2,
+      "explanation": "15 years is three half-lives (15 ÷ 5 = 3). 80 g → 40 g → 20 g → 10 g.",
+      "wrong": { "3": "Each half-life removes only half of what's left, so the amount never reaches zero in a few steps." }
+    },
+    {
+      "id": "q13",
+      "type": "choice",
+      "topic": "Earth & Space Science",
+      "skill": "Use data to evaluate solutions",
+      "difficulty": "Hard",
+      "html": "<p>The graph shows how one household uses water each day. Which change would save the <b>most</b> water per day?</p>",
+      "chart": {
+        "type": "bar",
+        "title": "Daily household water use (sample household)",
+        "xLabel": "Use",
+        "yLabel": "Gallons per day",
+        "labels": ["Toilet", "Shower", "Faucets", "Washing machine", "Leaks"],
+        "series": [{ "name": "Gallons", "values": [40, 26, 26, 22, 12] }]
+      },
+      "choices": [
+        "Fixing all leaks",
+        "Installing a toilet that uses half as much water",
+        "Cutting shower water use by 20%",
+        "Cutting washing-machine water use by 25%"
+      ],
+      "answer": 1,
+      "explanation": "Compare the savings: half of the toilet's 40 gallons is 20 gallons, fixing the leaks saves 12, 20% of 26 for the shower is about 5, and 25% of 22 for the washer is about 5.5. The new toilet saves the most.",
+      "wrong": { "0": "Leaks use 12 gallons, so fixing them saves 12. Halving the toilet's 40 gallons saves 20." }
+    },
+    {
+      "id": "q14",
+      "type": "choice",
+      "topic": "Earth & Space Science",
+      "skill": "Water cycle",
+      "difficulty": "Easy",
+      "html": "<p>In the water cycle, what is the process called when water vapor cools and forms tiny droplets that make clouds?</p>",
+      "choices": ["Evaporation", "Precipitation", "Runoff", "Condensation"],
+      "answer": 3,
+      "explanation": "Condensation turns water vapor (a gas) into liquid droplets, which form clouds. Evaporation is liquid turning to vapor, precipitation is water falling as rain or snow, and runoff is water flowing over land."
+    },
+    {
+      "id": "q15",
+      "type": "number",
+      "topic": "Earth & Space Science",
+      "skill": "Use a rate to find a distance",
+      "difficulty": "Hard",
+      "html": "<p>Light travels about 300,000 kilometers per second. Light from the Sun takes about 8.3 minutes to reach Earth. About how many <b>million</b> kilometers away is the Sun? (Round to the nearest whole number.)</p>",
+      "answer": 149,
+      "tolerance": 2,
+      "unit": "million km",
+      "explanation": "8.3 minutes × 60 = 498 seconds. 498 s × 300,000 km/s = 149,400,000 km, or about 149 million km. (The accepted average is about 150 million km, so 147–151 is counted as correct.)"
+    },
+    {
+      "id": "q16",
+      "type": "choice",
+      "topic": "Earth & Space Science",
+      "skill": "Weather vs. climate",
+      "difficulty": "Easy",
+      "html": "<p>Which statement describes <b>climate</b> rather than weather?</p>",
+      "choices": [
+        "It is raining in Chicago right now.",
+        "Tomorrow will be windy in Boston.",
+        "Phoenix averages less than 10 inches of rain per year.",
+        "A thunderstorm hit Dallas last night."
+      ],
+      "answer": 2,
+      "explanation": "Climate is the long-term average pattern of conditions in a place. Weather is what's happening over hours or days. A yearly average rainfall describes climate, and the other three are short-term weather."
+    }
+  ]
+}

@@ -1,0 +1,452 @@
+{
+  "id": "ss-generated-1",
+  "title": "Social Studies · AI Practice Test 1",
+  "description": "A full-length mix weighted like the real test: about half civics and government, plus U.S. history, economics, and geography. Includes primary sources, a chart, a data table, and drop-down items.",
+  "timeMinutes": 60,
+  "difficulty": "Test-level",
+  "generatedBy": "Claude Opus 5.5",
+  "createdAt": "2026-12-17",
+  "passages": {
+    "p-first-amendment": "<h4>The First Amendment to the U.S. Constitution (1791)</h4><blockquote><p>Congress shall make no law respecting an establishment of religion, or prohibiting the free exercise thereof; or abridging the freedom of speech, or of the press; or the right of the people peaceably to assemble, and to petition the Government for a redress of grievances.</p></blockquote>",
+    "p-tickets": "<h4>Concert ticket market</h4><p>The table shows how many tickets fans want to buy (quantity demanded) and how many tickets the promoter is willing to sell (quantity supplied) at different prices.</p><table><thead><tr><th>Price per ticket</th><th>Quantity demanded</th><th>Quantity supplied</th></tr></thead><tbody><tr><td>$20</td><td>900</td><td>300</td></tr><tr><td>$30</td><td>700</td><td>500</td></tr><tr><td>$40</td><td>600</td><td>600</td></tr><tr><td>$50</td><td>400</td><td>800</td></tr></tbody></table>"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "topic": "Civics & Government",
+      "skill": "Apply a constitutional amendment",
+      "difficulty": "Medium",
+      "passage": "p-first-amendment",
+      "html": "<p>Which government action would most likely be challenged in court as a violation of the First Amendment?</p>",
+      "choices": [
+        "A state requires a permit before a group can hold a parade on a busy highway.",
+        "Congress passes a law that fines newspapers for printing criticism of the President.",
+        "A city lowers the speed limit near an elementary school.",
+        "A county requires all restaurants to pass a health inspection."
+      ],
+      "answer": 1,
+      "explanation": "Punishing newspapers for criticizing the President is a law \"abridging the freedom … of the press,\" which the amendment forbids. Parade permits are generally allowed as reasonable rules about the time, place, and manner of an assembly, and speed limits and health inspections have nothing to do with the freedoms listed.",
+      "wrong": { "0": "Courts usually allow reasonable permit rules for the time, place, and manner of a gathering, as long as they don't target a message." }
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "topic": "Civics & Government",
+      "skill": "Interpret a phrase in a founding document",
+      "difficulty": "Easy",
+      "passage": "p-first-amendment",
+      "html": "<p>The right \"to petition the Government for a redress of grievances\" protects which activity?</p>",
+      "choices": [
+        "Voting in federal elections",
+        "Serving on a jury",
+        "Asking officials to fix a problem, for example by signing and sending a petition",
+        "Owning private property"
+      ],
+      "answer": 2,
+      "explanation": "To petition means to make a formal request, and a \"redress of grievances\" is a fix for a complaint. Signing a petition or writing to officials is exactly that. Voting, jury service, and property rights are protected elsewhere in the Constitution, not by this phrase."
+    },
+    {
+      "id": "q3",
+      "type": "multi",
+      "topic": "Civics & Government",
+      "skill": "Powers of Congress",
+      "difficulty": "Medium",
+      "html": "<p>Which <b>two</b> powers does the Constitution give to Congress?</p>",
+      "choices": ["Declare war", "Grant pardons", "Coin money", "Negotiate treaties", "Veto bills"],
+      "answer": [0, 2],
+      "explanation": "Article I gives Congress the power to declare war and to coin money. Granting pardons, negotiating treaties, and vetoing bills are powers of the President (Article II). The Senate approves treaties, but the President negotiates them."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "topic": "Civics & Government",
+      "skill": "Identify checks and balances",
+      "difficulty": "Easy",
+      "html": "<p>The President nominates a person to the Supreme Court, and the Senate votes not to confirm the nominee. This is an example of</p>",
+      "choices": ["federalism", "popular sovereignty", "judicial review", "checks and balances"],
+      "answer": 3,
+      "explanation": "One branch (the Senate, part of the legislative branch) is limiting an action of another branch (the President), which is checks and balances. Federalism is about sharing power between the national government and the states, and judicial review is the courts striking down laws.",
+      "wrong": { "2": "Judicial review is when courts decide whether a law is constitutional. Here the Senate, not a court, is acting." }
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "topic": "Civics & Government",
+      "skill": "Federalism: reserved powers",
+      "difficulty": "Easy",
+      "html": "<p>Under federalism, some powers are reserved to the states. Which of these is a power held by state governments?</p>",
+      "choices": ["Printing money", "Making treaties with other countries", "Declaring war", "Setting the requirements for a driver's license"],
+      "answer": 3,
+      "explanation": "Licensing drivers is a state power, which is why the rules and the license itself differ from state to state. Printing money, making treaties, and declaring war belong to the national government."
+    },
+    {
+      "id": "q6",
+      "type": "dropdown",
+      "topic": "Civics & Government",
+      "skill": "How a bill becomes a law",
+      "difficulty": "Medium",
+      "html": "<p>A bill must be passed by [[1]] before it is sent to the President. If the President vetoes it, Congress can still make it a law with a [[2]] vote in each chamber.</p>",
+      "blanks": [
+        { "options": ["only the House of Representatives", "only the Senate", "both the House and the Senate", "the Supreme Court"], "answer": 2 },
+        { "options": ["simple majority", "two-thirds", "three-fourths", "unanimous"], "answer": 1 }
+      ],
+      "explanation": "Both chambers of Congress must pass the same bill before it goes to the President. A veto can be overridden only by a two-thirds vote in both the House and the Senate."
+    },
+    {
+      "id": "q7",
+      "type": "choice",
+      "topic": "Civics & Government",
+      "skill": "Draw a conclusion from a graph",
+      "difficulty": "Medium",
+      "html": "<p>The graph shows voter turnout by age group in a city election. Which conclusion is supported by the data?</p>",
+      "chart": {
+        "type": "bar",
+        "title": "Voter turnout by age group (city election, sample data)",
+        "xLabel": "Age group",
+        "yLabel": "Percent who voted",
+        "labels": ["18–29", "30–44", "45–64", "65+"],
+        "series": [{ "name": "Turnout (%)", "values": [46, 58, 68, 72] }]
+      },
+      "choices": [
+        "Turnout was higher in each older age group.",
+        "Most voters aged 18–29 voted in the election.",
+        "Turnout for ages 65+ was double the turnout for ages 18–29.",
+        "Turnout was about the same for every age group."
+      ],
+      "answer": 0,
+      "explanation": "The bars rise steadily: 46%, 58%, 68%, 72%. Only 46% of 18–29 year olds voted, which is less than half, and 72% is not double 46% (double would be 92%).",
+      "wrong": { "2": "Double 46% would be 92%. The 65+ group was 72%." }
+    },
+    {
+      "id": "q8",
+      "type": "choice",
+      "topic": "Civics & Government",
+      "skill": "Identify a founding principle",
+      "difficulty": "Easy",
+      "html": "<p>Read the excerpt from the Declaration of Independence (1776).</p><blockquote><p>…Governments are instituted among Men, deriving their just powers from the consent of the governed…</p></blockquote><p>Which principle does this excerpt express?</p>",
+      "choices": ["Separation of powers", "Federalism", "Popular sovereignty", "Judicial review"],
+      "answer": 2,
+      "explanation": "\"The consent of the governed\" means a government's power comes from the people. That is popular sovereignty. The excerpt says nothing about dividing power among branches or between levels of government."
+    },
+    {
+      "id": "q9",
+      "type": "choice",
+      "topic": "Civics & Government",
+      "skill": "Bill of Rights scenario",
+      "difficulty": "Medium",
+      "html": "<p>Police search a man's home without a warrant or his permission. A judge rules that the evidence they found cannot be used at trial. The judge most likely relied on which amendment?</p>",
+      "choices": [
+        "The Fourth Amendment, which protects against unreasonable searches and seizures",
+        "The First Amendment, which protects freedom of speech",
+        "The Fifth Amendment, which protects against double jeopardy",
+        "The Eighth Amendment, which bans cruel and unusual punishment"
+      ],
+      "answer": 0,
+      "explanation": "The Fourth Amendment protects people from unreasonable searches and generally requires a warrant. Courts often exclude evidence found in an illegal search. The other amendments protect different rights."
+    },
+    {
+      "id": "q10",
+      "type": "choice",
+      "topic": "Civics & Government",
+      "skill": "Structure of Congress",
+      "difficulty": "Easy",
+      "html": "<p>How is the number of members each state has in the House of Representatives decided?</p>",
+      "choices": ["By the state's population", "By the state's land area", "Every state has the same number", "By the number of counties in the state"],
+      "answer": 0,
+      "explanation": "Seats in the House are divided among the states by population, counted every ten years in the census. Equal representation (two per state) is how the Senate works, not the House.",
+      "wrong": { "2": "That describes the Senate, where every state has two senators." }
+    },
+    {
+      "id": "q11",
+      "type": "multi",
+      "topic": "Civics & Government",
+      "skill": "Qualifications for office",
+      "difficulty": "Medium",
+      "html": "<p>Which <b>two</b> are requirements the Constitution sets for a person to become President?</p>",
+      "choices": ["Be at least 35 years old", "Have served in Congress", "Be a natural-born citizen", "Have lived in the U.S. for at least 7 years", "Have a college degree"],
+      "answer": [0, 2],
+      "explanation": "Article II requires the President to be a natural-born citizen, at least 35 years old, and a U.S. resident for at least 14 years (not 7). No government experience or college degree is required."
+    },
+    {
+      "id": "q12",
+      "type": "choice",
+      "topic": "Civics & Government",
+      "skill": "Analyze a primary source",
+      "difficulty": "Hard",
+      "html": "<p>Read the excerpt from <i>Federalist No. 51</i> (1788), written by James Madison.</p><blockquote><p>If men were angels, no government would be necessary. If angels were to govern men, neither external nor internal controls on government would be necessary.</p></blockquote><p>What is Madison's main point?</p>",
+      "choices": [
+        "A free society does not need a government.",
+        "Leaders should be chosen for their good character alone.",
+        "Citizens should obey their leaders without question.",
+        "Because people are not perfect, government is necessary and must also be limited."
+      ],
+      "answer": 3,
+      "explanation": "Madison argues that people aren't angels, so they need government, and the people in government aren't angels either, so government needs controls on its own power. That reasoning supports checks and balances."
+    },
+    {
+      "id": "q13",
+      "type": "choice",
+      "topic": "Civics & Government",
+      "skill": "Fact vs. opinion",
+      "difficulty": "Easy",
+      "html": "<p>Which statement is an <b>opinion</b> rather than a fact?</p>",
+      "choices": [
+        "The Senate has 100 members.",
+        "Senators serve six-year terms.",
+        "Each state elects two senators.",
+        "The Senate is the most important part of the federal government."
+      ],
+      "answer": 3,
+      "explanation": "\"Most important\" is a judgment that people can disagree about. The other three statements can be checked and proven true."
+    },
+    {
+      "id": "q14",
+      "type": "choice",
+      "topic": "Civics & Government",
+      "skill": "Recognize persuasive techniques",
+      "difficulty": "Medium",
+      "html": "<p>Read the campaign flyer.</p><blockquote><p>Mayor Diaz cut the library budget by 20%. Our kids deserve better. Vote for Sam Lee — he'll put families first!</p></blockquote><p>Which best describes how the flyer tries to persuade voters?</p>",
+      "choices": [
+        "It uses a fact about the opponent together with an emotional appeal.",
+        "It presents both candidates' plans in equal detail.",
+        "It relies on data from a neutral research study.",
+        "It explains how the city decides the library budget."
+      ],
+      "answer": 0,
+      "explanation": "The flyer states one fact (a 20% budget cut) and pairs it with emotional language (\"Our kids deserve better,\" \"put families first\"). It never describes Lee's plans or explains the budget process, so it is one-sided."
+    },
+    {
+      "id": "q15",
+      "type": "number",
+      "topic": "Civics & Government",
+      "skill": "Calculate a vote threshold",
+      "difficulty": "Medium",
+      "html": "<p>The House of Representatives has 435 members. If all 435 vote, what is the smallest number of \"yes\" votes needed to override a presidential veto (a two-thirds vote)?</p>",
+      "answer": 290,
+      "explanation": "Two-thirds of 435 is 435 × 2 ÷ 3 = 290. With 290 yes votes, the override has exactly two-thirds."
+    },
+    {
+      "id": "q16",
+      "type": "choice",
+      "topic": "U.S. History",
+      "skill": "Chronological order",
+      "difficulty": "Easy",
+      "html": "<p>Which of these events happened <b>first</b>?</p>",
+      "choices": ["The Constitution was ratified", "The Declaration of Independence was signed", "The Louisiana Purchase", "The Civil War began"],
+      "answer": 1,
+      "explanation": "The Declaration of Independence came first, in 1776. The Constitution was ratified in 1788, the Louisiana Purchase was in 1803, and the Civil War began in 1861."
+    },
+    {
+      "id": "q17",
+      "type": "dropdown",
+      "topic": "U.S. History",
+      "skill": "Civil War and Reconstruction",
+      "difficulty": "Medium",
+      "html": "<p>In 1863, the [[1]] declared enslaved people in the Confederate states to be free. In 1865, the [[2]] Amendment abolished slavery throughout the United States.</p>",
+      "blanks": [
+        { "options": ["Emancipation Proclamation", "Missouri Compromise", "Monroe Doctrine", "Homestead Act"], "answer": 0 },
+        { "options": ["Fifteenth", "Thirteenth", "Nineteenth", "Fourteenth"], "answer": 1 }
+      ],
+      "explanation": "Lincoln's Emancipation Proclamation (1863) applied to the states in rebellion. The Thirteenth Amendment (1865) ended slavery everywhere in the country. The Fourteenth guaranteed citizenship and equal protection, the Fifteenth protected voting rights regardless of race, and the Nineteenth gave women the vote."
+    },
+    {
+      "id": "q18",
+      "type": "choice",
+      "topic": "U.S. History",
+      "skill": "Analyze a speech in context",
+      "difficulty": "Medium",
+      "html": "<p>In his first inaugural address in March 1933, President Franklin D. Roosevelt said:</p><blockquote><p>…the only thing we have to fear is fear itself…</p></blockquote><p>What was Roosevelt most likely trying to do?</p>",
+      "choices": [
+        "Announce that the United States was entering World War II",
+        "Argue for shrinking the federal government",
+        "Warn Americans about the Soviet Union",
+        "Restore public confidence during the Great Depression"
+      ],
+      "answer": 3,
+      "explanation": "In March 1933 the country was in the worst part of the Great Depression, and banks were failing because frightened people were pulling out their money. Roosevelt was trying to calm that panic. The U.S. didn't enter World War II until December 1941, and Roosevelt expanded the government's role rather than shrinking it."
+    },
+    {
+      "id": "q19",
+      "type": "choice",
+      "topic": "U.S. History",
+      "skill": "Landmark Supreme Court cases",
+      "difficulty": "Easy",
+      "html": "<p>What did the Supreme Court decide in <i>Brown v. Board of Education</i> (1954)?</p>",
+      "choices": [
+        "Women have the right to vote.",
+        "\"Separate but equal\" facilities are constitutional.",
+        "Racially segregated public schools are unconstitutional.",
+        "Congress may not regulate trade between states."
+      ],
+      "answer": 2,
+      "explanation": "<i>Brown</i> ruled that separating public school students by race violates the Fourteenth Amendment's equal protection clause. It overturned the \"separate but equal\" rule from <i>Plessy v. Ferguson</i> (1896).",
+      "wrong": { "1": "That was the ruling in Plessy v. Ferguson (1896), which Brown overturned." }
+    },
+    {
+      "id": "q20",
+      "type": "multi",
+      "topic": "U.S. History",
+      "skill": "Causes of a war",
+      "difficulty": "Hard",
+      "html": "<p>Which <b>two</b> events led the United States to enter World War I in 1917?</p>",
+      "choices": [
+        "The attack on Pearl Harbor",
+        "Germany's unrestricted submarine warfare against ships carrying Americans",
+        "The explosion of the USS <i>Maine</i>",
+        "The Zimmermann Telegram, in which Germany proposed an alliance with Mexico"
+      ],
+      "answer": [1, 3],
+      "explanation": "German submarine attacks on ships (including American ones) and the Zimmermann Telegram turned public opinion toward war in 1917. Pearl Harbor (1941) brought the U.S. into World War II, and the USS <i>Maine</i> (1898) led to the Spanish-American War."
+    },
+    {
+      "id": "q21",
+      "type": "choice",
+      "topic": "U.S. History",
+      "skill": "Primary vs. secondary sources",
+      "difficulty": "Easy",
+      "html": "<p>Which is a <b>primary</b> source about the Lewis and Clark expedition (1804–1806)?</p>",
+      "choices": [
+        "A modern encyclopedia article about the expedition",
+        "A journal entry William Clark wrote during the trip",
+        "A documentary film made in 2005",
+        "A historian's biography of Meriwether Lewis"
+      ],
+      "answer": 1,
+      "explanation": "A primary source was created by someone who took part in or witnessed the event, at the time. Clark's journal fits. Encyclopedias, documentaries, and biographies are secondary sources written later by people who studied the event."
+    },
+    {
+      "id": "q22",
+      "type": "choice",
+      "topic": "Economics",
+      "skill": "Find equilibrium",
+      "difficulty": "Easy",
+      "passage": "p-tickets",
+      "html": "<p>At what price is the ticket market in equilibrium?</p>",
+      "choices": ["$20", "$30", "$40", "$50"],
+      "answer": 2,
+      "explanation": "Equilibrium is the price where quantity demanded equals quantity supplied. At $40, both are 600 tickets."
+    },
+    {
+      "id": "q23",
+      "type": "choice",
+      "topic": "Economics",
+      "skill": "Surplus and shortage",
+      "difficulty": "Medium",
+      "passage": "p-tickets",
+      "html": "<p>If the promoter set the price at $50, what would happen?</p>",
+      "choices": ["A shortage of 400 tickets", "A surplus of 400 tickets", "A surplus of 800 tickets", "The market would be in equilibrium"],
+      "answer": 1,
+      "explanation": "At $50, the promoter offers 800 tickets but fans want only 400. There are 800 − 400 = 400 unsold tickets, which is a surplus. A shortage would mean demand is higher than supply.",
+      "wrong": { "0": "A shortage happens when people want more than is offered. At $50 more tickets are offered (800) than wanted (400)." }
+    },
+    {
+      "id": "q24",
+      "type": "choice",
+      "topic": "Economics",
+      "skill": "Opportunity cost",
+      "difficulty": "Medium",
+      "html": "<p>Maria has a free Saturday. She could work an extra shift and earn $90, or go to a free outdoor concert. She chooses the concert. What is her opportunity cost?</p>",
+      "choices": [
+        "Nothing, because the concert is free",
+        "The price of a concert ticket",
+        "The energy she uses at the concert",
+        "The $90 she gave up by not working"
+      ],
+      "answer": 3,
+      "explanation": "Opportunity cost is the value of the next-best choice you give up. By going to the concert, Maria gives up $90 in wages, even though the concert itself costs nothing."
+    },
+    {
+      "id": "q25",
+      "type": "number",
+      "topic": "Economics",
+      "skill": "Percent change in prices",
+      "difficulty": "Medium",
+      "html": "<p>A gallon of milk cost $3.20 in 2020 and $4.00 in 2024. By what percent did the price increase?</p>",
+      "answer": 25,
+      "unit": "%",
+      "explanation": "The increase is $4.00 − $3.20 = $0.80. Divide by the original price: 0.80 ÷ 3.20 = 0.25, which is 25%."
+    },
+    {
+      "id": "q26",
+      "type": "choice",
+      "topic": "Economics",
+      "skill": "Fiscal vs. monetary policy",
+      "difficulty": "Hard",
+      "html": "<p>Which is an example of <b>fiscal</b> policy?</p>",
+      "choices": [
+        "The Federal Reserve lowers interest rates.",
+        "A bank approves more home loans.",
+        "Congress passes a tax cut to encourage spending.",
+        "A company lowers its prices to attract customers."
+      ],
+      "answer": 2,
+      "explanation": "Fiscal policy is the government's use of taxes and spending, which Congress and the President control. Interest rates set by the Federal Reserve are monetary policy, and choices made by banks and companies are private decisions.",
+      "wrong": { "0": "That is monetary policy, which is controlled by the Federal Reserve, not by Congress." }
+    },
+    {
+      "id": "q27",
+      "type": "choice",
+      "topic": "Geography & the World",
+      "skill": "Read a climate graph",
+      "difficulty": "Medium",
+      "html": "<p>The graph shows average monthly rainfall in a city in South Asia. Which statement is supported by the graph?</p>",
+      "chart": {
+        "type": "line",
+        "title": "Average monthly rainfall",
+        "xLabel": "Month",
+        "yLabel": "Rainfall (mm)",
+        "labels": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+        "series": [{ "name": "Rainfall (mm)", "values": [10, 12, 20, 45, 110, 230, 280, 260, 180, 70, 20, 12] }]
+      },
+      "choices": [
+        "Rainfall is about the same every month.",
+        "Most of the year's rain falls from June through August.",
+        "July is the driest month.",
+        "The city gets more rain in winter than in summer."
+      ],
+      "answer": 1,
+      "explanation": "June, July, and August total 230 + 280 + 260 = 770 mm, out of about 1,250 mm for the year, so more than half falls in those three months. This summer rainy season is called a monsoon. July is actually the wettest month."
+    },
+    {
+      "id": "q28",
+      "type": "choice",
+      "topic": "Geography & the World",
+      "skill": "Human-environment interaction",
+      "difficulty": "Easy",
+      "html": "<p>Farmers in a dry region dig canals to carry river water to their fields. This is an example of</p>",
+      "choices": [
+        "people changing the environment to meet their needs",
+        "people adapting their clothing to the climate",
+        "migration caused by drought",
+        "natural erosion"
+      ],
+      "answer": 0,
+      "explanation": "Building irrigation canals changes the land to make farming possible, so it is people modifying their environment. Nobody is moving away (migration), and canals are built by people, not by natural erosion."
+    },
+    {
+      "id": "q29",
+      "type": "choice",
+      "topic": "Geography & the World",
+      "skill": "Push and pull factors",
+      "difficulty": "Easy",
+      "html": "<p>Which is a <b>pull</b> factor that might attract people to move to a city?</p>",
+      "choices": ["Plenty of job openings in the city", "A war in their home country", "A long drought that ruins their crops", "Rising crime in their hometown"],
+      "answer": 0,
+      "explanation": "Pull factors draw people toward a new place, and job openings are a classic example. War, drought, and crime are push factors that drive people away from where they live."
+    },
+    {
+      "id": "q30",
+      "type": "dropdown",
+      "topic": "Geography & the World",
+      "skill": "Latitude and longitude",
+      "difficulty": "Easy",
+      "html": "<p>Lines of [[1]] run east–west and measure distance north or south of the Equator. The Prime Meridian is the line of 0° [[2]].</p>",
+      "blanks": [
+        { "options": ["latitude", "longitude"], "answer": 0 },
+        { "options": ["latitude", "longitude"], "answer": 1 }
+      ],
+      "explanation": "Latitude lines (parallels) run east–west and measure north–south position from the Equator (0° latitude). Longitude lines (meridians) run north–south and are measured east or west from the Prime Meridian (0° longitude)."
+    }
+  ]
+}

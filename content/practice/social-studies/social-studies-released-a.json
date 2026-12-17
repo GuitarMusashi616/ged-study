@@ -1,0 +1,782 @@
+{
+ "id": "social-studies-released-a",
+ "kind": "practice",
+ "subject": "social-studies",
+ "title": "Social Studies · Released Questions A",
+ "description": "Real questions released from the National Assessment of Educational Progress (NAEP), chosen to match the GED content blueprint. Answer keys are the official NAEP keys.",
+ "timeMinutes": 70,
+ "provenance": "Released NAEP items (public domain). Explanations written for this study app.",
+ "passages": {},
+ "questions": [
+  {
+   "id": "naep-5571",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Understands Locke Quote",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the quotation below.<div class=\"naep-prose1\"><div class=\"naep-paragraph\"><div class=\"naep-paragraph\">\"Absolute arbitrary power, or governing without settled laws, can neither of them be consistent with the ends of society and government.\"</div><div class=\"naep-paragraph\">       - John Locke</div></div></div></div><div class=\"naep-paragraph\">Which of the following statements is most consistent with the Locke quotation above?</div></div></div>",
+   "choices": [
+    "<span><span>Weak government is worse than no government.</span></span>",
+    "<span><span>Governmental power should be limited.</span></span>",
+    "<span><span>Laws should never be changed.</span></span>",
+    "<span><span>Only wise people can exercise power.</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "Locke rejects \"absolute arbitrary power\" and rule \"without settled laws.\" That is an argument for limited government bound by law. He says nothing about weak government, never changing laws, or who is wise enough to rule.",
+   "source": {
+    "label": "NAEP 1998 Civics, Grade 12 · 1998-12C8 #1",
+    "naepId": "P042001",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 1998 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5573",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Can Summarize Learned Hand Quote",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the quotation below.<div class=\"naep-prose1\"><div class=\"naep-paragraph\"><div class=\"naep-paragraph\">I often wondered whether we do not rest our hopes too much upon constitutions, upon laws and upon courts. These are false hopes; believe me, these are false hopes. Liberty lives in the hearts of men and women; when it dies there, no constitution, no law, no court can save it.</div><div class=\"naep-paragraph\">       - Judge Learned Hand, 1941</div></div></div></div><div class=\"naep-paragraph\">Which of the following best summarizes Judge Hand's argument about constitutional democracy in the United States?</div></div></div>",
+   "choices": [
+    "<span><span>Constitutions are a serious obstacle to individual liberties.</span></span>",
+    "<span><span>Constitutions allow governments to disregard individual liberties.</span></span>",
+    "<span><span>Individual liberties depend on citizens committed to the protection of those liberties.</span></span>",
+    "<span><span>Individual liberties can only be safeguarded by a written constitution and an independent judiciary.</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "Hand says liberty \"lives in the hearts of men and women,\" and that no constitution or court can save it once it dies there. So liberty depends on citizens who care about protecting it. Choice D is the opposite of his point: he calls trust in constitutions and courts a \"false hope.\"",
+   "source": {
+    "label": "NAEP 1998 Civics, Grade 12 · 1998-12C8 #3",
+    "naepId": "P042003",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 1998 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5574",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Can Interpret Learned Hand Quote",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the quotation below.<div class=\"naep-prose1\"><div class=\"naep-paragraph\"><div class=\"naep-paragraph\">I often wondered whether we do not rest our hopes too much upon constitutions, upon laws and upon courts. These are false hopes; believe me, these are false hopes. Liberty lives in the hearts of men and women; when it dies there, no constitution, no law, no court can save it.</div><div class=\"naep-paragraph\">       - Judge Learned Hand, 1941</div></div></div></div><div class=\"naep-paragraph\">It can be concluded from the quotation that Judge Hand believed it was most important that citizens</div></div></div>",
+   "choices": [
+    "<span><span>vote for candidates who support their views</span></span>",
+    "<span><span>rely on the courts to safeguard their rights</span></span>",
+    "<span><span>amend the Constitution whenever necessary</span></span>",
+    "<span><span>protect their freedoms through political participation</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "Since Hand argues that laws and courts alone cannot preserve liberty, citizens must protect their freedoms themselves by taking an active part in public life. Relying on the courts (B) is exactly what he warns against, and voting only for your own views (A) is too narrow.",
+   "source": {
+    "label": "NAEP 1998 Civics, Grade 12 · 1998-12C8 #4",
+    "naepId": "P042004",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 1998 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5583",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Understands Effect of Decision in Lochner Case",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the passages below, taken from the Supreme Court's majority opinion and Justice Harlan's dissent in the case of <strong>Lochner</strong> v. <strong>New York</strong> (1905). In this case, the state of New York had passed a law that limited the number of hours that an employee of a bakery could work to no more than sixty hours a week. Lochner was a baker who challenged the constitutionality of the law in the courts.<div class=\"naep-prose1\"><div class=\"naep-paragraph\"><div class=\"naep-paragraph\">The statute necessarily interferes with the right of contract between the employer and employees.... The general right to make a contract...is part of the liberty of the individual protected by the Fourteenth Amendment.... Under that provision, no State can deprive any person of life, liberty, or property without due process of law. The right to purchase or sell labor is part of the liberty protected by this amendment....</div><div class=\"naep-paragraph\">       - Justice Peckham, delivering the majority opinion of the Court</div><div class=\"naep-paragraph\">It is plain that this statute was enacted in order to protect the physical well-being of those who work in bakeries.... The statute must be taken as expressing the belief of the people of New York that, as a general rule, labor in excess of sixty hours a week...may endanger the health of those who thus labor.... Our duty, I submit, is to sustain the statute as not being in conflict with the Federal Constitution.</div><div class=\"naep-paragraph\">       - Justice Harlan, in his dissenting opinion</div></div></div></div><div class=\"naep-paragraph\">What was the effect of the Supreme Court decision in the case of <strong>Lochner</strong> v. <strong>New York</strong>?</div></div></div>",
+   "choices": [
+    "<span><span>The power to regulate working hours and conditions was given to the courts.</span></span>",
+    "<span><span>The federal government alone could interfere with the right to make contracts.</span></span>",
+    "<span><span>The law limiting the number of hours people could work was allowed to stand.</span></span>",
+    "<span><span>The law limiting the number of hours people could work was ruled unconstitutional.</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "Lochner won his challenge: the majority held that the 60-hour limit violated the \"liberty of contract\" protected by the Fourteenth Amendment, so the New York law was struck down as unconstitutional. Harlan's opinion is the dissent, the losing side, so C is wrong.",
+   "source": {
+    "label": "NAEP 1998 Civics, Grade 12 · 1998-12C8 #13",
+    "naepId": "P042013",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 1998 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5585",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Understands Majority Decision in Lochner Case",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the passages below, taken from the Supreme Court's majority opinion and Justice Harlan's dissent in the case of <strong>Lochner</strong> v. <strong>New York</strong> (1905). In this case, the state of New York had passed a law that limited the number of hours that an employee of a bakery could work to no more than sixty hours a week. Lochner was a baker who challenged the constitutionality of the law in the courts.<div class=\"naep-prose1\"><div class=\"naep-paragraph\"><div class=\"naep-paragraph\">The statute necessarily interferes with the right of contract between the employer and employees.... The general right to make a contract...is part of the liberty of the individual protected by the Fourteenth Amendment.... Under that provision, no State can deprive any person of life, liberty, or property without due process of law. The right to purchase or sell labor is part of the liberty protected by this amendment....</div><div class=\"naep-paragraph\">       - Justice Peckham, delivering the majority opinion of the Court</div><div class=\"naep-paragraph\">It is plain that this statute was enacted in order to protect the physical well-being of those who work in bakeries.... The statute must be taken as expressing the belief of the people of New York that, as a general rule, labor in excess of sixty hours a week...may endanger the health of those who thus labor.... Our duty, I submit, is to sustain the statute as not being in conflict with the Federal Constitution.</div><div class=\"naep-paragraph\">       - Justice Harlan, in his dissenting opinion</div></div></div></div><div class=\"naep-paragraph\">Which of the following arguments supports the majority decision?</div></div></div>",
+   "choices": [
+    "<span><span>The law should be applied to all people equally, without regard to race, creed, or color.</span></span>",
+    "<span><span>Government should play as small a role as possible in civil society and the economy.</span></span>",
+    "<span><span>The Supreme Court should never overturn state laws, since these tend to reflect the will of the majority.</span></span>",
+    "<span><span>There are times when the government will know what is best for individuals, even though the individuals may not agree.</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "Peckham's majority treats a worker's freedom to sell labor as a right the state may not interfere with. That reflects the idea that government should stay out of private economic deals as much as possible. Choice D describes the reasoning of the dissent, which accepted the state's health rationale.",
+   "source": {
+    "label": "NAEP 1998 Civics, Grade 12 · 1998-12C8 #15",
+    "naepId": "P042015",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 1998 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5586",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Understands Difference of Opinions in Lochner Case",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the passages below, taken from the Supreme Court's majority opinion and Justice Harlan's dissent in the case of <strong>Lochner</strong> v. <strong>New York</strong> (1905). In this case, the state of New York had passed a law that limited the number of hours that an employee of a bakery could work to no more than sixty hours a week. Lochner was a baker who challenged the constitutionality of the law in the courts.<div class=\"naep-prose1\"><div class=\"naep-paragraph\"><div class=\"naep-paragraph\">The statute necessarily interferes with the right of contract between the employer and employees.... The general right to make a contract...is part of the liberty of the individual protected by the Fourteenth Amendment.... Under that provision, no State can deprive any person of life, liberty, or property without due process of law. The right to purchase or sell labor is part of the liberty protected by this amendment....</div><div class=\"naep-paragraph\">       - Justice Peckham, delivering the majority opinion of the Court</div><div class=\"naep-paragraph\">It is plain that this statute was enacted in order to protect the physical well-being of those who work in bakeries.... The statute must be taken as expressing the belief of the people of New York that, as a general rule, labor in excess of sixty hours a week...may endanger the health of those who thus labor.... Our duty, I submit, is to sustain the statute as not being in conflict with the Federal Constitution.</div><div class=\"naep-paragraph\">       - Justice Harlan, in his dissenting opinion</div></div></div></div><div class=\"naep-paragraph\">Which of the following is the best way to summarize the difference between the two opinions?</div></div></div>",
+   "choices": [
+    "<span><span>Peckham argues for judicial activism to limit government power; Harlan argues for judicial restraint, but for a more active role by government.</span></span>",
+    "<span><span>Peckham argues that legislatures have a role to play in civil society; Harlan argues that such a role should be reserved only for the courts.</span></span>",
+    "<span><span>Peckham emphasizes the power of the states; Harlan emphasizes the power of the federal government.</span></span>",
+    "<span><span>Peckham emphasizes the power of the legislatures; Harlan emphasizes the power of the courts.</span></span>"
+   ],
+   "answer": 0,
+   "explanation": "Peckham's majority actively used the Court's power to strike down a state law that limited government's reach into business (judicial activism). Harlan wanted the Court to defer to the legislature (judicial restraint) and let New York regulate working hours, which is a more active role for government.",
+   "source": {
+    "label": "NAEP 1998 Civics, Grade 12 · 1998-12C8 #16",
+    "naepId": "P042016",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 1998 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5587",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Understands Relationship of Parties to Proportional Representation System",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the descriptions below of two different electoral systems.<div class=\"naep-prose1\"><div class=\"naep-paragraph\"><div class=\"naep-paragraph\">Most democratic countries elect legislatures through one of two types of electoral systems: single-member district or proportional representation. In single-member district systems, citizens in specific areas vote for candidates who represent their districts. In proportional representation systems, citizens in the country vote for political parties. Parties are then awarded seats in the legislature proportionate to the percentage of the vote they have won. In other words, if a party wins 20 percent of the vote, it receives 20 percent of the seats in the legislature.</div></div></div></div><div class=\"naep-paragraph\">Why will countries with proportional representation systems tend to have more political parties than those with single-member district systems?</div></div></div>",
+   "choices": [
+    "<span><span>Only large countries tend to use proportional representation systems, and these countries naturally have more parties.</span></span>",
+    "<span><span>Countries with proportional representation systems tend to be more sharply divided along ethnic and regional lines, and many parties tend to arise as groups struggle to defend their interests.</span></span>",
+    "<span><span>Parties in proportional representation systems do not have to win a majority of the vote in any district, so it is easier for smaller parties to gain representation in the legislature.</span></span>",
+    "<span><span>Countries with proportional representation systems tend to have constitutions that mandate the existence of more than three political parties.</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "Under proportional representation a party that wins 10% of the national vote gets about 10% of the seats. In single-member districts, a small party wins nothing unless it beats everyone in a district. That lower barrier is why more parties survive. The other choices invent facts that are not in the description.",
+   "source": {
+    "label": "NAEP 1998 Civics, Grade 12 · 1998-12C8 #17",
+    "naepId": "P042017",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 1998 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5588",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Can identify benefit of proportional representational system ",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the descriptions below of two different electoral systems.<div class=\"naep-prose1\"><div class=\"naep-paragraph\"><div class=\"naep-paragraph\">Most democratic countries elect legislatures through one of two types of electoral systems: single-member district or proportional representation. In single-member district systems, citizens in specific areas vote for candidates who represent their districts. In proportional representation systems, citizens in the country vote for political parties. Parties are then awarded seats in the legislature proportionate to the percentage of the vote they have won. In other words, if a party wins 20 percent of the vote, it receives 20 percent of the seats in the legislature.</div></div></div></div><div class=\"naep-paragraph\">Which of the following is the best argument that a proportional representation system is better than a single-member district system?</div></div></div>",
+   "choices": [
+    "<span><span>In proportional representation systems, elected representatives will be more likely to actively defend the interests of the regions they were elected to represent.</span></span>",
+    "<span><span>In proportional representation systems, the balance of power in the legislature is more representative of the popular vote.</span></span>",
+    "<span><span>Proportional representation systems tend to be less bureaucratic.</span></span>",
+    "<span><span>Proportional representation systems are more likely to promote strong majorities in legislatures.</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "The defining feature of proportional representation is that seats match the share of the popular vote. So the strongest argument for it is that the legislature reflects how people actually voted. Choices A and D describe advantages usually claimed for single-member district systems.",
+   "source": {
+    "label": "NAEP 1998 Civics, Grade 12 · 1998-12C8 #18",
+    "naepId": "P042018",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 1998 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5589",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Can Identify Why Single Member Better Than Proportional Representation",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the descriptions below of two different electoral systems.<div class=\"naep-prose1\"><div class=\"naep-paragraph\"><div class=\"naep-paragraph\">Most democratic countries elect legislatures through one of two types of electoral systems: single-member district or proportional representation. In single-member district systems, citizens in specific areas vote for candidates who represent their districts. In proportional representation systems, citizens in the country vote for political parties. Parties are then awarded seats in the legislature proportionate to the percentage of the vote they have won. In other words, if a party wins 20 percent of the vote, it receives 20 percent of the seats in the legislature.</div></div></div></div><div class=\"naep-paragraph\">Which of the following is the best argument that a single-member district system is better than a proportional representation system?</div></div></div>",
+   "choices": [
+    "<span><span>Voters should make choices about individual candidates, as they do in single-member district systems, rather than simply vote for a party.</span></span>",
+    "<span><span>Single-member district systems lead to stronger political parties, which are good for democracy.</span></span>",
+    "<span><span>Single-member district systems are better at representing the interests of minorities.</span></span>",
+    "<span><span>Voters will make wiser choices if they focus on national issues, as they do in single-member district systems, rather than on local issues, as they tend to do in proportional representation systems.</span></span>"
+   ],
+   "answer": 0,
+   "explanation": "In single-member districts voters choose a specific person to represent them, while in proportional representation they vote for a party list. So the argument in A follows directly from the description. C is backwards, because proportional systems are usually better at representing minorities.",
+   "source": {
+    "label": "NAEP 1998 Civics, Grade 12 · 1998-12C8 #19",
+    "naepId": "P042019",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 1998 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5605",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Understands Issue in Brown v. Board of Ed. ",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Question is based on the excerpt below from the Supreme Court decision in <strong>Brown</strong> v. <strong>Board of Education of Topeka</strong> (1954).<div class=\"naep-prose1\"><div class=\"naep-paragraph\">Does segregation of children in public schools solely on the basis of race, even though the physical facilities . . . may be equal, deprive children of the minority group of equal educational opportunities? We believe that it does.</div><div class=\"naep-paragraph\">To separate them from others of similar age and qualifications solely on the basis of their race generates a feeling of inferiority as to their status and community that may affect their hearts and minds in a way unlikely to ever be undone. . . . Whatever may have been the extent of psychological knowledge at the time of <strong>Plessy</strong> v. <strong>Ferguson</strong>, this finding is amply supported by modern authority. Any language in <strong>Plessy</strong> v. <strong>Ferguson</strong> contrary to this finding is rejected.</div><div class=\"naep-paragraph\">We conclude that in the field of public education, the doctrine of separate but equal has no place. Separate educational facilities are inherently unequal.</div></div></div><div class=\"naep-paragraph\">The segregated educational system described in the decision was the result of</div></div></div>",
+   "choices": [
+    "<span><span>state laws</span></span>",
+    "<span><span>federal laws</span></span>",
+    "<span><span>federal regulations</span></span>",
+    "<span><span>executive orders</span></span>"
+   ],
+   "answer": 0,
+   "explanation": "Before Brown, public-school segregation was required or allowed by state laws, such as the Kansas law at issue in Topeka and laws across the South. The case asked whether those state laws violated the U.S. Constitution.",
+   "source": {
+    "label": "NAEP 1998 Civics, Grade 12 · 1998-12C9 #12",
+    "naepId": "P042112",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 1998 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5606",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Understands Relation of Plessy to Brown v. Board of Ed.",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">Question is based on the excerpt below from the Supreme Court decision in <strong>Brown</strong> v. <strong>Board of Education of Topeka</strong> (1954).<div class=\"naep-prose1\"><div class=\"naep-paragraph\">Does segregation of children in public schools solely on the basis of race, even though the physical facilities . . . may be equal, deprive children of the minority group of equal educational opportunities? We believe that it does.</div><div class=\"naep-paragraph\">To separate them from others of similar age and qualifications solely on the basis of their race generates a feeling of inferiority as to their status and community that may affect their hearts and minds in a way unlikely to ever be undone. . . . Whatever may have been the extent of psychological knowledge at the time of <strong>Plessy</strong> v. <strong>Ferguson</strong>, this finding is amply supported by modern authority. Any language in <strong>Plessy</strong> v. <strong>Ferguson</strong> contrary to this finding is rejected.</div><div class=\"naep-paragraph\">We conclude that in the field of public education, the doctrine of separate but equal has no place. Separate educational facilities are inherently unequal.</div></div></div><div class=\"naep-paragraph\">The second paragraph discusses an earlier court decision in <strong>Plessy</strong> v. <strong>Ferguson</strong>. You can conclude that the Plessy decision had allowed</div></div></div>",
+   "choices": [
+    "<span><span>districts to use busing to integrate schools</span></span>",
+    "<span><span>schools to have \"separate but equal\" educational facilities</span></span>",
+    "<span><span>free public education for all citizens</span></span>",
+    "<span><span>new federal support to finance education for minority students</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "Brown says \"the doctrine of separate but equal has no place\" in public education and rejects language in Plessy. So Plessy v. Ferguson (1896) must be the case that had allowed separate-but-equal facilities.",
+   "source": {
+    "label": "NAEP 1998 Civics, Grade 12 · 1998-12C9 #13",
+    "naepId": "P042113",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 1998 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5607",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Understands Role of 14th Amendment in Brown v. Board of Ed.",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\">Question is based on the excerpt below from the Supreme Court decision in <strong>Brown</strong> v. <strong>Board of Education of Topeka</strong> (1954).<div class=\"naep-prose1\"><div class=\"naep-paragraph\">Does segregation of children in public schools solely on the basis of race, even though the physical facilities . . . may be equal, deprive children of the minority group of equal educational opportunities? We believe that it does.</div><div class=\"naep-paragraph\">To separate them from others of similar age and qualifications solely on the basis of their race generates a feeling of inferiority as to their status and community that may affect their hearts and minds in a way unlikely to ever be undone. . . . Whatever may have been the extent of psychological knowledge at the time of <strong>Plessy</strong> v. <strong>Ferguson</strong>, this finding is amply supported by modern authority. Any language in <strong>Plessy</strong> v. <strong>Ferguson</strong> contrary to this finding is rejected.</div><div class=\"naep-paragraph\">We conclude that in the field of public education, the doctrine of separate but equal has no place. Separate educational facilities are inherently unequal.</div></div></div><div class=\"naep-paragraph\">Which part of the United States Constitution did the Court most likely use to support its decision?</div></div></div>",
+   "choices": [
+    "<span><span>Article 4</span></span>",
+    "<span><span>The Tenth Amendment</span></span>",
+    "<span><span>The Thirteenth Amendment</span></span>",
+    "<span><span>The Fourteenth Amendment</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "The Fourteenth Amendment says no state may deny any person \"the equal protection of the laws.\" Brown held that separate schools are \"inherently unequal,\" which violates that equal protection guarantee. The Thirteenth Amendment ended slavery, and the Tenth reserves powers to the states.",
+   "source": {
+    "label": "NAEP 1998 Civics, Grade 12 · 1998-12C9 #14",
+    "naepId": "P042114",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 1998 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5608",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Understands State-Federal Relations re: Brown v. Board of Ed.",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Question is based on the excerpt below from the Supreme Court decision in <strong>Brown</strong> v. <strong>Board of Education of Topeka</strong> (1954).<div class=\"naep-prose1\"><div class=\"naep-paragraph\">Does segregation of children in public schools solely on the basis of race, even though the physical facilities . . . may be equal, deprive children of the minority group of equal educational opportunities? We believe that it does.</div><div class=\"naep-paragraph\">To separate them from others of similar age and qualifications solely on the basis of their race generates a feeling of inferiority as to their status and community that may affect their hearts and minds in a way unlikely to ever be undone. . . . Whatever may have been the extent of psychological knowledge at the time of <strong>Plessy</strong> v. <strong>Ferguson</strong>, this finding is amply supported by modern authority. Any language in <strong>Plessy</strong> v. <strong>Ferguson</strong> contrary to this finding is rejected.</div><div class=\"naep-paragraph\">We conclude that in the field of public education, the doctrine of separate but equal has no place. Separate educational facilities are inherently unequal.</div></div></div><div class=\"naep-paragraph\">How did the decision affect the relationship between the federal government and state and local governments?</div></div></div>",
+   "choices": [
+    "<span><span>The federal government exerted greater influence in a policy area that had been dominated by states and municipalities.</span></span>",
+    "<span><span>The federal government began directly determining what would be taught in public classrooms.</span></span>",
+    "<span><span>State governments were restricted in their ability to mandate the teaching of religion in public schools.</span></span>",
+    "<span><span>State and local governments became less dependent on federal funding for education.</span></span>"
+   ],
+   "answer": 0,
+   "explanation": "Education had been run almost entirely by states and local districts. Brown let federal courts (and later federal troops and laws) override state school policy, which expanded federal influence in that area. The decision was about segregation, not curriculum (B) or religion (C).",
+   "source": {
+    "label": "NAEP 1998 Civics, Grade 12 · 1998-12C9 #15",
+    "naepId": "P042115",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 1998 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5609",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Understand that Supreme Court Limits Power of Majorities",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the statement below.<div class=\"naep-prose1\"><div class=\"naep-paragraph\">The United States is not a fully democratic country. The framers of the Constitution created a system in which majorities—even large majorities or their representatives in Congress—do not have the right to do anything and everything they want.</div></div></div><div class=\"naep-paragraph\">Which aspect of the American system of government shows one of the limits on the power of majorities discussed above?</div></div></div>",
+   "choices": [
+    "<span><span>The ability of Congress to override presidential vetoes</span></span>",
+    "<span><span>The Supreme Court's power to overturn unconstitutional laws</span></span>",
+    "<span><span>The right of Congress to impeach Presidents and federal judges</span></span>",
+    "<span><span>The ability of people in many states to vote public initiatives into law</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "Judicial review lets the Supreme Court strike down a law even if a large majority in Congress passed it. That limits what majorities can do. Congressional veto overrides (A) and ballot initiatives (D) are ways majorities exercise power, not limits on it.",
+   "source": {
+    "label": "NAEP 1998 Civics, Grade 12 · 1998-12C9 #16",
+    "naepId": "P042116",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 1998 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5610",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Understands Why Constitution Limits Power of Majorities",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the statement below.<div class=\"naep-prose1\"><div class=\"naep-paragraph\">The United States is not a fully democratic country. The framers of the Constitution created a system in which majorities—even large majorities or their representatives in Congress—do not have the right to do anything and everything they want.</div></div></div><div class=\"naep-paragraph\">The framers of the Constitution wanted to limit the power of majorities in order to</div></div></div>",
+   "choices": [
+    "<span><span>encourage the growth of political parties</span></span>",
+    "<span><span>ensure that state governments would remain weak</span></span>",
+    "<span><span>enable the government to act quickly in times of crisis</span></span>",
+    "<span><span>protect the rights of individuals and minorities</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "The framers feared \"tyranny of the majority.\" Without limits, a majority could vote away the rights of individuals or minority groups, and checks such as the Bill of Rights and judicial review exist to prevent that. The other choices aren't goals of limiting majority power.",
+   "source": {
+    "label": "NAEP 1998 Civics, Grade 12 · 1998-12C9 #17",
+    "naepId": "P042117",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 1998 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5599",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Knows Connecticut Compromise",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">At the Constitutional Convention, there was a major debate between large states and small states about representation in the new Congress. This debate was resolved by the Connecticut Compromise, which said that</div></div></div>",
+   "choices": [
+    "<span><span>the number of citizens in a state would determine how many seats that state had in Congress, but slaves and other noncitizens would not be counted for this purpose</span></span>",
+    "<span><span>Congress would have two houses in which the number of seats a state had in each house was based on its population</span></span>",
+    "<span><span>Congress would have two houses, one in which state representation was based on population and one in which all states had equal representation</span></span>",
+    "<span><span>Congress would be made up of two houses in which all states had an equal number of representatives in each house</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "The Connecticut (Great) Compromise blended the large-state Virginia Plan and the small-state New Jersey Plan. The House of Representatives is based on population and the Senate gives every state two seats. A describes a different issue, the Three-Fifths Compromise.",
+   "source": {
+    "label": "NAEP 1998 Civics, Grade 12 · 1998-12C9 #6",
+    "naepId": "P042106",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 1998 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-5594",
+   "type": "choice",
+   "topic": "Civics & Government",
+   "skill": "Understands Purpose of Bill of Rights",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">The primary purpose of the Bill of Rights was to</div></div></div>",
+   "choices": [
+    "<span><span>limit the spread of slavery in the United States</span></span>",
+    "<span><span>limit the power of the federal government</span></span>",
+    "<span><span>establish judicial review</span></span>",
+    "<span><span>allot specific powers to the states</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "The Anti-Federalists feared a strong central government, so the first ten amendments list rights the federal government may not violate, such as speech, religion and fair trials. Judicial review (C) came later from Marbury v. Madison, and slavery (A) is not addressed in the Bill of Rights.",
+   "source": {
+    "label": "NAEP 1998 Civics, Grade 12 · 1998-12C9 #1",
+    "naepId": "P042101",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 1998 Civics Assessment."
+   }
+  },
+  {
+   "id": "naep-7751",
+   "type": "choice",
+   "topic": "U.S. History",
+   "skill": "Explain Purpose of the Progressive Movement of 1890-1920",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\">The Progressive movement of 1890-1920 is best described as</div></div></div>",
+   "choices": [
+    "<span><span>a broad-based reform movement that tried to reduce the abuses that had come with modernization and industrialization</span></span>",
+    "<span><span>a loose coalition of groups primarily dedicated to passing a constitutional amendment prohibiting the consumption of alcohol</span></span>",
+    "<span><span>an anti-tariff movement led by a federation of business owners and manufacturers who wanted to promote trade abroad</span></span>",
+    "<span><span>a grass-roots movement that attempted to gather support for the establishment of an international organization such as the League of Nations</span></span>"
+   ],
+   "answer": 0,
+   "explanation": "Progressives (about 1890-1920) attacked problems created by rapid industrialization and city growth: corrupt political machines, unsafe factories, child labor, monopolies and unsafe food. They pursued many reforms through laws and amendments. Prohibition (B) was only one of the causes some Progressives supported.",
+   "source": {
+    "label": "NAEP 2001 U.S. History, Grade 12 · 2001-12H7 #8",
+    "naepId": "H050501",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2001 U.S. History Assessment."
+   }
+  },
+  {
+   "id": "naep-7797",
+   "type": "choice",
+   "topic": "U.S. History",
+   "skill": "19th C Democratization—Causes",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\">In the first half of the nineteenth century, which of the following led to the increasing democratization of the United States political system?</div></div></div>",
+   "choices": [
+    "<span><span>Most states extended the right to vote to women and free African Americans.</span></span>",
+    "<span><span>Limitations were placed on the power of the Supreme Court.</span></span>",
+    "<span><span>The importance of the electoral college increased.</span></span>",
+    "<span><span>Many states reduced or eliminated property qualifications for voting.</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "In the Jacksonian era most states dropped property requirements for voting, so nearly all white men could vote. That is why the period is called the age of the \"common man.\" Women (A) did not win the vote nationally until 1920, and most free African Americans were also kept from voting.",
+   "source": {
+    "label": "NAEP 2006 U.S. History, Grade 12 · 2006-12H8 #4",
+    "naepId": "H051601",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 U.S. History Assessment."
+   }
+  },
+  {
+   "id": "naep-7800",
+   "type": "choice",
+   "topic": "U.S. History",
+   "skill": "Social Darwinists Believed What",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Which sentence best states the central belief of late nineteenth-century Social Darwinists?</div></div></div>",
+   "choices": [
+    "<span><span>Members of any species survive in large part because of cooperation among members of that species, and humans should follow this natural model.</span></span>",
+    "<span><span>All men and women are created with equal abilities and should, therefore, have equal rights.</span></span>",
+    "<span><span>Modern forms of social organization, work, and family life have alienated workers from their labor.</span></span>",
+    "<span><span>Some people or nations are more fit to survive than others and will naturally and rightly dominate.</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "Social Darwinists misapplied \"survival of the fittest\" to society. They argued that wealthy people, powerful businesses and dominant nations had succeeded because they were naturally superior, and they used this to oppose reform and justify imperialism. C describes Marx's idea of alienation, not Social Darwinism.",
+   "source": {
+    "label": "NAEP 2006 U.S. History, Grade 12 · 2006-12H8 #7",
+    "naepId": "H051901",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 U.S. History Assessment."
+   }
+  },
+  {
+   "id": "naep-7733",
+   "type": "choice",
+   "topic": "U.S. History",
+   "skill": "Identify Message of Bryan's \"Cross of Gold\" Speech",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the quotation below.<div class=\"naep-prose1\"><div class=\"naep-paragraph\"><div class=\"naep-blockq\"><div class=\"naep-paragraph\">We will answer [the] demand for a gold standard by saying. . . you shall not press down upon the brow of labor this crown of thorns, you shall not crucify mankind on a cross of gold.</div><div>-William Jennings Bryan, 1896</div></div></div></div></div><div class=\"naep-paragraph\">          What was Bryan arguing in his \"Cross of Gold\" speech?</div></div></div>",
+   "choices": [
+    "<span><span>Free coinage of silver would cause a depression.</span></span>",
+    "<span><span>The gold standard was needed to preserve economic stability.</span></span>",
+    "<span><span>The gold standard harmed some groups in society.</span></span>",
+    "<span><span>The government should stop buying silver immediately.</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "Bryan argued that the gold standard kept money scarce, which hurt debt-burdened farmers and workers (\"the brow of labor\"). He wanted silver coined as well. The \"cross of gold\" image shows that he believed the gold standard harmed these groups. A and B state the gold-standard side's argument, which he opposed.",
+   "source": {
+    "label": "NAEP 2001 U.S. History, Grade 12 · 2001-12H3 #10",
+    "naepId": "H044901",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2001 U.S. History Assessment."
+   }
+  },
+  {
+   "id": "naep-7756",
+   "type": "choice",
+   "topic": "U.S. History",
+   "skill": "Identifies Truman's Policy of Containment Based on Quotation",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the quotation below.<div class=\"naep-prose1\"><div class=\"naep-paragraph\"><div class=\"naep-blockq\"><div class=\"naep-paragraph\">It must be the policy of the United States to support free peoples who are resisting . . . armed minorities or . . . outside pressures.</div><div>- Harry S Truman, 1947</div></div></div></div></div><div class=\"naep-paragraph\">The policy described was part of a larger policy of the Truman administration that was referred to as</div></div></div>",
+   "choices": [
+    "<span><span>nativism</span></span>",
+    "<span><span>massive retaliation</span></span>",
+    "<span><span> isolationism</span></span>",
+    "<span><span> containment</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "This quotation is from the Truman Doctrine (1947), which promised help to nations resisting communist pressure. It was the first major statement of containment, the policy of stopping the spread of Soviet communism. Isolationism (C) is the opposite, and massive retaliation (B) was Eisenhower's nuclear strategy.",
+   "source": {
+    "label": "NAEP 2001 U.S. History, Grade 12 · 2001-12H7 #13",
+    "naepId": "H051001",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2001 U.S. History Assessment."
+   }
+  },
+  {
+   "id": "naep-7748",
+   "type": "choice",
+   "topic": "U.S. History",
+   "skill": "Identify Similarity Between Doudinot's Quotation and the Dawes Act",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the passage below.<div class=\"naep-prose1\"><div class=\"naep-paragraph\">The following is from a speech given in 1826 by Elias Boudinot, a Cherokee who was educated at a school in a predominantly White community.</div><div class=\"naep-paragraph\"><div class=\"naep-blockq\"><div class=\"naep-paragraph\">The Cherokees have advanced far and rapidly in civilization. But there are yet powerful obstacles, both within and without, to be surmounted in the march of improvement. . . . In defiance, however, of these obstacles, the Cherokees have improved and are rapidly improving . . . . At this time [on Cherokee lands] there are 22,000 cattle; 7,600 horses; 46,000 swine; 2,500 sheep; 762 looms; 1,488 spinning wheels; 172 wagons; 2,948 plows; 10 sawmills; 31 grist mills; 62 blacksmith shops; 8 cotton machines; 18 schools; 18 ferries; and a number of public roads. In one district there were, last winter, upward of 1,000 volumes of good books . . .</div></div></div></div></div><div class=\"naep-paragraph\">Boudinot made certain assumptions about American Indian \"advances.\" What piece of legislation is based on similar assumptions?</div></div></div>",
+   "choices": [
+    "<span><span>The Morrill Land Grant Act</span></span>",
+    "<span><span>The Dawes Act</span></span>",
+    "<span><span>The Freedman's Bureau Act</span></span>",
+    "<span><span>The Sherman Antitrust Act</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "Boudinot measures Cherokee \"advancement\" by how closely they had adopted white American farming, property and schooling. The Dawes Act (1887) rested on the same assumption: it broke up tribal land into individual farms to make Native Americans \"civilized\" farmers.",
+   "source": {
+    "label": "NAEP 2001 U.S. History, Grade 12 · 2001-12H7 #5",
+    "naepId": "H050203",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2001 U.S. History Assessment."
+   }
+  },
+  {
+   "id": "naep-7795",
+   "type": "choice",
+   "topic": "U.S. History",
+   "skill": "Winthrop—Supports What",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\"><div class=\"naep-paragraph\">\"There passed by here about 200 men who marched down to the powder-house, took the gunpowder, and carried it into the other town and hid it. The reason they gave for taking it was that we had so many Tories here, they dared not trust the town with the gunpowder.\"</div><div class=\"naep-paragraph\">— Abigail Adams</div></div><div class=\"naep-paragraph\">The quotation above provides evidence for which statement?</div></div></div>",
+   "choices": [
+    "<span><span>Abigail Adams was a supporter of the British.</span></span>",
+    "<span><span>British soldiers stole gunpowder from Abigail Adams' town.</span></span>",
+    "<span><span>Many people in Abigail Adams' town did not support the Revolution.</span></span>",
+    "<span><span>A large number of American soldiers were quartered in Abigail Adams' town.</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "Adams says the town had \"so many Tories\" that the patriots did not trust it with gunpowder. Tories, or Loyalists, were colonists loyal to Britain, so the quote is evidence that many townspeople opposed the Revolution. The men who took the powder were patriots, not British soldiers (B).",
+   "source": {
+    "label": "NAEP 2006 U.S. History, Grade 12 · 2006-12H8 #2",
+    "naepId": "H051401",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 U.S. History Assessment."
+   }
+  },
+  {
+   "id": "naep-5853",
+   "type": "choice",
+   "topic": "Economics",
+   "skill": "Effect of price control on chocolate",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\"><div><div class=\"naep-stdaln_img\"><img alt=\"Graphic showing supply and demand curves on the price of chocolate. The x-axis is labeled Quantity of Chocolate (in pounds) and is marked 20, 40, 60, 80, and 100. The y-axis is labeled price and is marked $4, $5, and $6. The two lines intersect at 60 pounds and $5.\" src=\"/assets/naep/900a1914da9ecb89.jpg\" height=\"339\" width=\"417\" class=\"naep-inln_img\"></div></div></div><div class=\"naep-paragraph\">Suppose that the government set the price of chocolate at $6 per pound. Which of the following statements best describes an effect of this price control?</div></div></div>",
+   "choices": [
+    "<span><span>There would be a surplus of 40 pounds of chocolate.</span></span>",
+    "<span><span>Less chocolate would be demanded at $4 than at $6.</span></span>",
+    "<span><span>Producers of chocolate would want the price set at $4.</span></span>",
+    "<span><span>There would be a shortage of 20 pounds of chocolate.</span></span>"
+   ],
+   "answer": 0,
+   "explanation": "At $6 the price is above the $5 equilibrium. Read the graph at $6: producers supply about 80 pounds but buyers only demand about 40 pounds, so 80 − 40 = 40 pounds go unsold, a surplus. A price ceiling below equilibrium causes a shortage, and a price floor above it causes a surplus.",
+   "source": {
+    "label": "NAEP 2006 Economics, Grade 12 · 2006-12E2 #10",
+    "naepId": "E002601",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 Economics Assessment."
+   }
+  },
+  {
+   "id": "naep-5854",
+   "type": "choice",
+   "topic": "Economics",
+   "skill": "Effect of removing price control on chocolate",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\"><div><div class=\"naep-stdaln_img\"><img alt=\"Graphic showing supply and demand curves on the price of chocolate. The x-axis is labeled Quantity of Chocolate (in pounds) and is marked 20, 40, 60, 80, and 100. The y-axis is labeled price and is marked $4, $5, and $6. The two lines intersect at 60 pounds and $5.\" src=\"/assets/naep/900a1914da9ecb89.jpg\" height=\"339\" width=\"417\" class=\"naep-inln_img\"></div></div></div><div class=\"naep-paragraph\">If the government removes the price control of $6, what will be the price and quantity sold of chocolate?</div><div class=\"naep-paragraph\">                              Quantity Sold<br>               <span>Price</span>         <span>(in pounds)</span></div></div></div>",
+   "choices": [
+    "<span><span>  $6             40</span></span>",
+    "<span><span>  $5             60</span></span>",
+    "<span><span>  $5             100</span></span>",
+    "<span><span>  $4             80</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "Without the price control the market settles where supply and demand cross. On the graph the curves intersect at $5 and 60 pounds, so that is the equilibrium price and quantity.",
+   "source": {
+    "label": "NAEP 2006 Economics, Grade 12 · 2006-12E2 #11",
+    "naepId": "E002701",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2006 Economics Assessment."
+   }
+  },
+  {
+   "id": "naep-11669",
+   "type": "choice",
+   "topic": "Economics",
+   "skill": "Calculate the optimal number of workers to employ for profit maximization in a business",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\"><div>                             DARA'S SHOP</div><table><tr><th>Number of Workers</th><th>Total Revenue per Day</th></tr><tr><td>1</td><td>$200</td></tr><tr><td>2</td><td>$320</td></tr><tr><td>3</td><td>$400</td></tr><tr><td>4</td><td>$460</td></tr></table></div><br>Assume that the daily wage of a worker at Dara's Shop is $100 and that labor is the only cost of production at the shop. To earn the largest profit, how many workers should Dara hire?</div></div>",
+   "choices": [
+    "<span><span>1</span></span>",
+    "<span><span>2</span></span>",
+    "<span><span>3</span></span>",
+    "<span><span>4</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "Compare what each extra worker adds to revenue with the $100 wage. Worker 1 adds $200, worker 2 adds $120 and worker 3 adds $80. Hiring the third worker loses money ($80 < $100). Profit check: 1 worker → $100, 2 workers → $320 − $200 = $120, 3 workers → $400 − $300 = $100. Two workers earns the most.",
+   "source": {
+    "label": "NAEP 2012 Economics, Grade 12 · 2012-12E10 #8",
+    "naepId": "E417601",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2012 Economics Assessment."
+   }
+  },
+  {
+   "id": "naep-11676",
+   "type": "choice",
+   "topic": "Economics",
+   "skill": "Calculate the real interest rate given the current interest rate and the rate of inflation",
+   "difficulty": "Medium",
+   "html": "<div><div>Assume that the current interest rate is 7 percent and that the current rate of inflation is 3 percent. Under these conditions, which of the following is the real interest rate?</div></div>",
+   "choices": [
+    "<span><span>3 percent</span></span>",
+    "<span><span>4 percent</span></span>",
+    "<span><span>7 percent</span></span>",
+    "<span><span>10 percent</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "Real interest rate = nominal interest rate − inflation = 7% − 3% = 4%. That is how much more purchasing power the lender actually gains. Adding the two rates (D) is a common mistake.",
+   "source": {
+    "label": "NAEP 2012 Economics, Grade 12 · 2012-12E10 #15",
+    "naepId": "E418301",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2012 Economics Assessment."
+   }
+  },
+  {
+   "id": "naep-11705",
+   "type": "choice",
+   "topic": "Economics",
+   "skill": "Determine the equilibrium price of a product from a data table ",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\"><div class=\"naep-paragraph\">                                    MARKET FOR NOTEBOOKS</div><table><tbody><tr><th>Price</th><th>Quantity of Notebooks Supplied</th><th>Quantity of Notebooks Demanded</th></tr><tr><td>$1.00</td><td>100 units</td><td>100 units</td></tr><tr><td>$2.00</td><td>125 units</td><td>75 units</td></tr><tr><td>$3.00</td><td>150 units</td><td>50 units</td></tr><tr><td>$4.00</td><td>175 units</td><td>25 units</td></tr></tbody></table></div><div class=\"naep-paragraph\">According to the table above, what is the equilibrium price of notebooks?</div></div></div>",
+   "choices": [
+    "<span><span>$1.00</span></span>",
+    "<span><span>$2.00</span></span>",
+    "<span><span>$3.00</span></span>",
+    "<span><span>$4.00</span></span>"
+   ],
+   "answer": 0,
+   "explanation": "Equilibrium is the price where quantity supplied equals quantity demanded. At $1.00 both are 100 units. At every higher price supply exceeds demand, which would be a surplus.",
+   "source": {
+    "label": "NAEP 2012 Economics, Grade 12 · 2012-12E5 #6",
+    "naepId": "E407701",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2012 Economics Assessment."
+   }
+  },
+  {
+   "id": "naep-5888",
+   "type": "choice",
+   "topic": "Geography & the World",
+   "skill": "Table: When Did % of People Increase",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">Question is based on the following tables.<div class=\"naep-paragraph\"><em>POPULATION OF STATE X</em></div><div class=\"naep-paragraph\"><table><tbody><tr><th><span>Year</span></th><th><span>Total Population</span></th><th><span>Urban</span></th><th><span>Rural</span></th></tr><tr></tr><tr><th>1850</th><td>92,600</td><td>7%</td><td>93%</td></tr><tr><th>1860</th><td>378,000</td><td>21%</td><td>79%</td></tr><tr><th>1870</th><td>560,000</td><td>37%</td><td>63%</td></tr><tr><th>1880</th><td>864,700</td><td>42%</td><td>58%</td></tr><tr><th>1890</th><td>1,213,400</td><td>49%</td><td>51%</td></tr><tr><th>1900</th><td>1,485,100</td><td>52%</td><td>48%</td></tr><tr><th>1910</th><td>2,377,500</td><td>62%</td><td>38%</td></tr><tr><th>1920</th><td>3,426,900</td><td>68%</td><td>32%</td></tr><tr><th>1930</th><td>5,677,300</td><td>73%</td><td>27%</td></tr><tr><th>1940</th><td>6,907,400</td><td>71%</td><td>29%</td></tr><tr><th>1950</th><td>10,586,200</td><td>81%</td><td>19%</td></tr><tr><th>1960</th><td>15,717,200</td><td>86%</td><td>14%</td></tr><tr><th>1970</th><td>19,953,100</td><td>91%</td><td>9%</td></tr><tr><th>1980</th><td>23,668,600</td><td>91%</td><td>9%</td></tr></tbody></table></div><div class=\"naep-paragraph\"><em>PEOPLE WHO MOVED TO STATE X</em></div><div class=\"naep-paragraph\"><table><tbody><tr><th><span>Years</span></th><th><span>Number of People Moving into State</span></th></tr><tr><th>1870-1880</th><td>129,600</td></tr><tr><th>1880-1890</th><td>214,200</td></tr><tr><th>1890-1900</th><td>172,700</td></tr><tr><th>1900-1910</th><td>694,100</td></tr><tr><th>1910-1920</th><td>804,100</td></tr><tr><th>1920-1930</th><td>1,695,200</td></tr><tr><th>1930-1940</th><td>974,600</td></tr><tr><th>1940-1950</th><td>2,399,100</td></tr><tr><th>1950-1960</th><td>2,788,000</td></tr><tr><th>1960-1970</th><td>1,528,000</td></tr><tr><th>1970-1980</th><td>1,462,000</td></tr></tbody></table></div></div><div class=\"naep-paragraph\">During which ten-year period did the percentage of people living in urban areas increase the most?</div></div></div>",
+   "choices": [
+    "<span><span>1860-1870</span></span>",
+    "<span><span>1890-1900</span></span>",
+    "<span><span>1930-1940</span></span>",
+    "<span><span>1960-1970</span></span>"
+   ],
+   "answer": 0,
+   "explanation": "Subtract each starting urban percentage from the ending one. 1860→1870: 21% to 37% = +16 points. 1890→1900: 49% to 52% = +3. 1930→1940: 73% to 71% = −2. 1960→1970: 86% to 91% = +5. The largest jump is 1860-1870.",
+   "source": {
+    "label": "NAEP 1994 Geography, Grade 12 · 1994-12G4 #7",
+    "naepId": "G022401",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 1994 Geography Assessment."
+   }
+  },
+  {
+   "id": "naep-5889",
+   "type": "choice",
+   "topic": "Geography & the World",
+   "skill": "Table: Period of Population Rise/Fall",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Question is based on the following tables.<div class=\"naep-paragraph\"><em>POPULATION OF STATE X</em></div><div class=\"naep-paragraph\"><table><tbody><tr><th><span>Year</span></th><th><span>Total Population</span></th><th><span>Urban</span></th><th><span>Rural</span></th></tr><tr></tr><tr><th>1850</th><td>92,600</td><td>7%</td><td>93%</td></tr><tr><th>1860</th><td>378,000</td><td>21%</td><td>79%</td></tr><tr><th>1870</th><td>560,000</td><td>37%</td><td>63%</td></tr><tr><th>1880</th><td>864,700</td><td>42%</td><td>58%</td></tr><tr><th>1890</th><td>1,213,400</td><td>49%</td><td>51%</td></tr><tr><th>1900</th><td>1,485,100</td><td>52%</td><td>48%</td></tr><tr><th>1910</th><td>2,377,500</td><td>62%</td><td>38%</td></tr><tr><th>1920</th><td>3,426,900</td><td>68%</td><td>32%</td></tr><tr><th>1930</th><td>5,677,300</td><td>73%</td><td>27%</td></tr><tr><th>1940</th><td>6,907,400</td><td>71%</td><td>29%</td></tr><tr><th>1950</th><td>10,586,200</td><td>81%</td><td>19%</td></tr><tr><th>1960</th><td>15,717,200</td><td>86%</td><td>14%</td></tr><tr><th>1970</th><td>19,953,100</td><td>91%</td><td>9%</td></tr><tr><th>1980</th><td>23,668,600</td><td>91%</td><td>9%</td></tr></tbody></table></div><div class=\"naep-paragraph\"><em>PEOPLE WHO MOVED TO STATE X</em></div><div class=\"naep-paragraph\"><table><tbody><tr><th><span>Years</span></th><th><span>Number of People Moving into State</span></th></tr><tr><th>1870-1880</th><td>129,600</td></tr><tr><th>1880-1890</th><td>214,200</td></tr><tr><th>1890-1900</th><td>172,700</td></tr><tr><th>1900-1910</th><td>694,100</td></tr><tr><th>1910-1920</th><td>804,100</td></tr><tr><th>1920-1930</th><td>1,695,200</td></tr><tr><th>1930-1940</th><td>974,600</td></tr><tr><th>1940-1950</th><td>2,399,100</td></tr><tr><th>1950-1960</th><td>2,788,000</td></tr><tr><th>1960-1970</th><td>1,528,000</td></tr><tr><th>1970-1980</th><td>1,462,000</td></tr></tbody></table></div></div><div class=\"naep-paragraph\">Which ten-year period showed both a decrease in the number of people moving into State X and an increase in the percentage of people living in rural areas?</div></div></div>",
+   "choices": [
+    "<span><span>1890-1900</span></span>",
+    "<span><span>1930-1940</span></span>",
+    "<span><span>1960-1970</span></span>",
+    "<span><span>1970-1980</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "For 1930-1940, migration fell from 1,695,200 (1920s) to 974,600, and the rural share rose from 27% to 29%. Both conditions are met. In 1890-1900 migration also fell, but the rural share went down (51% to 48%).",
+   "source": {
+    "label": "NAEP 1994 Geography, Grade 12 · 1994-12G4 #8",
+    "naepId": "G022402",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 1994 Geography Assessment."
+   }
+  },
+  {
+   "id": "naep-5902",
+   "type": "choice",
+   "topic": "Geography & the World",
+   "skill": "Earthquake Map: Where Most Occurred",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">Question is based on the map below showing the distribution of earthquake epicenters around the world between 1961 and 1967.<div class=\"naep-prose1\"></div><div class=\"naep-stdaln_img\"><img alt=\"Map of the world showing earthquake epicenters which appear primarily along the western coasts of North and South America and the eastern coasts of Asia and Australia.\" src=\"/assets/naep/542e97004964967e.gif\" height=\"218\" width=\"400\" class=\"naep-inln_img\"></div></div><div class=\"naep-paragraph\">Between 1961 and 1967, the area that had the most earthquakes was the</div></div></div>",
+   "choices": [
+    "<span><span>Mediterranean basin</span></span>",
+    "<span><span>mid-Atlantic Ocean</span></span>",
+    "<span><span>Caribbean Sea</span></span>",
+    "<span><span>Pacific Ocean rim</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "The epicenters cluster in a ring around the edges of the Pacific Ocean: the west coasts of the Americas, plus Japan, the Philippines, Indonesia and New Zealand. This is the \"Ring of Fire\" around the Pacific rim.",
+   "source": {
+    "label": "NAEP 1994 Geography, Grade 12 · 1994-12G6 #3",
+    "naepId": "G017601",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 1994 Geography Assessment."
+   }
+  },
+  {
+   "id": "naep-5903",
+   "type": "choice",
+   "topic": "Geography & the World",
+   "skill": "Earthquake Map: What Caused Pattern",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">Question is based on the map below showing the distribution of earthquake epicenters around the world between 1961 and 1967.<div class=\"naep-prose1\"></div><div class=\"naep-stdaln_img\"><img alt=\"Map of the world showing earthquake epicenters which appear primarily along the western coasts of North and South America and the eastern coasts of Asia and Australia.\" src=\"/assets/naep/542e97004964967e.gif\" height=\"218\" width=\"400\" class=\"naep-inln_img\"></div></div><div class=\"naep-paragraph\">What is responsible for the pattern of earthquake activity shown on the map?</div></div></div>",
+   "choices": [
+    "<span><span>Volcanic eruptions</span></span>",
+    "<span><span>The weight of ocean water pressing on the land</span></span>",
+    "<span><span>Hurricanes and cyclones</span></span>",
+    "<span><span>The movement of tectonic plates</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "Earthquakes happen where tectonic plates collide, pull apart or slide past each other. The Pacific rim pattern traces the boundaries of the Pacific plate. Volcanoes (A) often form along the same boundaries, but they are another result of plate movement, not the cause of the pattern.",
+   "source": {
+    "label": "NAEP 1994 Geography, Grade 12 · 1994-12G6 #4",
+    "naepId": "G017602",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 1994 Geography Assessment."
+   }
+  },
+  {
+   "id": "naep-5894",
+   "type": "choice",
+   "topic": "Geography & the World",
+   "skill": "Why Suburb Development in U.S.",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Which of the following has most affected the development of suburbs in the United States in the last 50 years?</div></div></div>",
+   "choices": [
+    "<span><span>Automobiles</span></span>",
+    "<span><span>Computers</span></span>",
+    "<span><span>Electricity</span></span>",
+    "<span><span>High-speed rail transportation</span></span>"
+   ],
+   "answer": 0,
+   "explanation": "Since the mid-1900s, widespread car ownership and highway building let people live far from where they work, so suburbs spread outward from cities. Rail (D) shaped earlier \"streetcar suburbs,\" and high-speed rail plays little role in the U.S.",
+   "source": {
+    "label": "NAEP 1994 Geography, Grade 12 · 1994-12G4 #13",
+    "naepId": "G022901",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 1994 Geography Assessment."
+   }
+  },
+  {
+   "id": "naep-6052",
+   "type": "choice",
+   "topic": "Geography & the World",
+   "skill": "El Niño Effect: Peru's Economy",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the passage below.<div class=\"naep-prose1\"><div class=\"naep-paragraph\">When the warm ocean current El Niño replaces the cooler Peruvian, or Humboldt, current along the coast of Peru, the supplies of anchovies on which sea birds feed decrease. As a result, the number of sea birds roosting on the coastal islands decreases.</div></div></div><div class=\"naep-paragraph\">In Peru, the developments described have an impact on</div></div></div>",
+   "choices": [
+    "<span><span>the money earned from tourists who visit its beaches</span></span>",
+    "<span><span>the ability of ships to dock at its ports</span></span>",
+    "<span><span>warm weather in coastal areas</span></span>",
+    "<span><span>the export of anchovies</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "If El Niño shrinks the anchovy supply, Peru's anchovy fishing catch falls, so it has fewer anchovies (and fishmeal made from them) to sell abroad. That hurts an important export. The passage gives no reason to expect effects on tourism or ports.",
+   "source": {
+    "label": "NAEP 2001 Geography, Grade 12 · 2001-12G5 #15",
+    "naepId": "G017002",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2001 Geography Assessment."
+   }
+  }
+ ]
+}

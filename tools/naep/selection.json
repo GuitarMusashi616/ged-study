@@ -1,0 +1,82 @@
+{
+  "_note": "NAEP Questions Tool item table IDs used to build content/practice/*. Grouped to mirror the GED content blueprint (see content/blueprint.json).",
+  "tests": [
+    {
+      "id": "social-studies-released-a",
+      "subject": "social-studies",
+      "title": "Social Studies · Released Questions A",
+      "timeMinutes": 70,
+      "groups": {
+        "Civics & Government": ["5571", "5573", "5574", "5583", "5585", "5586", "5587", "5588", "5589", "5605", "5606", "5607", "5608", "5609", "5610", "5599", "5594"],
+        "U.S. History": ["7751", "7797", "7800", "7733", "7756", "7748", "7795"],
+        "Economics": ["5853", "5854", "11669", "11676", "11705"],
+        "Geography & the World": ["5888", "5889", "5902", "5903", "5894", "6052"]
+      }
+    },
+    {
+      "id": "social-studies-released-b",
+      "subject": "social-studies",
+      "title": "Social Studies · Released Questions B",
+      "timeMinutes": 70,
+      "groups": {
+        "Civics & Government": ["5708", "5709", "5733", "5711", "5713", "5715", "5716", "5717", "5718", "5719", "5720", "5728", "5729", "5734", "5739", "5740", "5741", "5743"],
+        "U.S. History": ["7796", "7798", "7799", "7729", "10665", "7804", "7736"],
+        "Economics": ["11672", "5858", "11706", "11702", "11713"],
+        "Geography & the World": ["5895", "5896", "5897", "5893", "6051"]
+      }
+    },
+    {
+      "id": "science-released-a",
+      "subject": "science",
+      "title": "Science · Released Questions A",
+      "timeMinutes": 90,
+      "groups": {
+        "Life Science": ["5249", "5257", "5387", "5392", "5403", "10184", "10186", "8364", "5377", "5391", "34041", "5495", "5493", "34020"],
+        "Physical Science": ["5250", "5251", "5370", "5380", "5384", "5399", "5400", "5407", "10183", "10196", "8359", "8371", "34033", "5490"],
+        "Earth & Space Science": ["5372", "5388", "5401", "10197", "8361", "34035"]
+      }
+    },
+    {
+      "id": "science-released-b",
+      "subject": "science",
+      "title": "Science · Released Questions B",
+      "timeMinutes": 90,
+      "groups": {
+        "Life Science": ["5258", "5473", "5474", "5477", "5494", "10166", "34042", "34043", "34047", "8363", "10192", "10193", "5503", "34017"],
+        "Physical Science": ["5255", "5383", "5385", "5406", "10189", "10190", "10198", "8374", "34050", "5463", "5476", "5479", "10202", "34029"],
+        "Earth & Space Science": ["5252", "5378", "5393", "10195", "34045", "10172"]
+      }
+    },
+    {
+      "id": "math-released-a",
+      "subject": "math",
+      "title": "Math · Released Questions A",
+      "timeMinutes": 115,
+      "groups": {
+        "Quantitative Problem Solving": ["6741", "6759", "6764", "7313", "7318", "9823", "9826", "6743", "6746", "7314", "9822", "11573", "11571", "11542", "10150", "25231", "10158", "6844", "25236", "11576", "6744", "10152", "45660", "11750"],
+        "Algebraic Problem Solving": ["7310", "7311", "7319", "7322", "6745", "6766", "10122", "9827", "11749", "10834", "10836", "10841", "10844", "10134", "10143", "11562", "25239", "10120", "10838", "11574", "6738", "11544"]
+      }
+    },
+    {
+      "id": "math-released-b",
+      "subject": "math",
+      "title": "Math · Released Questions B",
+      "timeMinutes": 115,
+      "groups": {
+        "Quantitative Problem Solving": ["10123", "11547", "11536", "25238", "11555", "7306", "6756", "6739", "10145", "10155", "45649", "25233", "11554", "7315", "6740", "11537", "106259", "10135", "11565", "25214", "45659", "10139", "10141", "7307"],
+        "Algebraic Problem Solving": ["6771", "10128", "9829", "10846", "10136", "10156", "11556", "45668", "106266", "11575", "6765", "7316", "45657", "106260", "11552", "11540", "11545", "10149", "11580", "10837", "11572", "106262"]
+      }
+    },
+    {
+      "id": "rla-released-reading",
+      "subject": "rla",
+      "title": "RLA Reading · Released Questions",
+      "timeMinutes": 60,
+      "groups": {
+        "Literary Text": ["8054", "8055", "8056", "8061", "8064", "4803", "4805", "4808", "4810", "4814"],
+        "Informational Text": ["11764", "11767", "11768", "11770", "11771", "11773", "5014"],
+        "Workplace & Practical Documents": ["8043", "8044", "8045", "8047", "8048", "8051"]
+      }
+    }
+  ]
+}

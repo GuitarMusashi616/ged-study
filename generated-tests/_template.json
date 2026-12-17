@@ -1,0 +1,70 @@
+{
+  "id": "_template",
+  "title": "Template: one of each question type",
+  "description": "Reference for generators. Files that start with an underscore are not shown on the site.",
+  "timeMinutes": 10,
+  "difficulty": "Mixed",
+  "generatedBy": "Claude",
+  "createdAt": "2026-12-17",
+  "passages": {
+    "p-memo": "<h4>Memo: New Break Schedule</h4><p>Starting Monday, breaks will be staggered so the front desk is never left empty…</p>"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "topic": "Quantitative Problem Solving",
+      "skill": "Percent discount",
+      "difficulty": "Easy",
+      "html": "<p>A $40 shirt is on sale for 25% off. What is the sale price?</p>",
+      "choices": ["$10", "$15", "$30", "$35"],
+      "answer": 2,
+      "explanation": "25% of $40 is $10, so the price drops to $40 − $10 = $30. Choice A is the discount itself, not the sale price.",
+      "wrong": { "0": "$10 is the amount taken off, not what you pay." }
+    },
+    {
+      "id": "q2",
+      "type": "multi",
+      "topic": "Civics and Government",
+      "skill": "Checks and balances",
+      "difficulty": "Medium",
+      "html": "<p>Which <b>two</b> are ways Congress can check the President?</p>",
+      "choices": ["Override a veto", "Appoint federal judges", "Refuse to fund a program", "Command the armed forces"],
+      "answer": [0, 2],
+      "explanation": "Congress can override a veto with a two-thirds vote and controls spending. Appointing judges and commanding the military are presidential powers."
+    },
+    {
+      "id": "q3",
+      "type": "number",
+      "topic": "Algebraic Problem Solving",
+      "skill": "Solve a linear equation",
+      "difficulty": "Easy",
+      "html": "<p>Solve for <i>x</i>: 3<i>x</i> − 7 = 11</p>",
+      "answer": 6,
+      "explanation": "Add 7 to both sides: 3x = 18. Divide by 3: x = 6."
+    },
+    {
+      "id": "q4",
+      "type": "dropdown",
+      "topic": "Language Conventions",
+      "skill": "Subject-verb agreement",
+      "difficulty": "Easy",
+      "passage": "p-memo",
+      "html": "<p>Each of the employees [[1]] expected to sign up for a break time by Friday.</p>",
+      "blanks": [{ "options": ["are", "is", "were", "be"], "answer": 1 }],
+      "explanation": "The subject is \"Each,\" which is singular, so the verb is \"is.\""
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "topic": "Physical Science",
+      "skill": "Read a graph",
+      "difficulty": "Medium",
+      "html": "<p>The graph shows the temperature of water as it is heated. Between which times was the water boiling?</p>",
+      "chart": { "type": "line", "title": "Water temperature while heating", "xLabel": "Time (min)", "yLabel": "Temperature (°C)", "labels": ["0", "2", "4", "6", "8", "10"], "series": [{ "name": "Temperature", "values": [20, 52, 84, 100, 100, 100] }] },
+      "choices": ["0 to 2 minutes", "2 to 4 minutes", "4 to 6 minutes", "6 to 10 minutes"],
+      "answer": 3,
+      "explanation": "Boiling water stays at 100 °C while it changes to steam, which is the flat part of the graph from 6 to 10 minutes."
+    }
+  ]
+}

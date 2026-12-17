@@ -1,0 +1,1093 @@
+{
+ "id": "math-released-a",
+ "kind": "practice",
+ "subject": "math",
+ "title": "Math · Released Questions A",
+ "description": "Real questions released from the National Assessment of Educational Progress (NAEP), chosen to match the GED content blueprint. Answer keys are the official NAEP keys.",
+ "timeMinutes": 115,
+ "provenance": "Released NAEP items (public domain). Explanations written for this study app.",
+ "passages": {},
+ "questions": [
+  {
+   "id": "naep-6741",
+   "type": "choice",
+   "topic": "Quantitative Problem Solving",
+   "skill": "Find the cost of mailing a letter, based on its weight",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the following information.<div class=\"naep-prose1\"><div class=\"naep-paragraph\">The cost to mail a first-class letter is 33 cents for the first ounce. Each additional ounce costs 22 cents. (Fractions of an ounce are rounded up to the next whole ounce.)</div></div></div><div class=\"naep-paragraph\">How much would it cost to mail a letter that weighs 2.7 ounces?</div></div></div>",
+   "choices": [
+    "<span><span>55 cents</span></span>",
+    "<span><span>66 cents</span></span>",
+    "<span><span>77 cents</span></span>",
+    "<span><span>88 cents</span></span>",
+    "<span><span>99 cents</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "Round 2.7 ounces up to 3 ounces. The first ounce costs 33¢ and the other 2 ounces cost 22¢ each: 33 + 2 × 22 = 77 cents. Answer A (55¢) rounds down to 2 ounces, and B (66¢) charges 22¢ for all three ounces.",
+   "source": {
+    "label": "NAEP 2005 Mathematics, Grade 12 · 2005-12M3 #8",
+    "naepId": "M094901",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Mathematics Assessment."
+   }
+  },
+  {
+   "id": "naep-6759",
+   "type": "choice",
+   "topic": "Quantitative Problem Solving",
+   "skill": "Calculate an expected value, given a percentage",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the following information.<div class=\"naep-prose1\"><div class=\"naep-paragraph\">     Easy Ride Van Company finds that about 40 percent of the time a person who makes an advance reservation for transportation does not keep the reservation. Therefore, for each of their 10-passenger vans, the Easy Ride Van Company schedules 13 persons on the basis of advance reservations.</div></div></div><div class=\"naep-paragraph\">Based on the information above, about how many riders out of the 13 scheduled would <span>not</span> keep their reservations?</div></div></div>",
+   "choices": [
+    "<span><span>1</span></span>",
+    "<span><span>3</span></span>",
+    "<span><span>5</span></span>",
+    "<span><span>7</span></span>",
+    "<span><span>9</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "40% of 13 is 0.40 × 13 = 5.2, or about 5 people. Answer D (7) is the number who would keep their reservations (60% of 13 ≈ 7.8 rounds to 8, and 13 − 5 = 8).",
+   "source": {
+    "label": "NAEP 2005 Mathematics, Grade 12 · 2005-12M4 #4",
+    "naepId": "M071601",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Mathematics Assessment."
+   }
+  },
+  {
+   "id": "naep-6764",
+   "type": "choice",
+   "topic": "Quantitative Problem Solving",
+   "skill": "Identify effect of changing certain digits on a number’s value",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">If the digit in the tens place of 37,241 is increased by one and the digit in the thousands place is decreased by one, how has the number been changed?</div></div></div>",
+   "choices": [
+    "<span><span>The number has been decreased by 990.</span></span>",
+    "<span><span>The number has been decreased by 1,000.</span></span>",
+    "<span><span>The number has been decreased by 1,010.</span></span>",
+    "<span><span>The number has been increased by 10.</span></span>",
+    "<span><span>The number has been increased by 1,010.</span></span>"
+   ],
+   "answer": 0,
+   "explanation": "Raising the tens digit by one adds 10. Lowering the thousands digit by one subtracts 1,000. Net change: +10 − 1,000 = −990, so the number decreased by 990 (37,241 becomes 36,251). B ignores the tens change, and C subtracts the 10 instead of adding it.",
+   "source": {
+    "label": "NAEP 2005 Mathematics, Grade 12 · 2005-12M4 #9",
+    "naepId": "M059001",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Mathematics Assessment."
+   }
+  },
+  {
+   "id": "naep-7313",
+   "type": "choice",
+   "topic": "Quantitative Problem Solving",
+   "skill": "Find actual dimensions of room drawn to scale (calculator available)",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">A scale drawing of a rectangular room is 5 inches by 3 inches. If 1 inch on this scale drawing represents 3 feet, what are the dimensions of the room?</div></div></div>",
+   "choices": [
+    "<span><span>  5 feet by 3 feet</span></span>",
+    "<span><span>  5 feet by 9 feet</span></span>",
+    "<span><span>15 feet by 3 feet</span></span>",
+    "<span><span>15 feet by 5 feet</span></span>",
+    "<span><span>15 feet by 9 feet</span></span>"
+   ],
+   "answer": 4,
+   "explanation": "Multiply each drawing length by 3 feet per inch: 5 × 3 = 15 feet and 3 × 3 = 9 feet. The other choices scale only one side, or neither.",
+   "source": {
+    "label": "NAEP 2005 Mathematics, Grade 12 · 2005-12M12 #8",
+    "naepId": "M128401",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Mathematics Assessment."
+   },
+   "calculator": true
+  },
+  {
+   "id": "naep-7318",
+   "type": "choice",
+   "topic": "Quantitative Problem Solving",
+   "skill": "Estimate property value, given tax rate and amount (calculator available)",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">The town of Mayville taxes property at a rate of $42 for each $1,000 of estimated value. What is the estimated value of a property on which the owner owes $5,250 in property tax?</div></div></div>",
+   "choices": [
+    "<span><span>     $42,000</span></span>",
+    "<span><span>      $47,250</span></span>",
+    "<span><span>   $125,000</span></span>",
+    "<span><span>   $220,500</span></span>",
+    "<span><span> $5,250,000</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "The tax is $42 per $1,000. Divide the tax by the rate: $5,250 ÷ 42 = 125, so the property is worth 125 thousands, or $125,000.",
+   "source": {
+    "label": "NAEP 2005 Mathematics, Grade 12 · 2005-12M12 #13",
+    "naepId": "M135301",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Mathematics Assessment."
+   },
+   "calculator": true
+  },
+  {
+   "id": "naep-9823",
+   "type": "choice",
+   "topic": "Quantitative Problem Solving",
+   "skill": "Solve problem involving area in context (calculator available)",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">John is going to cover an attic floor with insulation. The floor measures 25 feet by 35 feet. If one roll of insulation will cover 64 square feet, how many rolls of insulation does John need?</div></div></div>",
+   "choices": [
+    "<span><span>1</span></span>",
+    "<span><span>2</span></span>",
+    "<span><span>8</span></span>",
+    "<span><span>14</span></span>",
+    "<span><span>110</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "Floor area = 25 × 35 = 875 square feet. 875 ÷ 64 ≈ 13.7 rolls. You can't buy part of a roll, and 13 rolls would leave a gap, so round up to 14.",
+   "source": {
+    "label": "NAEP 2009 Mathematics, Grade 12 · 2009-12M7 #2",
+    "naepId": "M191501",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2009 Mathematics Assessment."
+   },
+   "calculator": true
+  },
+  {
+   "id": "naep-9826",
+   "type": "choice",
+   "topic": "Quantitative Problem Solving",
+   "skill": "Estimate amount of time for problem in context (calculator available)",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">The manager of a company has to order new engines for its delivery trucks after the trucks have been driven 150,000 miles. One of the delivery trucks currently has 119,866 miles on it. This truck has the same delivery route each week and is driven an average of 40,000 miles each year. At this rate, the manager should expect this truck to reach 150,000 miles in approximately how many months?</div></div></div>",
+   "choices": [
+    "<span><span>Less than 4 months</span></span>",
+    "<span><span>Between 4 and 6 months</span></span>",
+    "<span><span>Between 6 and 8 months</span></span>",
+    "<span><span>Between 8 and 10 months</span></span>",
+    "<span><span>More than 10 months</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "The truck still needs 150,000 − 119,866 = 30,134 miles. At 40,000 miles a year, that is 40,000 ÷ 12 ≈ 3,333 miles a month. 30,134 ÷ 3,333 ≈ 9 months, which is between 8 and 10 months.",
+   "source": {
+    "label": "NAEP 2009 Mathematics, Grade 12 · 2009-12M7 #5",
+    "naepId": "M180801",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2009 Mathematics Assessment."
+   },
+   "calculator": true
+  },
+  {
+   "id": "naep-6743",
+   "type": "choice",
+   "topic": "Quantitative Problem Solving",
+   "skill": "Find the length of the sides of a square",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">If a 2 by 18 rectangle has the same area as a square, what is the length of a side of the square?</div></div></div>",
+   "choices": [
+    "<span><span>  4</span></span>",
+    "<span><span>  6</span></span>",
+    "<span><span>  8</span></span>",
+    "<span><span>10</span></span>",
+    "<span><span>12</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "The rectangle's area is 2 × 18 = 36. A square with area 36 has sides of √36 = 6, because 6 × 6 = 36. Check the others: 4 × 4 = 16 and 8 × 8 = 64, so neither matches.",
+   "source": {
+    "label": "NAEP 2005 Mathematics, Grade 12 · 2005-12M3 #10",
+    "naepId": "M011331",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Mathematics Assessment."
+   }
+  },
+  {
+   "id": "naep-6746",
+   "type": "choice",
+   "topic": "Quantitative Problem Solving",
+   "skill": "Calculate a weighted average for two groups",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\">In a school fund-raiser, 10 students in class A sold an average (arithmetic mean) of 4 boxes of cookies. In class B, 15 students sold an average of 9 boxes. What was the average number of boxes of cookies sold by the 25 students?</div></div></div>",
+   "choices": [
+    "<span><span><math><mrow><mfrac><mrow><mn>13</mn></mrow><mrow><mn>25</mn></mrow></mfrac></mrow></math></span></span>",
+    "<span><span>1</span></span>",
+    "<span><span><math><mrow><mn>6</mn><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow></math></span></span>",
+    "<span><span>7</span></span>",
+    "<span><span><math><mrow><mn>13</mn><mfrac><mrow><mn>6</mn></mrow><mrow><mn>13</mn></mrow></mfrac></mrow></math></span></span>"
+   ],
+   "answer": 3,
+   "explanation": "Find the total number of boxes, not the average of the two averages. Class A sold 10 × 4 = 40 and class B sold 15 × 9 = 135, a total of 175 boxes. 175 ÷ 25 students = 7. Answer C (6½) is the trap: it averages 4 and 9 as if the classes were the same size.",
+   "source": {
+    "label": "NAEP 2005 Mathematics, Grade 12 · 2005-12M3 #13",
+    "naepId": "M094801",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Mathematics Assessment."
+   }
+  },
+  {
+   "id": "naep-7314",
+   "type": "choice",
+   "topic": "Quantitative Problem Solving",
+   "skill": "Calculate a probability of independent events (calculator available)",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\">A particular flu vaccine is effective for 90 percent of the patients who receive it. What is the probability that it will be effective for both of the next two randomly selected patients?</div></div></div>",
+   "choices": [
+    "<span><span>0.54</span></span>",
+    "<span><span>0.63</span></span>",
+    "<span><span>0.72</span></span>",
+    "<span><span>0.81</span></span>",
+    "<span><span>0.90</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "The two patients are independent, so multiply the probabilities: 0.90 × 0.90 = 0.81. Answer E (0.90) is the chance for just one patient.",
+   "source": {
+    "label": "NAEP 2005 Mathematics, Grade 12 · 2005-12M12 #9",
+    "naepId": "M130001",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Mathematics Assessment."
+   },
+   "calculator": true
+  },
+  {
+   "id": "naep-9822",
+   "type": "choice",
+   "topic": "Quantitative Problem Solving",
+   "skill": "Solve problem using data in table (calculator available)",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\"><div class=\"naep-stdaln_img\"><img alt=\"Chart showing the temperatures on October 1st for five cities in degrees Farenheit.  City A: high 72; low 50  City B: high 90; low 75  City C: high 83; low 72  City D: high 50; low 37  City E: high 92; low 72\" src=\"/assets/naep/73ebbdead0ccb155.png\" height=\"206\" width=\"263\" class=\"naep-inln_img\"></div></div><div class=\"naep-paragraph\">The table above shows the high and low temperatures on October 1st for five cities. Which city had the greatest temperature range?</div></div></div>",
+   "choices": [
+    "<span><span>City A</span></span>",
+    "<span><span>City B</span></span>",
+    "<span><span>City C</span></span>",
+    "<span><span>City D</span></span>",
+    "<span><span>City E</span></span>"
+   ],
+   "answer": 0,
+   "explanation": "Range = high − low. A: 72 − 50 = 22. B: 15. C: 11. D: 13. E: 20. City A has the largest range. City E has the highest temperature, but that isn't the same as the largest range.",
+   "source": {
+    "label": "NAEP 2009 Mathematics, Grade 12 · 2009-12M7 #1",
+    "naepId": "M198301",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2009 Mathematics Assessment."
+   },
+   "calculator": true
+  },
+  {
+   "id": "naep-11573",
+   "type": "choice",
+   "topic": "Quantitative Problem Solving",
+   "skill": "Use average (mean) to solve a problem",
+   "difficulty": "Easy",
+   "html": "<div><div>Rick has earned a total of 581 points on all of his science tests. His overall test average (mean) is 83. How many tests has Rick taken?</div></div>",
+   "choices": [
+    "<span><span> 6</span></span>",
+    "<span><span> 7</span></span>",
+    "<span><span> 8</span></span>",
+    "<span><span> 9</span></span>",
+    "<span><span>10</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "Mean = total ÷ number of tests, so number of tests = total ÷ mean = 581 ÷ 83 = 7.",
+   "source": {
+    "label": "NAEP 2013 Mathematics, Grade 8 · 2013-8M3 #7",
+    "naepId": "M150401",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2013 Mathematics Assessment."
+   }
+  },
+  {
+   "id": "naep-11571",
+   "type": "choice",
+   "topic": "Quantitative Problem Solving",
+   "skill": "Solve a story problem using ratios",
+   "difficulty": "Medium",
+   "html": "<div><div>Rima and Eric have earned a total of 135 tokens to buy items at the school store. The ratio of the number of tokens that Rima has to the number of tokens that Eric has is 8 to 7. How many tokens does Rima have?</div></div>",
+   "choices": [
+    "<span><span>   8</span></span>",
+    "<span><span>  15</span></span>",
+    "<span><span> 56</span></span>",
+    "<span><span> 72</span></span>",
+    "<span><span>120</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "A ratio of 8 to 7 splits the tokens into 8 + 7 = 15 equal parts. 135 ÷ 15 = 9 tokens per part, so Rima has 8 × 9 = 72 (and Eric has 63). Answer E (120) is 135 × 8 ÷ 9, which is a misreading.",
+   "source": {
+    "label": "NAEP 2013 Mathematics, Grade 8 · 2013-8M3 #5",
+    "naepId": "M150201",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2013 Mathematics Assessment."
+   }
+  },
+  {
+   "id": "naep-11542",
+   "type": "choice",
+   "topic": "Quantitative Problem Solving",
+   "skill": "Determine percent tip on a bill",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\"><div class=\"naep-paragraph\">Helga’s process of calculating the tip to leave in a restaurant starts with the bill for food and drink.</div><ul><li>First, she rounds the bill to the nearest ten cents.</li><li>Then she moves the decimal point in the rounded total one place to the left.</li><li>Finally, she doubles that amount.</li></ul></div>Helga’s process calculates approximately what percent of the original bill?</div></div>",
+   "choices": [
+    "<span><span>2%</span></span>",
+    "<span><span>5%</span></span>",
+    "<span><span>10%</span></span>",
+    "<span><span>15%</span></span>",
+    "<span><span>20%</span></span>"
+   ],
+   "answer": 4,
+   "explanation": "Moving the decimal point one place left divides by 10, which gives 10%. Doubling that gives 20%. For example, a $30.00 bill becomes $3.00, then $6.00, and $6 is 20% of $30.",
+   "source": {
+    "label": "NAEP 2013 Mathematics, Grade 8 · 2013-8M7 #8",
+    "naepId": "M166101",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2013 Mathematics Assessment."
+   }
+  },
+  {
+   "id": "naep-10150",
+   "type": "choice",
+   "topic": "Quantitative Problem Solving",
+   "skill": "Find wages earned (calculator available)",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">Last week Maureen earned $288.00 (before taxes) for working 40 hours. This week Maureen worked 29 hours at the same rate of pay. How much did Maureen earn (before taxes) this week?</div></div></div>",
+   "choices": [
+    "<span><span>$72.00</span></span>",
+    "<span><span>$72.50</span></span>",
+    "<span><span>$203.00</span></span>",
+    "<span><span>$208.80</span></span>",
+    "<span><span>$397.24</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "Hourly rate = $288 ÷ 40 = $7.20. This week: 29 × $7.20 = $208.80. Answer C ($203) uses $7.00 per hour.",
+   "source": {
+    "label": "NAEP 2011 Mathematics, Grade 8 · 2011-8M9 #4",
+    "naepId": "M119101",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2011 Mathematics Assessment."
+   },
+   "calculator": true
+  },
+  {
+   "id": "naep-25231",
+   "type": "choice",
+   "topic": "Quantitative Problem Solving",
+   "skill": "Calculate the price of an item after a percent discount (calculator available)",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-stdaln_img\"><img alt=\"Question Text: Jared wants to buy a jacket that has a price of $49.99. He has a coupon for a discount of 30 percent off the price of the jacket. What is the price of the jacket after the 30 percent discount? Answer Options: A = $14.99; B = $19.99; C = $34.99; D = $48.49; E = $49.69\" src=\"/assets/naep/91589da92dc47e83.png\" height=\"408\" width=\"872\" class=\"naep-inln_img\"></div></div></div>",
+   "choices": [
+    "$14.99",
+    "$19.99",
+    "$34.99",
+    "$48.49",
+    "$49.69"
+   ],
+   "answer": 2,
+   "explanation": "30% off means you pay 70%: 0.70 × $49.99 = $34.993, or $34.99. Answer A ($14.99) is the discount itself, not the new price.",
+   "source": {
+    "label": "NAEP 2017 Mathematics, Grade 8 · 2017-8M9 #3",
+    "naepId": "M356201",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2017 Mathematics Assessment."
+   },
+   "screenshot": true,
+   "calculator": true
+  },
+  {
+   "id": "naep-10158",
+   "type": "choice",
+   "topic": "Quantitative Problem Solving",
+   "skill": "Determine radius of a circle inscribed in a square (calculator available)",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">What is the radius of the largest circle that can be drawn on a 36-by-36-inch square piece of poster board?</div></div></div>",
+   "choices": [
+    "<span><span>3 inches</span></span>",
+    "<span><span>6 inches</span></span>",
+    "<span><span>9 inches</span></span>",
+    "<span><span>18 inches</span></span>",
+    "<span><span>36 inches</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "The largest circle that fits in a square touches all four sides, so its diameter equals the side, 36 inches. The radius is half the diameter: 18 inches. E (36) is the diameter, not the radius.",
+   "source": {
+    "label": "NAEP 2011 Mathematics, Grade 8 · 2011-8M9 #12",
+    "naepId": "M124901",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2011 Mathematics Assessment."
+   },
+   "calculator": true
+  },
+  {
+   "id": "naep-6844",
+   "type": "choice",
+   "topic": "Quantitative Problem Solving",
+   "skill": "Solve a story problem involving percent increase",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\">There were 90 employees in a company last year. This year the number of employees increased by 10 percent. How many employees are in the company this year?</div></div></div>",
+   "choices": [
+    "<span><span>     9</span></span>",
+    "<span><span>  81</span></span>",
+    "<span><span>  91</span></span>",
+    "<span><span>  99</span></span>",
+    "<span><span>100</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "10% of 90 is 9, so the company grew by 9 employees: 90 + 9 = 99. (Or multiply by 1.10: 90 × 1.1 = 99.) Answer A is only the increase, and B subtracts it.",
+   "source": {
+    "label": "NAEP 2005 Mathematics, Grade 8 · 2005-8M3 #17",
+    "naepId": "M051901",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Mathematics Assessment."
+   }
+  },
+  {
+   "id": "naep-25236",
+   "type": "choice",
+   "topic": "Quantitative Problem Solving",
+   "skill": "Calculate the volume of a cylinder (calculator available)",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-stdaln_img\"><img alt=\"Image of a cylinder with a height of 12 inches and diameter of 8 inches. Caption states: The right circular cylinder has a diameter of 8 inches and a height of 12 inches. Question Text: What is the volume of the cylinder to the nearest cubic inch? Answer Options: A = 151 cubic inches; B = 302 cubic inches; C = 452 cubic inches; D = 603 cubic inches; E = 2,413 cubic inches\" src=\"/assets/naep/7ac335be856efbff.png\" height=\"361\" width=\"872\" class=\"naep-inln_img\"></div></div></div>",
+   "choices": [
+    "151 cubic inches",
+    "302 cubic inches",
+    "452 cubic inches",
+    "603 cubic inches",
+    "2,413 cubic inches"
+   ],
+   "answer": 3,
+   "explanation": "Use V = πr²h. The radius is half the diameter: 8 ÷ 2 = 4 inches. V = π × 4² × 12 = 192π ≈ 603 cubic inches. E (2,413) uses 8 as the radius, which is a common mistake.",
+   "source": {
+    "label": "NAEP 2017 Mathematics, Grade 8 · 2017-8M9 #8",
+    "naepId": "M355401",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2017 Mathematics Assessment."
+   },
+   "screenshot": true,
+   "calculator": true
+  },
+  {
+   "id": "naep-11576",
+   "type": "choice",
+   "topic": "Quantitative Problem Solving",
+   "skill": "Identify effect of outlier on statistics",
+   "difficulty": "Medium",
+   "html": "<div><div>Last month Bonnie recorded the weights of 11 dogs. Statistics for these weights are given below.<div class=\"naep-paragraph\"><img alt=\"Image of a table titled Weights of Dogs Last Month. The data in the table is as follows: Minimum is 31 pounds. Maximum is 93 pounds.  Mean is 81 pounds. Mode is 88 pounds. First Quartile is 78 pounds. Median is 88 pounds. Third Quartile is 90 pounds.\" src=\"/assets/naep/17e2897629b8966a.png\" height=\"224\" width=\"335\" class=\"naep-inln_img\"></div><div class=\"naep-paragraph\">This month, Bonnie weighed the 11 dogs again. The weight of one dog changed from 31 pounds to 27 pounds. The weights of all the other dogs stayed the same.</div><div class=\"naep-paragraph\">Which of the following statistics changed from last month to this month?</div></div></div>",
+   "choices": [
+    "<span><span>Maximum</span></span>",
+    "<span><span>Mean</span></span>",
+    "<span><span>Mode</span></span>",
+    "<span><span>First Quartile</span></span>",
+    "<span><span>Median</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "The mean uses every value, so lowering one weight by 4 pounds lowers the mean. The changed dog was the lightest (31 lb), and it is still the lightest, so the maximum, the mode, the median and the quartiles all stay put. (The minimum changed, but it's not a choice.)",
+   "source": {
+    "label": "NAEP 2013 Mathematics, Grade 8 · 2013-8M3 #10",
+    "naepId": "M150701",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2013 Mathematics Assessment."
+   }
+  },
+  {
+   "id": "naep-6744",
+   "type": "choice",
+   "topic": "Quantitative Problem Solving",
+   "skill": "Read and interpret a boxplot",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\"><div class=\"naep-paragraph\"><div class=\"naep-stdaln_img\"><img alt=\"Box and whisker plot showing miles per gallon for cars made by company X. Whiskers extend from 18 to 42 in 2 mile increments. Box extends from 24 to 33.\" src=\"/assets/naep/d8cad96862e8447e.jpg\" height=\"116\" width=\"404\" class=\"naep-inln_img\"></div></div></div><div class=\"naep-paragraph\">According to the box-and-whisker plot above, three-fourths of the cars made by Company <span>X</span> got fewer than how many miles per gallon?</div></div></div>",
+   "choices": [
+    "<span><span>20</span></span>",
+    "<span><span>24</span></span>",
+    "<span><span>27</span></span>",
+    "<span><span>33</span></span>",
+    "<span><span>40</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "In a box plot, the right edge of the box is the third quartile (Q3). Three-fourths (75%) of the data falls below it. Here Q3 = 33 mpg. 24 is Q1, the point a quarter of the cars fall below.",
+   "source": {
+    "label": "NAEP 2005 Mathematics, Grade 12 · 2005-12M3 #11",
+    "naepId": "M070901",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Mathematics Assessment."
+   }
+  },
+  {
+   "id": "naep-10152",
+   "type": "choice",
+   "topic": "Quantitative Problem Solving",
+   "skill": "Find how many 3-digit numbers can be written (calculator available)",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">How  many different three-digit whole numbers can be written using each of the digits 4, 5, and 6 exactly once?</div></div></div>",
+   "choices": [
+    "<span><span>  3</span></span>",
+    "<span><span>  6</span></span>",
+    "<span><span>  9</span></span>",
+    "<span><span>24</span></span>",
+    "<span><span>27</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "There are 3 choices for the first digit, then 2 left for the second and 1 for the third: 3 × 2 × 1 = 6 (456, 465, 546, 564, 645, 654). Answer E (27) allows repeated digits, but each digit is used exactly once.",
+   "source": {
+    "label": "NAEP 2011 Mathematics, Grade 8 · 2011-8M9 #6",
+    "naepId": "M125301",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2011 Mathematics Assessment."
+   },
+   "calculator": true
+  },
+  {
+   "id": "naep-45660",
+   "type": "choice",
+   "topic": "Quantitative Problem Solving",
+   "skill": "Subtract integers",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-stdaln_img\"><img alt=\"Question Text: Subtract. negative 3 minus eight equals\nAnswer options: A. negative 11; B. negative 5; C. 5; D. 11; E. 24\" src=\"/assets/naep/4135753f43df68e0.png\" height=\"537\" width=\"301\" class=\"naep-inln_img\"></div></div></div>",
+   "choices": [
+    "−11",
+    "−5",
+    "5",
+    "11",
+    "24"
+   ],
+   "answer": 0,
+   "explanation": "Subtracting 8 means moving 8 steps left on the number line from −3: −3 − 8 = −11. Another way: −3 − 8 = −3 + (−8) = −11. Answer B (−5) adds 8 instead of subtracting it.",
+   "source": {
+    "label": "NAEP 2022 Mathematics, Grade 8 · 2022-8M1 #22",
+    "naepId": "M407201",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2022 Mathematics Assessment."
+   },
+   "screenshot": true
+  },
+  {
+   "id": "naep-11750",
+   "type": "choice",
+   "topic": "Quantitative Problem Solving",
+   "skill": "Evaluate expression with fractional exponent",
+   "difficulty": "Hard",
+   "html": "<div><div><img alt=\"(16 and one-half) cubed equals\" src=\"/assets/naep/6d34ad17a783ab76.png\" height=\"27\" width=\"56\">   </div></div>",
+   "choices": [
+    "<span><span>512</span></span>",
+    "<span><span>64</span></span>",
+    "<span><span>48</span></span>",
+    "<span><span>24</span></span>",
+    "<span><span>12</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "A ½ power means square root: 16^(1/2) = 4. Then cube it: 4³ = 4 × 4 × 4 = 64. Answer C (48) is 16 × 3, which treats the exponents as multiplication.",
+   "source": {
+    "label": "NAEP 2013 Mathematics, Grade 12 · 2013-12M99 #9",
+    "naepId": "M180601",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2013 Mathematics Assessment."
+   }
+  },
+  {
+   "id": "naep-7310",
+   "type": "choice",
+   "topic": "Algebraic Problem Solving",
+   "skill": "Find fourth term in numerical sequence (calculator available)",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\"> The first term in a sequence of numbers is <math><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow></math>. Each term after the first term is 1 more than twice its previous term. What is the 4th term?</div></div></div>",
+   "choices": [
+    "<span><span>  2</span></span>",
+    "<span><span>  4</span></span>",
+    "<span><span>  5</span></span>",
+    "<span><span>11</span></span>",
+    "<span><span>23</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "Apply the rule \"double it and add 1\" three times. Term 1 = ½. Term 2 = 2(½) + 1 = 2. Term 3 = 2(2) + 1 = 5. Term 4 = 2(5) + 1 = 11. Answer C (5) is the 3rd term.",
+   "source": {
+    "label": "NAEP 2005 Mathematics, Grade 12 · 2005-12M12 #5",
+    "naepId": "M127501",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Mathematics Assessment."
+   },
+   "calculator": true
+  },
+  {
+   "id": "naep-7311",
+   "type": "choice",
+   "topic": "Algebraic Problem Solving",
+   "skill": "Identify algebraic expressions to represent a situation (calculator available)",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Rosa is twice as old as Byron.</div><div class=\"naep-paragraph\">Fred is one year older than Byron.</div><div class=\"naep-paragraph\">If Fred's age is represented by <span>F</span>, which of the following represents the ages of Rosa and Byron, respectively?</div></div></div>",
+   "choices": [
+    "<span><span><math><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>(</mo><mrow><mi>F</mi><mo>-</mo><mn>1</mn></mrow><mo>)</mo></mrow></math> and <math><mrow><mi>F</mi><mo>-</mo><mn>1</mn></mrow></math></span></span>",
+    "<span><span><math><mrow><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac><mo>(</mo><mrow><mi>F</mi><mo>+</mo><mn>1</mn></mrow><mo>)</mo></mrow></math> and <math><mrow><mi>F</mi><mo>+</mo><mn>1</mn></mrow></math></span></span>",
+    "<span><span><math><mrow><mn>2</mn><mo>(</mo><mrow><mi>F</mi><mo>-</mo><mn>1</mn></mrow><mo>)</mo></mrow></math> and <math><mrow><mi>F</mi><mo>-</mo><mn>1</mn></mrow></math></span></span>",
+    "<span><span><math><mrow><mn>2</mn><mo>(</mo><mrow><mi>F</mi><mo>+</mo><mn>1</mn></mrow><mo>)</mo></mrow></math> and <math><mrow><mi>F</mi><mo>+</mo><mn>1</mn></mrow></math></span></span>",
+    "<span><span><math><mrow><mn>2</mn><mi>F</mi></mrow></math> and <math><mrow><mi>F</mi><mo>-</mo><mn>1</mn></mrow></math></span></span>"
+   ],
+   "answer": 2,
+   "explanation": "Fred is one year older than Byron, so Byron = F − 1. Rosa is twice Byron's age, so Rosa = 2(F − 1). Pay attention to the order: Rosa first, then Byron.",
+   "source": {
+    "label": "NAEP 2005 Mathematics, Grade 12 · 2005-12M12 #6",
+    "naepId": "M133101",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Mathematics Assessment."
+   },
+   "calculator": true
+  },
+  {
+   "id": "naep-7319",
+   "type": "choice",
+   "topic": "Algebraic Problem Solving",
+   "skill": "Determine the initial number of bacteria in a sample (calculator available)",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\">The number of bacteria present in a laboratory sample after <strong>t</strong> days can be represented by 500(2<sup><strong>t</strong></sup>). What is the initial number of bacteria present in this sample?</div></div></div>",
+   "choices": [
+    "<span><span>   250</span></span>",
+    "<span><span>   500</span></span>",
+    "<span><span>    750</span></span>",
+    "<span><span>1,000</span></span>",
+    "<span><span>2,000</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "\"Initial\" means t = 0. Any number to the 0 power is 1, so 500 × 2⁰ = 500 × 1 = 500 bacteria.",
+   "source": {
+    "label": "NAEP 2005 Mathematics, Grade 12 · 2005-12M12 #14",
+    "naepId": "M127001",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Mathematics Assessment."
+   },
+   "calculator": true
+  },
+  {
+   "id": "naep-7322",
+   "type": "choice",
+   "topic": "Algebraic Problem Solving",
+   "skill": "Determine the increase in ticket prices from a cost model (calculator available)",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\">Yvonne has studied the cost of tickets over time for her favorite sports team. She has created a model to predict the cost of a ticket in the future. Let <span>C</span> represent the cost of a ticket in dollars and <span>y</span> represent the number of years in the future. Her model is as follows.</div><div class=\"naep-paragraph\"><div><math><mrow><mi>C</mi><mo>=</mo><mi>2.50</mi><mi>y</mi><mo>+</mo><mn>13</mn></mrow></math></div></div><div class=\"naep-paragraph\">Based on this model, how much will the cost of a ticket <span>increase</span> in two years?</div></div></div>",
+   "choices": [
+    "<span><span>   $5</span></span>",
+    "<span><span>   $8</span></span>",
+    "<span><span>$13</span></span>",
+    "<span><span>$18</span></span>",
+    "<span><span>$26</span></span>"
+   ],
+   "answer": 0,
+   "explanation": "In C = 2.50y + 13, the 2.50 is the slope, meaning the price goes up $2.50 each year. Over 2 years that is 2 × $2.50 = $5. The 13 is today's starting price, not part of the increase. D ($18) is the total price after two years, not the increase.",
+   "source": {
+    "label": "NAEP 2005 Mathematics, Grade 12 · 2005-12M12 #17",
+    "naepId": "M130101",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Mathematics Assessment."
+   },
+   "calculator": true
+  },
+  {
+   "id": "naep-6745",
+   "type": "choice",
+   "topic": "Algebraic Problem Solving",
+   "skill": "Determine the x-coordinate where 2 lines intersect",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\"><div class=\"naep-paragraph\"><math><mrow><mi>x</mi><mo>+</mo><mn>2</mn><mi>y</mi><mo>=</mo><mn>17</mn></mrow></math></div><div class=\"naep-paragraph\"><math><mrow><mi>x</mi><mo>-</mo><mn>2</mn><mi>y</mi><mo>=</mo><mn>3</mn></mrow></math></div></div><div class=\"naep-paragraph\">The graphs of the two equations shown above intersect at the point <math><mrow><mo>(</mo><mi>x</mi><mo>,</mo><mi>y</mi><mo>)</mo></mrow></math>. What is the value of <span>x</span> at the point of intersection?</div></div></div>",
+   "choices": [
+    "<span><span><math><mrow><mn>3</mn><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></mrow></math></span></span>",
+    "<span><span>5</span></span>",
+    "<span><span>7</span></span>",
+    "<span><span>10</span></span>",
+    "<span><span>20</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "Add the two equations so the y-terms cancel: (x + 2y) + (x − 2y) = 17 + 3, so 2x = 20 and x = 10. (Then y = 3.5, which gives the distractor 3½ in A.)",
+   "source": {
+    "label": "NAEP 2005 Mathematics, Grade 12 · 2005-12M3 #12",
+    "naepId": "M095201",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Mathematics Assessment."
+   }
+  },
+  {
+   "id": "naep-6766",
+   "type": "choice",
+   "topic": "Algebraic Problem Solving",
+   "skill": "Find x in the solution of a system of linear equations",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\"><div><math><mrow><mo>{</mo><mtable><mtr><mtd><mi>x</mi><mo>+</mo><mn>2</mn><mi>y</mi><mo>=</mo><mn>1</mn></mtd></mtr><mtr><mtd><mn>2</mn><mi>x</mi><mo>-</mo><mi>y</mi><mo>=</mo><mn>7</mn></mtd></mtr></mtable></mrow></math></div></div><div class=\"naep-paragraph\">In the solution of the system of equations above, what is the value of <span>x</span> ?</div></div></div>",
+   "choices": [
+    "<span><span>- 1</span></span>",
+    "<span><span>  2</span></span>",
+    "<span><span>  3</span></span>",
+    "<span><span>  4</span></span>",
+    "<span><span>  5</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "From the second equation, y = 2x − 7. Substitute into the first: x + 2(2x − 7) = 1, so 5x − 14 = 1 and x = 3. Check: y = −1, and 3 + 2(−1) = 1 ✓, 2(3) − (−1) = 7 ✓.",
+   "source": {
+    "label": "NAEP 2005 Mathematics, Grade 12 · 2005-12M4 #11",
+    "naepId": "M053201",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Mathematics Assessment."
+   }
+  },
+  {
+   "id": "naep-10122",
+   "type": "choice",
+   "topic": "Algebraic Problem Solving",
+   "skill": "Determine a nonequivalent expression",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">                Which of the following expressions is NOT equivalent to (<span>a</span> + <span>b</span>)(<span>x</span> + <span>y</span>) ?              </div></div></div>",
+   "choices": [
+    "<span><span><math><mrow><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo><mi>x</mi><mo>+</mo><mo>(</mo><mi>a</mi><mo>+</mo><mi>b</mi><mo>)</mo><mi>y</mi></mrow></math></span></span>",
+    "<span><span><math><mrow><mi>a</mi><mo>(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo>)</mo><mo>+</mo><mi>b</mi><mo>(</mo><mi>x</mi><mo>+</mo><mi>y</mi><mo>)</mo></mrow></math></span></span>",
+    "<span><span><math><mrow><mo>(</mo><mi>b</mi><mo>+</mo><mi>a</mi><mo>)</mo><mo>(</mo><mi>y</mi><mo>+</mo><mi>x</mi><mo>)</mo></mrow></math></span></span>",
+    "<span><span><math><mrow><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mi>y</mi></mrow></math></span></span>",
+    "<span><span><math><mrow><mi>a</mi><mi>x</mi><mo>+</mo><mi>b</mi><mi>x</mi><mo>+</mo><mi>a</mi><mi>y</mi><mo>+</mo><mi>b</mi><mi>y</mi></mrow></math></span></span>"
+   ],
+   "answer": 3,
+   "explanation": "Expanding gives (a + b)(x + y) = ax + ay + bx + by, which is four terms. D (ax + by) leaves out ay and bx, so it isn't equal. A, B and E are partial or full expansions, and C just swaps the order inside each parentheses.",
+   "source": {
+    "label": "NAEP 2009 Mathematics, Grade 12 · 2009-12M2 #5",
+    "naepId": "M184601",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2009 Mathematics Assessment."
+   }
+  },
+  {
+   "id": "naep-9827",
+   "type": "choice",
+   "topic": "Algebraic Problem Solving",
+   "skill": "Identify algebraic expression that models a scenario (calculator available)",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">\r\n              Angie has a bag containing\r\n              <span>n</span>\r\n              apples. She gives 4 to her brother and keeps 5 for herself. She then divides the remaining apples equally among 3 friends. Which of the following expressions represents the number of apples each friend receives?\r\n            </div></div></div>",
+   "choices": [
+    "<span><span><math><mrow><mfrac><mrow><mi>n</mi></mrow><mrow><mn>3</mn></mrow></mfrac><mo>-</mo><mn>4</mn><mo>-</mo><mn>5</mn></mrow></math></span></span>",
+    "<span><span><math><mrow><mfrac><mrow><mi>n</mi><mo>-</mo><mn>4</mn><mo>-</mo><mn>5</mn></mrow><mrow><mn>3</mn></mrow></mfrac></mrow></math></span></span>",
+    "<span><span><math><mrow><mfrac><mrow><mn>4</mn><mo>+</mo><mn>5</mn><mo>-</mo><mi>n</mi></mrow><mrow><mn>3</mn></mrow></mfrac></mrow></math></span></span>",
+    "<span><span><math><mrow><mfrac><mrow><mi>n</mi><mo>-</mo><mn>4</mn></mrow><mrow><mn>3</mn></mrow></mfrac><mo>-</mo><mn>5</mn></mrow></math></span></span>",
+    "<span><span><math><mrow><mfrac><mrow><mi>n</mi><mo>-</mo><mn>5</mn></mrow><mrow><mn>3</mn></mrow></mfrac><mo>-</mo><mn>4</mn></mrow></math></span></span>"
+   ],
+   "answer": 1,
+   "explanation": "Start with n, take away the 4 she gave away and the 5 she kept: n − 4 − 5. Split what's left among 3 friends: (n − 4 − 5) ÷ 3. The subtraction happens before the division, so it all goes on top of the fraction (choice B).",
+   "source": {
+    "label": "NAEP 2009 Mathematics, Grade 12 · 2009-12M7 #6",
+    "naepId": "M198401",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2009 Mathematics Assessment."
+   },
+   "calculator": true
+  },
+  {
+   "id": "naep-11749",
+   "type": "choice",
+   "topic": "Algebraic Problem Solving",
+   "skill": "Evaluate function at point",
+   "difficulty": "Easy",
+   "html": "<div><div>If <img alt=\"function f times (x) equals x minus 1 over x\" src=\"/assets/naep/b3925fb5c6a45399.png\" height=\"27\" width=\"69\"> , what is <img alt=\"function f times (5)\" src=\"/assets/naep/d081b6858dbb31a5.png\" height=\"20\" width=\"29\"> ?  </div></div>",
+   "choices": [
+    "<span><span>0</span></span>",
+    "<span><span><img alt=\"four fifths\" src=\"/assets/naep/06863896abd2bb05.png\" height=\"27\" width=\"6\"></span></span>",
+    "<span><span>1</span></span>",
+    "<span><span><img alt=\"six fifths\" src=\"/assets/naep/20297df0f55e2fcc.png\" height=\"28\" width=\"6\"></span></span>",
+    "<span><span><img alt=\"twenty-four fifths\" src=\"/assets/naep/e806b05b42a26c71.png\" height=\"28\" width=\"12\"></span></span>"
+   ],
+   "answer": 1,
+   "explanation": "Replace every x with 5: f(5) = (5 − 1) ÷ 5 = 4/5.",
+   "source": {
+    "label": "NAEP 2013 Mathematics, Grade 12 · 2013-12M99 #8",
+    "naepId": "M184301",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2013 Mathematics Assessment."
+   }
+  },
+  {
+   "id": "naep-10834",
+   "type": "choice",
+   "topic": "Algebraic Problem Solving",
+   "skill": "Determine equation to model a situation",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Robert has <span>x</span> books. Marie has twice as many books as Robert has. Together they have 18 books. Which of the following equations can be used to find the number of books that Robert has?</div></div></div>",
+   "choices": [
+    "<span><span><math><mrow><mi>x</mi><mo>+</mo><mn>2</mn><mo>=</mo><mn>18</mn></mrow></math></span></span>",
+    "<span><span><math><mrow><mi>x</mi><mo>+</mo><mi>x</mi><mo>+</mo><mn>2</mn><mo>=</mo><mn>18</mn></mrow></math></span></span>",
+    "<span><span><math><mrow><mi>x</mi><mo>+</mo><mn>2</mn><mi>x</mi><mo>=</mo><mn>18</mn></mrow></math></span></span>",
+    "<span><span><math><mrow><mn>2</mn><mi>x</mi><mo>=</mo><mn>18</mn></mrow></math></span></span>",
+    "<span><span><math><mrow><mn>2</mn><mi>x</mi><mo>+</mo><mn>2</mn><mi>x</mi><mo>=</mo><mn>18</mn></mrow></math></span></span>"
+   ],
+   "answer": 2,
+   "explanation": "Robert has x books and Marie has twice as many, 2x. Together: x + 2x = 18. B adds 2 instead of doubling, and D leaves out Robert's books.",
+   "source": {
+    "label": "NAEP 2011 Mathematics, Grade 8 · 2011-8M12 #5",
+    "naepId": "M153101",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2011 Mathematics Assessment."
+   }
+  },
+  {
+   "id": "naep-10836",
+   "type": "choice",
+   "topic": "Algebraic Problem Solving",
+   "skill": "Determine equation of a line given a point and the slope",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\">Which of the following is an equation of a line that passes through the point (0, 5) and has a negative slope?</div></div></div>",
+   "choices": [
+    "<span><span><math><mrow><mi>y</mi><mo>=</mo><mn>5</mn><mi>x</mi></mrow></math></span></span>",
+    "<span><span><math><mrow><mi>y</mi><mo>=</mo><mn>5</mn><mi>x</mi><mo>-</mo><mn>5</mn></mrow></math></span></span>",
+    "<span><span><math><mrow><mi>y</mi><mo>=</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>5</mn></mrow></math></span></span>",
+    "<span><span><math><mrow><mi>y</mi><mo>=</mo><mo>-</mo><mn>5</mn><mi>x</mi><mo>-</mo><mn>5</mn></mrow></math></span></span>",
+    "<span><span><math><mrow><mi>y</mi><mo>=</mo><mo>-</mo><mn>5</mn><mi>x</mi><mo>+</mo><mn>5</mn></mrow></math></span></span>"
+   ],
+   "answer": 4,
+   "explanation": "In y = mx + b, b is the y-intercept and m is the slope. Passing through (0, 5) means b = 5. A negative slope means m < 0. Only y = −5x + 5 has both.",
+   "source": {
+    "label": "NAEP 2011 Mathematics, Grade 8 · 2011-8M12 #7",
+    "naepId": "M153301",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2011 Mathematics Assessment."
+   }
+  },
+  {
+   "id": "naep-10841",
+   "type": "choice",
+   "topic": "Algebraic Problem Solving",
+   "skill": "Find solution to equation",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\">The point (4, <strong>k</strong>) is a solution to the equation 3<strong>x</strong> + 2<strong>y</strong> = 12                              . What is the value of                <span>k</span>                ?              </div></div></div>",
+   "choices": [
+    "<span><span>-3</span></span>",
+    "<span><span>0</span></span>",
+    "<span><span>2</span></span>",
+    "<span><span>3</span></span>",
+    "<span><span>4</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "Substitute x = 4 and y = k: 3(4) + 2k = 12, so 12 + 2k = 12, 2k = 0 and k = 0.",
+   "source": {
+    "label": "NAEP 2011 Mathematics, Grade 8 · 2011-8M12 #12",
+    "naepId": "M153801",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2011 Mathematics Assessment."
+   }
+  },
+  {
+   "id": "naep-10844",
+   "type": "choice",
+   "topic": "Algebraic Problem Solving",
+   "skill": "Interpret a linear equation in context",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">                The number of gallons of water,                <span>y</span>                , in a tank after                <span>x</span>                hours may be modeled by the linear equation  <span>y</span> = 800 - 50<span>x</span>                . Which of the following statements about the tank is true?              </div></div></div>",
+   "choices": [
+    "<span><span>It is filling at a rate of 800 gallons per hour.</span></span>",
+    "<span><span>It is filling at a rate of 50 gallons per hour.</span></span>",
+    "<span><span>It is emptying at a rate of 16 gallons per hour.</span></span>",
+    "<span><span>It is emptying at a rate of 50 gallons per hour.</span></span>",
+    "<span><span>It is emptying at a rate of 800 gallons per hour.</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "In y = 800 − 50x, the starting amount is 800 gallons. The −50 is the rate of change: each hour the tank loses 50 gallons. So it's emptying at 50 gallons per hour. 800 is how much is in the tank at the start, not a rate.",
+   "source": {
+    "label": "NAEP 2011 Mathematics, Grade 8 · 2011-8M12 #15",
+    "naepId": "M154101",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2011 Mathematics Assessment."
+   }
+  },
+  {
+   "id": "naep-10134",
+   "type": "choice",
+   "topic": "Algebraic Problem Solving",
+   "skill": "Identify equation modeling a scenario (calculator available)",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">\r\n              The admission price to a movie theater is $7.50 for each adult and $4.75 for each child. Which of the following equations can be used to determine\r\n              <span>T</span>\r\n              , the total admission price, in dollars, for\r\n              <span>x</span>\r\n              adults and\r\n              <span>y</span>\r\n              children?\r\n            </div></div></div>",
+   "choices": [
+    "<span><span><math><mrow><mi>T</mi><mo>=</mo><mrow><mo>(</mo><mrow><mn>7.50</mn><mo>+</mo><mn>4.75</mn></mrow><mo>)</mo></mrow><mrow><mo>(</mo><mrow><mi>x</mi><mo>+</mo><mi>y</mi></mrow><mo>)</mo></mrow></mrow></math></span></span>",
+    "<span><span><math><mrow><mi>T</mi><mo>=</mo><mn>7.50</mn><mi>x</mi><mo>+</mo><mn>4.75</mn><mi>y</mi></mrow></math></span></span>",
+    "<span><span><math><mrow><mi>T</mi><mo>=</mo><mn>7.50</mn><mi>y</mi><mo>+</mo><mn>4.75</mn><mi>x</mi></mrow></math></span></span>",
+    "<span><span><math><mrow><mi>T</mi><mo>=</mo><mrow><mo>(</mo><mrow><mn>7.50</mn><mi>x</mi></mrow><mo>)</mo></mrow><mrow><mo>(</mo><mrow><mn>4.75</mn><mi>y</mi></mrow><mo>)</mo></mrow></mrow></math></span></span>",
+    "<span><span><math><mrow><mi>T</mi><mo>=</mo><mrow><mo>(</mo><mrow><mn>7.50</mn><mo>+</mo><mn>4.75</mn></mrow><mo>)</mo></mrow><mo>+</mo><mrow><mo>(</mo><mrow><mi>x</mi><mo>+</mo><mi>y</mi></mrow><mo>)</mo></mrow></mrow></math></span></span>"
+   ],
+   "answer": 1,
+   "explanation": "Each adult costs $7.50, so x adults cost 7.50x. Each child costs $4.75, so y children cost 4.75y. Total: T = 7.50x + 4.75y. C mixes up which price goes with which group.",
+   "source": {
+    "label": "NAEP 2011 Mathematics, Grade 8 · 2011-8M8 #3",
+    "naepId": "M163301",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2011 Mathematics Assessment."
+   },
+   "calculator": true
+  },
+  {
+   "id": "naep-10143",
+   "type": "choice",
+   "topic": "Algebraic Problem Solving",
+   "skill": "Evaluate equation for a given value in context (calculator available)",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">                A reasonable prediction of the distance                <span>d</span>                in feet, that a car travels after the driver has applied the brakes can be found by using the formula                <strong>d</strong> = 0.055<strong>r</strong><sup>2</sup>, where                <span>r</span>                is the speed of the car in miles per hour.              </div><div class=\"naep-paragraph\">If Mario is driving at 60 miles per hour and applies the brakes, then according to the formula, how many feet will Mario's car travel before it stops?</div></div></div>",
+   "choices": [
+    "<span><span>330</span></span>",
+    "<span><span>198</span></span>",
+    "<span><span>10.89</span></span>",
+    "<span><span>6.6</span></span>",
+    "<span><span>3.3</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "d = 0.055r² = 0.055 × 60² = 0.055 × 3,600 = 198 feet. Square the speed before multiplying. A (330) comes from (0.055 × 60) × 100, and D (6.6) skips the squaring.",
+   "source": {
+    "label": "NAEP 2011 Mathematics, Grade 8 · 2011-8M8 #12",
+    "naepId": "M166601",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2011 Mathematics Assessment."
+   },
+   "calculator": true
+  },
+  {
+   "id": "naep-11562",
+   "type": "choice",
+   "topic": "Algebraic Problem Solving",
+   "skill": "Find the equation of a line from table of values",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\"><div class=\"naep-paragraph\">The table below lists the coordinates of several points on a line.</div><img alt=\"Table showing the following X and Y coordinates:(1,3); (2,5); (3,7); (4,9)\" src=\"/assets/naep/acfeab7aaba37c79.png\" height=\"149\" width=\"92\"></div>Which of the following is an equation of the line?</div></div>",
+   "choices": [
+    "<span><span><img alt=\"y equals x plus 2\" src=\"/assets/naep/04462e2fe5477d7d.png\" height=\"20\" width=\"61\"></span></span>",
+    "<span><span><img alt=\"y equals 3x\" src=\"/assets/naep/b776fbb9ba118c5c.png\" height=\"20\" width=\"44\"></span></span>",
+    "<span><span><img alt=\"y equals 2x plus 1\" src=\"/assets/naep/1e3a6c67273ee454.png\" height=\"20\" width=\"70\"></span></span>",
+    "<span><span><img alt=\"y equals 4x minus 1\" src=\"/assets/naep/3a947c651c177c1e.png\" height=\"20\" width=\"70\"></span></span>",
+    "<span><span><img alt=\"y equals 3x minus 1\" src=\"/assets/naep/e5ad373a4451872e.png\" height=\"20\" width=\"70\"></span></span>"
+   ],
+   "answer": 2,
+   "explanation": "Each time x goes up 1, y goes up 2, so the slope is 2. Going back one step from (1, 3) gives (0, 1), so the y-intercept is 1. That makes y = 2x + 1. Check: 2(4) + 1 = 9 ✓.",
+   "source": {
+    "label": "NAEP 2013 Mathematics, Grade 8 · 2013-8M6 #12",
+    "naepId": "M141501",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2013 Mathematics Assessment."
+   }
+  },
+  {
+   "id": "naep-25239",
+   "type": "choice",
+   "topic": "Algebraic Problem Solving",
+   "skill": "Interpret the meaning of a linear equation in a context (calculator available)",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-stdaln_img\"><img alt=\"Jessica makes clay bowls. The following equation relates the number of clay bowls, n, she makes and the total amount of money, d, in dollars, it costs her to make them. The equation is d equals 375 plus 50n. Based on the equation, which of the following statements is true? Answer Options: A = Without making any clay bowls, Jessica&#x27;s total cost is $50; B = Without making any clay bowls, Jessica&#x27;s total cost is $375; C = Each clay bowl Jessica makes decreases her total cost by $50; D = Each clay bowl Jessica makes increases her total cost by $375; E = Each clay bowl Jessica makes costs $425.\" src=\"/assets/naep/ca7a583547bcbd3e.png\" height=\"465\" width=\"872\" class=\"naep-inln_img\"></div></div></div>",
+   "choices": [
+    "Without making any clay bowls, Jessica&#x27;s total cost is $50.",
+    "Without making any clay bowls, Jessica&#x27;s total cost is $375.",
+    "Each clay bowl Jessica makes decreases her total cost by $50.",
+    "Each clay bowl Jessica makes increases her total cost by $375.",
+    "Each clay bowl Jessica makes costs $425."
+   ],
+   "answer": 1,
+   "explanation": "In d = 375 + 50n, when n = 0 (no bowls) the cost is d = 375. That's a fixed starting cost of $375. Each bowl adds $50, so C (decreases) and D ($375 per bowl) are backwards, and E adds the two numbers together.",
+   "source": {
+    "label": "NAEP 2017 Mathematics, Grade 8 · 2017-8M9 #11",
+    "naepId": "M355601",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2017 Mathematics Assessment."
+   },
+   "screenshot": true,
+   "calculator": true
+  },
+  {
+   "id": "naep-10120",
+   "type": "choice",
+   "topic": "Algebraic Problem Solving",
+   "skill": "Identify linear equation that best fits data in a scatterplot",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the following scatterplot.          <div class=\"naep-stdaln_img\"><img alt=\"Image of scatter plot that extends from about $32,000 to about $65,000. Age range is between 20 and 55.\" src=\"/assets/naep/d18f5603bd77e6e8.png\" height=\"323\" width=\"371\" class=\"naep-inln_img\"></div><div class=\"naep-prose1\"><div class=\"naep-paragraph\">A random sample of graduates from a particular college program reported their ages and incomes in response to a survey. Each point on the scatterplot above represents the age and income of a different graduate.</div></div></div><div class=\"naep-paragraph\">Of the following equations, which best fits the data above?</div></div></div>",
+   "choices": [
+    "<span><span><span>y</span> = -1,000<span>x</span> + 15,000</span></span>",
+    "<span><span><span>y</span> = 1,000<span>x</span></span></span>",
+    "<span><span><span>y</span> = 1,000<span>x</span> + 15,000</span></span>",
+    "<span><span><span>y</span> = 10,000<span>x</span></span></span>",
+    "<span><span><span>y</span> = 10,000<span>x</span> + 15,000</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "The points rise from about $35,000 at age 20 to about $60,000 at age 45, an increase of about $1,000 per year. That makes the slope about 1,000. Check C: y = 1,000(20) + 15,000 = $35,000 ✓, and y = 1,000(45) + 15,000 = $60,000 ✓. B would put a 20-year-old at only $20,000, and the 10,000 slopes are far too steep.",
+   "source": {
+    "label": "NAEP 2009 Mathematics, Grade 12 · 2009-12M2 #3",
+    "naepId": "M196801",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2009 Mathematics Assessment."
+   }
+  },
+  {
+   "id": "naep-10838",
+   "type": "choice",
+   "topic": "Algebraic Problem Solving",
+   "skill": "Find interval of largest change on graph",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the following graph.<div class=\"naep-stdaln_img\"><img alt=\"Graph labeled &#x27;Time to Pay Off a Loan.&#x27; The X axis is labeled &#x27;Interest Rate in percent,&#x27; begins at 0 and shows percentages marked on the line in increments of two percent beginning with 4 and ending at 20. The Y axis is labeled &#x27;Time to Pay Off a Loan in Months,&#x27; begins at 0 and shows months in increments of 25 beginning with 50 and ending at 250. An arc is drawn on the graph beginning at (5 percent, 75 months) and ending at (17 percent, 275 months).\" src=\"/assets/naep/2c4311132616a329.png\" height=\"316\" width=\"383\" class=\"naep-inln_img\"></div></div><div class=\"naep-paragraph\">\r\n              According to the graph, between which of the following pairs of interest rates will the\r\n              <span>increase</span>\r\n              in the number of months to pay off a loan be greatest?\r\n            </div></div></div>",
+   "choices": [
+    "<span><span>  7% and 9%</span></span>",
+    "<span><span>  9% and 11%</span></span>",
+    "<span><span>11% and 13%</span></span>",
+    "<span><span>13% and 15%</span></span>",
+    "<span><span> 15% and 17%</span></span>"
+   ],
+   "answer": 4,
+   "explanation": "The curve gets steeper as the interest rate rises (it bends upward), so the biggest jump in months over any 2-percentage-point interval is at the high end, from 15% to 17%.",
+   "source": {
+    "label": "NAEP 2011 Mathematics, Grade 8 · 2011-8M12 #9",
+    "naepId": "M153501",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2011 Mathematics Assessment."
+   }
+  },
+  {
+   "id": "naep-11574",
+   "type": "choice",
+   "topic": "Algebraic Problem Solving",
+   "skill": "Identify graph representing a situation",
+   "difficulty": "Medium",
+   "html": "<div><div>Martine is filling a rectangular fish tank using two hoses that fill the tank at the same flow rate. When the tank is about half full, she turns off one hose but does not change the flow rate of the other hose. Which of the following graphs best represents how the depth of the water in the tank changes over time?</div></div>",
+   "choices": [
+    "<span><span><img alt=\"Graph with an X axis labeled Time and a Y axis labeled Depth that intersect at point O. Plotted on the graph is a line that begins at O moves up diagonally to the right and then angles up sharply to the right.\" src=\"/assets/naep/92c8c283ff847eba.png\" height=\"102\" width=\"174\"></span></span>",
+    "<span><span><img alt=\"Graph with an X axis labeled Time and a Y axis labeled Depth that intersect at point O. Plotted on the graph is an arc that begins at O and moves to the top right of the graph.\" src=\"/assets/naep/4c85c9fb23af10dc.png\" height=\"102\" width=\"174\"></span></span>",
+    "<span><span><img alt=\"Graph with an X axis labeled Time and a Y axis labeled Depth that intersect at point O. Plotted on the graph is a line that begins at O, moves up at a sharp diagonal to the right and then angles slightly down and continues on the diagonal.\" src=\"/assets/naep/0bde1221a602c109.png\" height=\"102\" width=\"174\"></span></span>",
+    "<span><span><img alt=\"Graph with an X axis labeled Time and a Y axis labeled Depth that intersect at point O. Plotted on the graph is a line that begins at O, and moves on a straight diagonal up to the right.\" src=\"/assets/naep/0584300d86748c42.png\" height=\"103\" width=\"175\"></span></span>",
+    "<span><span><img alt=\"Graph with an X axis labeled Time and a Y axis labeled Depth that intersect at point O. Plotted on the graph is a line that begins at O and curves up to the right of the graph.\" src=\"/assets/naep/5c8c03ecafcd6aeb.png\" height=\"102\" width=\"176\"></span></span>"
+   ],
+   "answer": 2,
+   "explanation": "At first two hoses fill the tank, so the depth rises quickly (a steep line). After one hose is turned off, water comes in at half the rate, so the line keeps rising but is less steep. The tank is rectangular, so each piece is straight, not curved. That's graph C.",
+   "source": {
+    "label": "NAEP 2013 Mathematics, Grade 8 · 2013-8M3 #8",
+    "naepId": "M150501",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2013 Mathematics Assessment."
+   }
+  },
+  {
+   "id": "naep-6738",
+   "type": "choice",
+   "topic": "Algebraic Problem Solving",
+   "skill": "Identify graph representing data given in a table",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\"><div><div class=\"naep-stdaln_img\"><img alt=\"Tables showing the number of calories burned per minutes of exercise. Data is as follows:  10 minutes burns 37 calories  12 minutes burns 42 calories  14 minutes burns 49 calories  16 minutes burns 58 calories  18 minutes burns 64 calories  20 minutes burns 70 calories\" src=\"/assets/naep/10b48d0609a4a62d.png\" height=\"265\" width=\"202\" class=\"naep-inln_img\"></div></div></div><div class=\"naep-paragraph\">Which of the following graphs best illustrates the relationship between exercise time and total calories burned, as shown in the table above?</div></div></div>",
+   "choices": [
+    "<span><span><img alt=\"A horizontal line.\" src=\"/assets/naep/d4243731e1bf7831.jpg\" height=\"87\" width=\"109\"></span></span>",
+    "<span><span><img alt=\"A diagonal line descending to the right.\" src=\"/assets/naep/ea48ad138774408b.jpg\" height=\"85\" width=\"111\"></span></span>",
+    "<span><span><img alt=\"A diagonal line increasing to the right.\" src=\"/assets/naep/aadfc069f52472b6.jpg\" height=\"85\" width=\"109\"></span></span>",
+    "<span><span><img alt=\"A curved line decreasing to the right.\" src=\"/assets/naep/c1472b8cc03fef94.jpg\" height=\"86\" width=\"111\"></span></span>",
+    "<span><span><img alt=\"A curved line increasing to the right.\" src=\"/assets/naep/17878cac26691234.jpg\" height=\"86\" width=\"111\"></span></span>"
+   ],
+   "answer": 2,
+   "explanation": "As minutes go up, calories go up by fairly steady amounts (37, 42, 49, 58, 64, 70), so the graph should be a line rising to the right. A is flat and B and D decrease, so they show the opposite.",
+   "source": {
+    "label": "NAEP 2005 Mathematics, Grade 12 · 2005-12M3 #5",
+    "naepId": "M055901",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Mathematics Assessment."
+   }
+  },
+  {
+   "id": "naep-11544",
+   "type": "choice",
+   "topic": "Algebraic Problem Solving",
+   "skill": "Solve an algebraic inequality",
+   "difficulty": "Hard",
+   "html": "<div><div> What are all values of <span>n</span> for which <img alt=\"negative 2n is greater than or equal to n plus 6.\" src=\"/assets/naep/4c30d837513cfeb1.png\" height=\"20\" width=\"81\">  ? </div></div>",
+   "choices": [
+    "<span><span><img alt=\"n is less than or equal to negative 2\" src=\"/assets/naep/c17b313c94c6e654.png\" height=\"20\" width=\"47\"></span></span>",
+    "<span><span><img alt=\"n is greater than or equal to negative 2\" src=\"/assets/naep/807e5ef5ff64506e.png\" height=\"20\" width=\"47\"></span></span>",
+    "<span><span><img alt=\"n is greater than or equal to 0\" src=\"/assets/naep/882258de850e1942.png\" height=\"20\" width=\"36\"></span></span>",
+    "<span><span><img alt=\"n is less than or equal to 6\" src=\"/assets/naep/4705e2dfc8bd6b0b.png\" height=\"20\" width=\"36\"></span></span>",
+    "<span><span><img alt=\"n is greater than or equal to 6\" src=\"/assets/naep/2dc71a82c3411aaf.png\" height=\"20\" width=\"36\"></span></span>"
+   ],
+   "answer": 0,
+   "explanation": "−2n ≥ n + 6. Subtract n from both sides: −3n ≥ 6. Divide by −3 and flip the inequality sign, because dividing by a negative reverses it: n ≤ −2. B is the answer you get if you forget to flip the sign.",
+   "source": {
+    "label": "NAEP 2013 Mathematics, Grade 8 · 2013-8M7 #10",
+    "naepId": "M164201",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2013 Mathematics Assessment."
+   }
+  }
+ ]
+}

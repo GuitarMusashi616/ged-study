@@ -1,0 +1,422 @@
+{
+  "id": "rla-generated-1",
+  "title": "RLA · AI Practice Test 1",
+  "description": "Four original passages, as on the real test: an informational article, a short story, a pair of argument letters, and a workplace memo with drop-down editing questions. Covers reading for meaning, analyzing arguments, and language conventions.",
+  "timeMinutes": 65,
+  "difficulty": "Test-level",
+  "generatedBy": "Claude Opus 5.5",
+  "createdAt": "2026-12-17",
+  "passages": {
+    "p-trees": "<h4>Cooler Streets: Why Cities Are Planting Trees</h4><p><b>(1)</b> On a July afternoon, the asphalt in a parking lot can get hot enough to burn bare skin. A few blocks away, the grass under a large oak might be dozens of degrees cooler. That difference is at the heart of a problem city planners call the \"urban heat island.\"</p><p><b>(2)</b> Cities are hotter than the countryside around them because roads, rooftops, and parking lots soak up the sun's energy during the day and release it slowly at night. Large cities can stay several degrees warmer than nearby rural areas, especially after sunset. The extra heat is more than uncomfortable. During heat waves, it drives up electricity use as people crank up their air conditioners, and it can be dangerous for older adults, young children, and people who work outdoors.</p><p><b>(3)</b> Trees are one of the simplest tools for fighting the problem. Their leaves block sunlight before it reaches the pavement, and they release water vapor that cools the surrounding air, much as sweat cools skin. A well-placed shade tree can also lower a home's cooling costs by shading its windows and walls.</p><p><b>(4)</b> Yet trees are not spread evenly. In many cities, lower-income neighborhoods have far less tree cover than wealthier ones. Some of these gaps date back decades, to choices about where to build highways, factories, and parks. As a result, the residents who can least afford high energy bills often live on the hottest blocks.</p><p><b>(5)</b> Several cities have responded with planting programs that serve these neighborhoods first. Planting is only the beginning, however. A young tree needs regular watering for its first few years, and many die without it. Some programs now hire local residents to water and care for new trees, which helps more of them survive and creates jobs at the same time.</p><p><b>(6)</b> Trees will not solve the urban heat island on their own. Lighter-colored roofs and pavement, which reflect more sunlight, help too. But for cities looking for an affordable fix that also cleans the air and makes streets more pleasant, part of the answer may be growing right outside the window.</p><p><i>Original passage written for this practice test.</i></p>",
+    "p-warehouse": "<h4>The Anchorage Box</h4><p>Marisol had been sorting packages for six hours when the conveyor belt stopped. The sudden quiet was so strange that everyone on the line looked up at once, like birds startled off a wire.</p><p>\"Jam at the top,\" Mr. Okafor called down from the catwalk. \"Ten minutes. Maybe fifteen.\"</p><p>Most of the crew drifted toward the vending machines. Marisol stayed where she was, rolling her stiff shoulders and studying the labels on the boxes still stacked in front of her. Phoenix. Duluth. Bangor. She had never been farther than two hours from this warehouse, but she had memorized the zip codes of half the country.</p><p>\"You're doing it again,\" said Teddy, who worked the station beside hers. He was nineteen and talked constantly, but she had grown used to him. \"Playing the map game.\"</p><p>\"It's not a game.\" She tapped a box bound for Anchorage. \"Somebody's waiting for this. Maybe it's boots. Maybe it's medicine. I'm the last person who touches it before it leaves the state.\"</p><p>Teddy laughed, but not unkindly. \"It's probably phone cases.\"</p><p>\"Then somebody's waiting for phone cases.\"</p><p>He shook his head and wandered off. Marisol picked up the Anchorage box and turned it over in her hands. It was light, almost nothing. She imagined the person who would open it: a woman in a kitchen with snow outside the window, slicing the tape with a butter knife.</p><p>Her own mother had kept a shoebox of postcards from places she had never been, bought at yard sales for a dime apiece. Marisol had inherited the box last spring. She had not yet decided whether it was a collection of dreams or a collection of excuses.</p><p>Above her, the belt shuddered and groaned back to life. Marisol set the Anchorage box gently on the line and watched it ride away until it disappeared through the rubber flaps at the end of the building.</p><p>Then she reached for the next one.</p><p><i>Original passage written for this practice test.</i></p>",
+    "p-cameras": "<h4>Two letters to the editor about Route 9</h4><h5>Letter A</h5><p>To the Editor:</p><p>Last year our city recorded 212 crashes on Route 9 between Elm Street and the high school. Two of them killed pedestrians. The city council should approve speed cameras for this stretch of road. Cities that have installed cameras on dangerous roads have reported fewer serious crashes, because drivers slow down when they know they will be ticketed. Police cannot be everywhere at once, but a camera can watch the road all day, every day. Critics say the cameras are just a way to raise money. If that is true, the solution is simple: slow down, and you will never pay a cent.</p><p>— R. Patel</p><h5>Letter B</h5><p>To the Editor:</p><p>I understand why people want speed cameras on Route 9, but cameras treat the symptom, not the cause. The road is four lanes wide, with long straight sections and few crosswalks — a design that practically invites speeding. The city would do better to narrow the lanes, add raised crosswalks, and install better lighting near the high school. These changes slow every driver, not just the ones who notice a camera. Besides, my neighbor got a camera ticket in another town, and she says the whole thing was a scam. Redesigning the road would fix the problem for good.</p><p>— J. Morales</p><p><i>Original passages written for this practice test.</i></p>",
+    "p-memo": "<h4>MEMO</h4><p><b>To:</b> All Front Desk Staff<br><b>From:</b> Dana Whitfield, Operations Manager<br><b>Re:</b> New Check-In System</p><p>Starting Monday, March 3, our hotel <b>[1]</b> a new digital check-in system. Guests will be able to check in on their phones before they arrive and pick up a key card at a self-service kiosk in the lobby.</p><p>This change will shorten lines at the front desk. <b>[2]</b> it will not replace you. Guests with special requests, accessibility needs, or questions about <b>[3]</b> reservations will still come to the desk, and you will help any guest who has trouble using the kiosk.</p><p>All front desk staff must attend one training session before the launch. Sessions are on February 24, 25, and 26 at 2:00 p.m. in Conference Room B. Each session <b>[4]</b> about 90 minutes. <b>[5]</b> If you cannot attend any of these sessions, <b>[6]</b> me directly so we can find another time.</p><p>I appreciate <b>[7]</b> patience during this transition.</p><p><i>Original passage written for this practice test.</i></p>"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "topic": "Informational Text",
+      "skill": "Main idea",
+      "difficulty": "Medium",
+      "passage": "p-trees",
+      "html": "<p>Which statement best expresses the central idea of the article?</p>",
+      "choices": [
+        "Asphalt is the main cause of rising temperatures around the world.",
+        "Wealthy neighborhoods should share their trees with poorer neighborhoods.",
+        "Planting and caring for trees is a practical way to cool hot city neighborhoods, especially those with the fewest trees.",
+        "Air conditioning is the safest way to get through a heat wave."
+      ],
+      "answer": 2,
+      "explanation": "The article explains the urban heat island, shows how trees cool the air, points out that poorer areas have fewer trees, and describes programs that plant and maintain trees there. Choice C covers all of that. The other choices are either too narrow or never stated in the article.",
+      "wrong": { "0": "The article is about city heat, not global temperatures, and it names several causes (roads, rooftops, and parking lots)." }
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "topic": "Informational Text",
+      "skill": "Locate a supporting detail",
+      "difficulty": "Easy",
+      "passage": "p-trees",
+      "html": "<p>According to paragraph 3, what are the two ways trees cool the air around them?</p>",
+      "choices": [
+        "They block sunlight and release water vapor.",
+        "They absorb heat at night and reflect it in the morning.",
+        "They make the pavement a lighter color.",
+        "They cut down on traffic and factory pollution."
+      ],
+      "answer": 0,
+      "explanation": "Paragraph 3 says leaves \"block sunlight before it reaches the pavement\" and \"release water vapor that cools the surrounding air.\" Lighter-colored pavement is mentioned in paragraph 6 as a separate solution."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "topic": "Informational Text",
+      "skill": "Word meaning in context",
+      "difficulty": "Easy",
+      "passage": "p-trees",
+      "html": "<p>In paragraph 2, the phrase \"crank up their air conditioners\" means</p>",
+      "choices": ["repair their air conditioners", "turn their air conditioners higher", "turn their air conditioners off", "buy new air conditioners"],
+      "answer": 1,
+      "explanation": "The sentence says heat waves drive up electricity use \"as people crank up their air conditioners.\" Using more electricity means running the air conditioners harder. \"Crank up\" is an informal way to say \"turn up.\""
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "topic": "Informational Text",
+      "skill": "Purpose of a paragraph",
+      "difficulty": "Medium",
+      "passage": "p-trees",
+      "html": "<p>What is the main purpose of paragraph 4?</p>",
+      "choices": [
+        "To describe how trees release water vapor",
+        "To argue that highways should be torn down",
+        "To give instructions for watering young trees",
+        "To show that the heat problem falls hardest on residents who have the fewest trees and the least money"
+      ],
+      "answer": 3,
+      "explanation": "Paragraph 4 explains that lower-income neighborhoods have less tree cover, partly because of past decisions, so \"the residents who can least afford high energy bills often live on the hottest blocks.\" It points out an unfairness and sets up the programs described in paragraph 5. It mentions highways only as history, not as an argument."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "topic": "Informational Text",
+      "skill": "Make an inference",
+      "difficulty": "Medium",
+      "passage": "p-trees",
+      "html": "<p>Based on paragraph 5, why would a city planting program budget money for tree care, not only for planting?</p>",
+      "choices": [
+        "Older trees need more water than young trees.",
+        "Residents complain when trees are planted near their homes.",
+        "Many young trees die if they are not watered regularly for their first few years.",
+        "Caring for trees is cheaper than planting them."
+      ],
+      "answer": 2,
+      "explanation": "The author says \"Planting is only the beginning\" because \"a young tree needs regular watering for its first few years, and many die without it.\" Without care, money spent on planting would be wasted. The article never compares costs or mentions complaints."
+    },
+    {
+      "id": "q6",
+      "type": "multi",
+      "topic": "Informational Text",
+      "skill": "Evaluate supporting evidence",
+      "difficulty": "Medium",
+      "passage": "p-trees",
+      "html": "<p>The author claims that urban heat is \"more than uncomfortable.\" Which <b>two</b> details best support this claim?</p>",
+      "choices": [
+        "Lighter-colored roofs reflect more sunlight.",
+        "Heat waves drive up electricity use.",
+        "Some tree-cover gaps date back decades.",
+        "Extra heat can be dangerous for older adults, young children, and outdoor workers.",
+        "Trees make streets more pleasant."
+      ],
+      "answer": [1, 3],
+      "explanation": "Right after saying the heat is \"more than uncomfortable,\" the author gives two consequences: higher electricity use (a cost) and danger to vulnerable people (a health risk). The other details are about causes or solutions, not about why the heat is serious."
+    },
+    {
+      "id": "q7",
+      "type": "choice",
+      "topic": "Literary Text",
+      "skill": "Setting",
+      "difficulty": "Easy",
+      "passage": "p-warehouse",
+      "html": "<p>Where does the story take place?</p>",
+      "choices": ["At a post office counter", "In a warehouse where packages are sorted", "In an airport baggage area", "In Marisol's mother's kitchen"],
+      "answer": 1,
+      "explanation": "Marisol is \"sorting packages\" on a conveyor line, there is a catwalk, and the story mentions \"this warehouse.\" The kitchen appears only in her imagination."
+    },
+    {
+      "id": "q8",
+      "type": "choice",
+      "topic": "Literary Text",
+      "skill": "Figurative language",
+      "difficulty": "Medium",
+      "passage": "p-warehouse",
+      "html": "<p>The narrator says the workers \"looked up at once, like birds startled off a wire.\" What does this comparison suggest?</p>",
+      "choices": [
+        "The workers reacted suddenly and all together to the unexpected silence.",
+        "The workers were afraid of Mr. Okafor.",
+        "The workers wanted to go outside.",
+        "The warehouse was full of birds."
+      ],
+      "answer": 0,
+      "explanation": "Birds on a wire scatter all at once when something surprises them. The simile shows that the sudden quiet made everyone react instantly and at the same moment. It's a comparison, not a literal description, and nothing suggests the workers fear their supervisor."
+    },
+    {
+      "id": "q9",
+      "type": "choice",
+      "topic": "Literary Text",
+      "skill": "Character analysis",
+      "difficulty": "Medium",
+      "passage": "p-warehouse",
+      "html": "<p>What does Marisol's conversation with Teddy reveal about her?</p>",
+      "choices": [
+        "She is bored and wants to find a new job.",
+        "She is annoyed that Teddy talks so much.",
+        "She believes most packages contain unimportant things.",
+        "She finds meaning in her work by imagining the people who will receive the packages."
+      ],
+      "answer": 3,
+      "explanation": "Marisol insists \"Somebody's waiting for this\" and takes pride in being \"the last person who touches it before it leaves the state.\" Even when Teddy says it's probably phone cases, she answers, \"Then somebody's waiting for phone cases.\" To her, the job matters because of the people on the other end.",
+      "wrong": { "1": "The story says she \"had grown used to him.\" She talks with him calmly and isn't annoyed." }
+    },
+    {
+      "id": "q10",
+      "type": "choice",
+      "topic": "Literary Text",
+      "skill": "Interpret word choice",
+      "difficulty": "Easy",
+      "passage": "p-warehouse",
+      "html": "<p>The story says \"Teddy laughed, but not unkindly.\" This suggests that Teddy</p>",
+      "choices": [
+        "was cruelly making fun of Marisol",
+        "was angry that Marisol was not working",
+        "found Marisol's idea a little silly but liked her anyway",
+        "agreed completely with Marisol"
+      ],
+      "answer": 2,
+      "explanation": "\"Not unkindly\" means the laugh was friendly. Teddy doesn't share her view (he jokes that it's phone cases), but he isn't trying to hurt her. That rules out both cruelty and full agreement."
+    },
+    {
+      "id": "q11",
+      "type": "choice",
+      "topic": "Literary Text",
+      "skill": "Analyze a key detail",
+      "difficulty": "Hard",
+      "passage": "p-warehouse",
+      "html": "<p>Marisol \"had not yet decided whether [the postcard box] was a collection of dreams or a collection of excuses.\" What does this sentence suggest?</p>",
+      "choices": [
+        "Marisol wonders whether her mother's love of faraway places was hopeful or a way of avoiding actually going, and she may wonder the same about herself.",
+        "Marisol plans to sell the postcards at a yard sale.",
+        "Marisol's mother traveled to every place on the postcards.",
+        "Marisol thinks postcards are a waste of money."
+      ],
+      "answer": 0,
+      "explanation": "Her mother collected postcards \"from places she had never been,\" and Marisol, too, has never been farther than two hours away even though she knows zip codes across the country. \"Dreams\" suggests hopeful imagining, while \"excuses\" suggests a substitute for really going. The question seems to apply to Marisol's own life as well.",
+      "wrong": { "2": "The story says the postcards were from places her mother \"had never been.\"" }
+    },
+    {
+      "id": "q12",
+      "type": "choice",
+      "topic": "Literary Text",
+      "skill": "Interpret an ending",
+      "difficulty": "Medium",
+      "passage": "p-warehouse",
+      "html": "<p>What does the final line, \"Then she reached for the next one,\" most likely suggest?</p>",
+      "choices": [
+        "Marisol has decided to quit her job.",
+        "Marisol is angry that the belt started again.",
+        "Marisol wants to mail herself to Anchorage.",
+        "Marisol goes back to her routine, still finding meaning in each package."
+      ],
+      "answer": 3,
+      "explanation": "Marisol sets the box down \"gently\" and watches it go, then calmly picks up the next package. The quiet ending shows her returning to her work with the same care she showed throughout the story. Nothing suggests anger or quitting."
+    },
+    {
+      "id": "q13",
+      "type": "choice",
+      "topic": "Arguments & Evidence",
+      "skill": "Identify a claim",
+      "difficulty": "Easy",
+      "passage": "p-cameras",
+      "html": "<p>What is the main claim of Letter A?</p>",
+      "choices": [
+        "Police should patrol Route 9 more often.",
+        "The city council should approve speed cameras on Route 9.",
+        "Speed cameras are mainly a way to raise money.",
+        "Route 9 should be redesigned with narrower lanes."
+      ],
+      "answer": 1,
+      "explanation": "Patel states the claim directly: \"The city council should approve speed cameras for this stretch of road.\" Raising money is the critics' view, which Patel argues against, and the redesign is Morales's proposal."
+    },
+    {
+      "id": "q14",
+      "type": "choice",
+      "topic": "Arguments & Evidence",
+      "skill": "Evaluate evidence",
+      "difficulty": "Medium",
+      "passage": "p-cameras",
+      "html": "<p>Which sentence from Letter A provides the most direct evidence that speed cameras would make Route 9 safer?</p>",
+      "choices": [
+        "\"Two of them killed pedestrians.\"",
+        "\"Critics say the cameras are just a way to raise money.\"",
+        "\"Cities that have installed cameras on dangerous roads have reported fewer serious crashes…\"",
+        "\"…slow down, and you will never pay a cent.\""
+      ],
+      "answer": 2,
+      "explanation": "Results from other cities are evidence that cameras work. The deaths show that the road is dangerous, but not that cameras would help. The other two sentences respond to critics rather than offering evidence.",
+      "wrong": { "0": "This shows the problem is serious, but it doesn't show that cameras would solve it." }
+    },
+    {
+      "id": "q15",
+      "type": "choice",
+      "topic": "Arguments & Evidence",
+      "skill": "Identify weak support",
+      "difficulty": "Medium",
+      "passage": "p-cameras",
+      "html": "<p>Which statement in Letter B is the <b>weakest</b> support for the writer's position?</p>",
+      "choices": [
+        "The road is four lanes wide, with long straight sections and few crosswalks.",
+        "Raised crosswalks and narrower lanes slow every driver.",
+        "The city could add better lighting near the high school.",
+        "The writer's neighbor got a camera ticket in another town and called it a scam."
+      ],
+      "answer": 3,
+      "explanation": "The neighbor's story is a single secondhand opinion about a different town, which is anecdotal evidence. It says nothing about whether cameras would reduce crashes on Route 9. The other statements connect the road's design directly to speeding."
+    },
+    {
+      "id": "q16",
+      "type": "choice",
+      "topic": "Arguments & Evidence",
+      "skill": "Compare two arguments",
+      "difficulty": "Medium",
+      "passage": "p-cameras",
+      "html": "<p>Which statement best describes how the two writers' views relate?</p>",
+      "choices": [
+        "Both want Route 9 to be safer, but they disagree about the best way to make it safer.",
+        "Both writers believe speed cameras are a scam.",
+        "Letter B's writer thinks Route 9 is already safe enough.",
+        "Letter A's writer wants to redesign the road, and Letter B's writer wants cameras."
+      ],
+      "answer": 0,
+      "explanation": "Both letters accept that speeding on Route 9 is a problem. Patel wants cameras, while Morales wants to redesign the road (\"cameras treat the symptom, not the cause\"). Choice D reverses who wants what.",
+      "wrong": { "3": "That's reversed. Patel (Letter A) supports cameras, and Morales (Letter B) supports a redesign." }
+    },
+    {
+      "id": "q17",
+      "type": "choice",
+      "topic": "Arguments & Evidence",
+      "skill": "Analyze a counterargument",
+      "difficulty": "Hard",
+      "passage": "p-cameras",
+      "html": "<p>Letter A says: \"Critics say the cameras are just a way to raise money. If that is true, the solution is simple: slow down, and you will never pay a cent.\" How does this part of the letter function?</p>",
+      "choices": [
+        "It provides statistics about how much money cameras raise.",
+        "It admits that the writer's own argument is weak.",
+        "It responds to an opposing argument by suggesting that careful drivers have nothing to lose.",
+        "It changes the subject to the city's budget problems."
+      ],
+      "answer": 2,
+      "explanation": "Patel raises the critics' objection (cameras are a money grab) and answers it: drivers who obey the limit won't pay anything. Addressing a counterargument this way strengthens the letter. No statistics about money are given."
+    },
+    {
+      "id": "q18",
+      "type": "dropdown",
+      "topic": "Language Conventions",
+      "skill": "Verb tense",
+      "difficulty": "Easy",
+      "passage": "p-memo",
+      "html": "<p>Choose the option that correctly completes blank <b>[1]</b> in the memo.</p><p>Starting Monday, March 3, our hotel [[1]] a new digital check-in system.</p>",
+      "blanks": [{ "options": ["began using", "will begin using", "has began using", "begun using"], "answer": 1 }],
+      "explanation": "\"Starting Monday, March 3\" refers to a future date, so the future tense \"will begin using\" is correct. \"Has began\" and \"begun\" (without a helping verb) are not correct verb forms."
+    },
+    {
+      "id": "q19",
+      "type": "dropdown",
+      "topic": "Language Conventions",
+      "skill": "Transitions",
+      "difficulty": "Medium",
+      "passage": "p-memo",
+      "html": "<p>Choose the best transition for blank <b>[2]</b>.</p><p>This change will shorten lines at the front desk. [[1]] it will not replace you.</p>",
+      "blanks": [{ "options": ["Therefore,", "For example,", "However,", "Similarly,"], "answer": 2 }],
+      "explanation": "The second sentence sets up a contrast: the system will shorten lines, but it won't replace staff. \"However\" signals that contrast. \"Therefore\" would mean the system replaces no one because it shortens lines, which doesn't make sense."
+    },
+    {
+      "id": "q20",
+      "type": "dropdown",
+      "topic": "Language Conventions",
+      "skill": "Commonly confused words",
+      "difficulty": "Easy",
+      "passage": "p-memo",
+      "html": "<p>Choose the correct word for blank <b>[3]</b>.</p><p>Guests with special requests, accessibility needs, or questions about [[1]] reservations will still come to the desk.</p>",
+      "blanks": [{ "options": ["there", "they're", "its", "their"], "answer": 3 }],
+      "explanation": "\"Their\" shows possession: the reservations belong to the guests. \"There\" refers to a place, \"they're\" means \"they are,\" and \"its\" is singular, so it can't refer to \"guests.\""
+    },
+    {
+      "id": "q21",
+      "type": "dropdown",
+      "topic": "Language Conventions",
+      "skill": "Subject-verb agreement",
+      "difficulty": "Easy",
+      "passage": "p-memo",
+      "html": "<p>Choose the correct verb for blank <b>[4]</b>.</p><p>Each session [[1]] about 90 minutes.</p>",
+      "blanks": [{ "options": ["last", "lasts", "are lasting", "have lasted"], "answer": 1 }],
+      "explanation": "\"Each session\" is singular, so it takes the singular verb \"lasts.\" The memo describes a schedule, so the simple present tense fits."
+    },
+    {
+      "id": "q22",
+      "type": "dropdown",
+      "topic": "Language Conventions",
+      "skill": "Combine sentences / avoid run-ons",
+      "difficulty": "Medium",
+      "passage": "p-memo",
+      "html": "<p>Blank <b>[5]</b> should contain an instruction about signing up. Choose the version that is written correctly.</p><p>[[1]]</p>",
+      "blanks": [{
+        "options": [
+          "Please sign up for a session by Friday using the sheet posted in the break room.",
+          "Please sign up for a session by Friday, use the sheet posted in the break room.",
+          "Please sign up for a session. By Friday using the sheet posted in the break room.",
+          "Please sign up for a session by Friday, using, the sheet posted in the break room."
+        ],
+        "answer": 0
+      }],
+      "explanation": "The first option is one complete, clear sentence. The second joins two complete sentences with only a comma (a comma splice), the third leaves a fragment (\"By Friday using the sheet…\"), and the fourth adds commas that don't belong."
+    },
+    {
+      "id": "q23",
+      "type": "dropdown",
+      "topic": "Language Conventions",
+      "skill": "Verb form in an instruction",
+      "difficulty": "Easy",
+      "passage": "p-memo",
+      "html": "<p>Choose the correct word for blank <b>[6]</b>.</p><p>If you cannot attend any of these sessions, [[1]] me directly so we can find another time.</p>",
+      "blanks": [{ "options": ["contacting", "to contact", "contact", "contacted"], "answer": 2 }],
+      "explanation": "This is a command (imperative), so it uses the base form of the verb: \"contact me directly.\" The other forms leave the sentence without a main verb."
+    },
+    {
+      "id": "q24",
+      "type": "dropdown",
+      "topic": "Language Conventions",
+      "skill": "Possessive apostrophes",
+      "difficulty": "Medium",
+      "passage": "p-memo",
+      "html": "<p>Choose the correct word for blank <b>[7]</b>.</p><p>I appreciate [[1]] patience during this transition.</p>",
+      "blanks": [{ "options": ["everyones", "everyone's", "everyones'", "every ones"], "answer": 1 }],
+      "explanation": "\"Everyone\" is a singular pronoun, so its possessive form is \"everyone's,\" with the apostrophe before the s. \"Everyones\" has no apostrophe, and \"everyones'\" treats the word as a plural, which it isn't."
+    },
+    {
+      "id": "q25",
+      "type": "choice",
+      "topic": "Workplace & Practical Documents",
+      "skill": "Purpose of a workplace document",
+      "difficulty": "Easy",
+      "passage": "p-memo",
+      "html": "<p>What is the main purpose of the memo?</p>",
+      "choices": [
+        "To announce that front desk jobs are being eliminated",
+        "To tell staff about a new check-in system and require them to attend training",
+        "To ask guests to use their phones to check in",
+        "To explain how to repair the self-service kiosk"
+      ],
+      "answer": 1,
+      "explanation": "The memo is addressed to front desk staff. It announces the new system, reassures staff that \"it will not replace you,\" and states that all staff \"must attend one training session.\" Choice A contradicts the memo."
+    },
+    {
+      "id": "q26",
+      "type": "multi",
+      "topic": "Workplace & Practical Documents",
+      "skill": "Locate key details",
+      "difficulty": "Easy",
+      "passage": "p-memo",
+      "html": "<p>According to the memo, which <b>two</b> types of guests will still need help at the front desk?</p>",
+      "choices": [
+        "Guests who arrive on Mondays",
+        "Guests with accessibility needs",
+        "Guests staying more than one night",
+        "Guests who have trouble using the kiosk",
+        "Guests who booked by phone"
+      ],
+      "answer": [1, 3],
+      "explanation": "The memo says guests with \"special requests, accessibility needs, or questions about their reservations\" will still come to the desk, and staff \"will help any guest who has trouble using the kiosk.\" The other groups are never mentioned."
+    }
+  ]
+}

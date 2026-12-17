@@ -1,0 +1,11 @@
+node_modules/
+# Local AI settings (API keys, chosen provider). Never commit this.
+data/
+# Static build output (built by GitHub Actions for Pages)
+dist/
+.env
+.env.*
+*.log
+.DS_Store
+__pycache__/
+*.pyc

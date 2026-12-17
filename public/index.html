@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GED Study</title>
+  <meta name="description" content="Practice for the GED: real released test questions, AI-generated practice tests, Learn mode, and AI-graded written answers.">
+  <meta name="ged-mode" content="server">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/app.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#/" aria-label="GED Study home">
+        <span class="brand-bubbles" aria-hidden="true"><i></i><i class="filled"></i><i></i><i></i></span>
+        <span class="brand-name">GED Study</span>
+      </a>
+      <nav class="mainnav" aria-label="Main">
+        <a href="#/" data-nav="home">Subjects</a>
+        <a href="#/generated" data-nav="generated">AI tests</a>
+        <a href="#/written" data-nav="written">Written</a>
+        <a href="#/progress" data-nav="progress">Progress</a>
+        <a href="#/resources" data-nav="resources">Resources</a>
+        <a href="#/settings" data-nav="settings">Settings</a>
+      </nav>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch color theme" title="Switch color theme">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg>
+      </button>
+    </div>
+  </header>
+  <main id="main" tabindex="-1"><p class="loading">Loading…</p></main>
+  <div id="float-root"></div>
+  <noscript><p class="noscript">GED Study needs JavaScript turned on.</p></noscript>
+</body>
+</html>

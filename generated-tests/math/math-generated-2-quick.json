@@ -1,0 +1,221 @@
+{
+  "id": "math-generated-2-quick",
+  "title": "Math · AI Quick Check",
+  "description": "16 questions covering the most-tested math skills: fractions, percents, geometry, equations, functions, and reading data. Questions 1–3 are no-calculator, like Part 1 of the real test.",
+  "timeMinutes": 40,
+  "difficulty": "Mixed",
+  "generatedBy": "Claude Opus 5.5",
+  "createdAt": "2026-12-17",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "number",
+      "topic": "Quantitative Problem Solving",
+      "skill": "Add fractions",
+      "difficulty": "Easy",
+      "calculator": false,
+      "html": "<p>What is 3/4 + 1/8? Enter your answer as a fraction or a decimal.</p>",
+      "answer": 0.875,
+      "explanation": "Use a common denominator of 8: 3/4 = 6/8, and 6/8 + 1/8 = 7/8 = 0.875."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "topic": "Quantitative Problem Solving",
+      "skill": "Scientific notation",
+      "difficulty": "Easy",
+      "calculator": false,
+      "html": "<p>Which number is equal to 4.2 × 10<sup>3</sup>?</p>",
+      "choices": ["0.0042", "42", "420", "4,200"],
+      "answer": 3,
+      "explanation": "Multiplying by 10³ = 1,000 moves the decimal point 3 places to the right: 4.2 → 4,200. 0.0042 would be 4.2 × 10⁻³.",
+      "wrong": { "0": "That would be 4.2 × 10⁻³. A positive exponent makes the number bigger." }
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "topic": "Algebraic Problem Solving",
+      "skill": "Solve a two-step equation",
+      "difficulty": "Easy",
+      "calculator": false,
+      "html": "<p>If 4(<i>x</i> + 2) = 28, what is the value of <i>x</i>?</p>",
+      "choices": ["3", "5", "6", "7"],
+      "answer": 1,
+      "explanation": "Divide both sides by 4: x + 2 = 7. Subtract 2: x = 5. Check: 4(5 + 2) = 4 × 7 = 28. 7 is the value of x + 2, not of x."
+    },
+    {
+      "id": "q4",
+      "type": "number",
+      "topic": "Quantitative Problem Solving",
+      "skill": "Simple interest",
+      "difficulty": "Medium",
+      "html": "<p>Dana puts $2,000 in an account that earns 4% simple interest per year. How much interest, in dollars, does she earn in 3 years? (I = <i>prt</i>)</p>",
+      "answer": 240,
+      "unit": "$",
+      "explanation": "I = prt = $2,000 × 0.04 × 3 = $240."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "topic": "Quantitative Problem Solving",
+      "skill": "Area of a composite figure",
+      "difficulty": "Medium",
+      "html": "<p>A sign is shaped like a rectangle with a triangle on top. The rectangle is 10 inches wide and 6 inches tall. The triangle has the same 10-inch base and is 4 inches tall. What is the total area of the sign?</p>",
+      "choices": ["64 sq in", "80 sq in", "100 sq in", "120 sq in"],
+      "answer": 1,
+      "explanation": "Rectangle: 10 × 6 = 60 sq in. Triangle: ½ × 10 × 4 = 20 sq in. Total: 60 + 20 = 80 sq in. 100 comes from forgetting the ½ in the triangle formula.",
+      "wrong": { "2": "The triangle's area is ½ × base × height. Without the ½, you get 40 instead of 20." }
+    },
+    {
+      "id": "q6",
+      "type": "choice",
+      "topic": "Quantitative Problem Solving",
+      "skill": "Unit price",
+      "difficulty": "Medium",
+      "html": "<p>A 12-ounce box of cereal costs $3.48. An 18-ounce box costs $4.86. Which is the better buy?</p>",
+      "choices": [
+        "The 12-ounce box, by $0.02 per ounce",
+        "The 18-ounce box, by $0.02 per ounce",
+        "The 18-ounce box, by $1.38 per ounce",
+        "They cost the same per ounce"
+      ],
+      "answer": 1,
+      "explanation": "Unit prices: $3.48 ÷ 12 = $0.29 per ounce, and $4.86 ÷ 18 = $0.27 per ounce. The 18-ounce box is cheaper by $0.02 per ounce. $1.38 is the difference in box prices, not a per-ounce price."
+    },
+    {
+      "id": "q7",
+      "type": "choice",
+      "topic": "Quantitative Problem Solving",
+      "skill": "Interpret a scatter plot",
+      "difficulty": "Easy",
+      "html": "<p>The scatter plot shows how many hours eight students studied and the scores they earned on a test. Which statement best describes the data?</p>",
+      "chart": {
+        "type": "scatter",
+        "title": "Study time and test scores",
+        "xLabel": "Hours studied",
+        "yLabel": "Test score",
+        "points": [[1, 58], [2, 64], [2, 70], [3, 72], [4, 75], [5, 83], [6, 86], [7, 93]]
+      },
+      "choices": [
+        "There is no relationship between hours studied and score.",
+        "Students who studied more tended to score lower.",
+        "Every student who studied 2 hours scored 70.",
+        "Students who studied more tended to score higher."
+      ],
+      "answer": 3,
+      "explanation": "The points rise from left to right, which is a positive correlation: more study time generally goes with higher scores. The two students who studied 2 hours scored 64 and 70, so not every 2-hour student scored 70."
+    },
+    {
+      "id": "q8",
+      "type": "number",
+      "topic": "Algebraic Problem Solving",
+      "skill": "Geometry word problem with an equation",
+      "difficulty": "Medium",
+      "html": "<p>A rectangle's length is 3 times its width. Its perimeter is 64 cm. What is the length of the rectangle, in centimeters?</p>",
+      "answer": 24,
+      "unit": "cm",
+      "explanation": "Let the width be w, so the length is 3w. The perimeter is 2(3w + w) = 8w = 64, so w = 8 cm and the length is 3 × 8 = 24 cm."
+    },
+    {
+      "id": "q9",
+      "type": "choice",
+      "topic": "Algebraic Problem Solving",
+      "skill": "Solve a formula for a variable",
+      "difficulty": "Medium",
+      "html": "<p>The area of a triangle is <i>A</i> = ½<i>bh</i>. Which equation is solved for <i>h</i>?</p>",
+      "choices": ["<i>h</i> = 2<i>A</i> / <i>b</i>", "<i>h</i> = <i>A</i> / (2<i>b</i>)", "<i>h</i> = 2<i>Ab</i>", "<i>h</i> = <i>A</i> − <i>b</i>/2"],
+      "answer": 0,
+      "explanation": "Multiply both sides by 2: 2A = bh. Divide both sides by b: h = 2A/b."
+    },
+    {
+      "id": "q10",
+      "type": "dropdown",
+      "topic": "Algebraic Problem Solving",
+      "skill": "Write and solve an inequality",
+      "difficulty": "Medium",
+      "html": "<p>A rideshare driver earns $18 per trip and wants to earn <b>at least</b> $150 today. The inequality 18<i>t</i> [[1]] 150 models this, so she needs to complete at least [[2]] trips.</p>",
+      "blanks": [
+        { "options": ["<", "≤", ">", "≥"], "answer": 3 },
+        { "options": ["8", "9", "10"], "answer": 1 }
+      ],
+      "explanation": "\"At least\" means greater than or equal to (≥). 150 ÷ 18 ≈ 8.33, but trips come in whole numbers, and 8 trips earn only $144. She needs 9 trips, which earn $162."
+    },
+    {
+      "id": "q11",
+      "type": "choice",
+      "topic": "Algebraic Problem Solving",
+      "skill": "Identify a function",
+      "difficulty": "Medium",
+      "html": "<p>Which set of ordered pairs is <b>not</b> a function?</p>",
+      "choices": [
+        "(1, 2), (2, 3), (3, 4)",
+        "(1, 5), (2, 5), (3, 5)",
+        "(1, 2), (1, 3), (2, 4)",
+        "(0, 0), (1, 1), (2, 4)"
+      ],
+      "answer": 2,
+      "explanation": "In a function, each input (x) has exactly one output (y). In choice C, the input 1 goes to both 2 and 3, so it is not a function. Choice B is still a function, because different inputs are allowed to share an output.",
+      "wrong": { "1": "Different inputs can share the same output. It's one input with two outputs that breaks the rule." }
+    },
+    {
+      "id": "q12",
+      "type": "number",
+      "topic": "Algebraic Problem Solving",
+      "skill": "Multiply binomials",
+      "difficulty": "Medium",
+      "html": "<p>(<i>x</i> + 4)(<i>x</i> − 2) = <i>x</i>² + <i>bx</i> − 8. What is the value of <i>b</i>?</p>",
+      "answer": 2,
+      "explanation": "Multiply with FOIL: x · x = x², x · (−2) = −2x, 4 · x = 4x, and 4 · (−2) = −8. The middle terms combine: −2x + 4x = 2x, so b = 2."
+    },
+    {
+      "id": "q13",
+      "type": "choice",
+      "topic": "Algebraic Problem Solving",
+      "skill": "Quadratic in context",
+      "difficulty": "Hard",
+      "html": "<p>A ball is kicked straight up. Its height in feet after <i>t</i> seconds is <i>h</i> = −16<i>t</i>² + 64<i>t</i>. After how many seconds does the ball land back on the ground?</p>",
+      "choices": ["2 seconds", "3 seconds", "4 seconds", "8 seconds"],
+      "answer": 2,
+      "explanation": "The ball is on the ground when h = 0. Factor: −16t(t − 4) = 0, so t = 0 (when it is kicked) or t = 4 seconds (when it lands). At 2 seconds the ball is at its highest point, not on the ground.",
+      "wrong": { "0": "At t = 2 the ball is at its highest point (64 ft). It lands when h = 0 again." }
+    },
+    {
+      "id": "q14",
+      "type": "choice",
+      "topic": "Algebraic Problem Solving",
+      "skill": "Interpret slope in context",
+      "difficulty": "Easy",
+      "html": "<p>A plumber's total charge is <i>C</i> = 45<i>h</i> + 60, where <i>h</i> is the number of hours worked. What does the 45 represent?</p>",
+      "choices": [
+        "The charge for each hour of work",
+        "A flat fee charged for every job",
+        "The total cost of a one-hour job",
+        "The number of hours worked"
+      ],
+      "answer": 0,
+      "explanation": "45 is multiplied by the number of hours, so it is the rate per hour (the slope). 60 is the flat fee (the intercept), and a one-hour job would cost 45 + 60 = $105."
+    },
+    {
+      "id": "q15",
+      "type": "multi",
+      "topic": "Algebraic Problem Solving",
+      "skill": "Equivalent expressions",
+      "difficulty": "Medium",
+      "html": "<p>Which <b>two</b> expressions are equivalent to 6<i>x</i> + 9?</p>",
+      "choices": ["3(2<i>x</i> + 3)", "6(<i>x</i> + 9)", "3(2<i>x</i> + 9)", "2(3<i>x</i> + 4.5)", "15<i>x</i>"],
+      "answer": [0, 3],
+      "explanation": "Distribute each one: 3(2x + 3) = 6x + 9 and 2(3x + 4.5) = 6x + 9 both match. 6(x + 9) = 6x + 54 and 3(2x + 9) = 6x + 27 don't. 6x and 9 aren't like terms, so they can't combine into 15x."
+    },
+    {
+      "id": "q16",
+      "type": "choice",
+      "topic": "Quantitative Problem Solving",
+      "skill": "Range of a data set",
+      "difficulty": "Easy",
+      "html": "<p>Daily high temperatures (°F) for six days were 14, 9, 22, 17, 9, and 30. What is the range?</p>",
+      "choices": ["9", "15.5", "21", "30"],
+      "answer": 2,
+      "explanation": "Range = greatest − least = 30 − 9 = 21. 9 is the mode, 15.5 is the median, and 30 is the maximum."
+    }
+  ]
+}

@@ -1,0 +1,552 @@
+{
+  "id": "science-generated-1",
+  "title": "Science · AI Practice Test 1",
+  "description": "A full-length mix weighted like the real test: life science and physical science about 40% each, Earth and space science about 20%. Heavy on experiments, data, and graphs, the way the GED is.",
+  "timeMinutes": 75,
+  "difficulty": "Test-level",
+  "generatedBy": "Claude Opus 5.5",
+  "createdAt": "2026-12-17",
+  "passages": {
+    "p-light-experiment": "<h4>Light and plant growth</h4><p>A student wants to know whether the amount of light a plant gets affects how tall it grows. She plants three bean seeds of the same variety in identical pots with the same soil. Each plant gets 50 mL of water every other day. She places the pots under grow lights set to 4, 8, and 12 hours of light per day. After three weeks she measures each plant.</p><table><thead><tr><th>Hours of light per day</th><th>Plant height after 3 weeks</th></tr></thead><tbody><tr><td>4</td><td>6 cm</td></tr><tr><td>8</td><td>11 cm</td></tr><tr><td>12</td><td>15 cm</td></tr></tbody></table>",
+    "p-densities": "<h4>Densities of four liquids</h4><table><thead><tr><th>Liquid</th><th>Density (g/mL)</th></tr></thead><tbody><tr><td>Honey</td><td>1.42</td></tr><tr><td>Corn syrup</td><td>1.38</td></tr><tr><td>Water</td><td>1.00</td></tr><tr><td>Vegetable oil</td><td>0.92</td></tr></tbody></table><p>Liquids that don't mix settle into layers, with the densest liquid on the bottom.</p>"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "topic": "Life Science",
+      "skill": "Identify the independent variable",
+      "difficulty": "Easy",
+      "passage": "p-light-experiment",
+      "html": "<p>What is the independent variable in this experiment?</p>",
+      "choices": [
+        "The height of the plants",
+        "The amount of water",
+        "The type of soil",
+        "The hours of light per day"
+      ],
+      "answer": 3,
+      "explanation": "The independent variable is the one the scientist changes on purpose, which here is the hours of light (4, 8, or 12). Plant height is the dependent variable, the result being measured. Water and soil are kept the same.",
+      "wrong": {
+        "0": "Height is what is measured, so it's the dependent variable. It depends on the light."
+      }
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "topic": "Life Science",
+      "skill": "Identify a controlled variable",
+      "difficulty": "Easy",
+      "passage": "p-light-experiment",
+      "html": "<p>Which of these is a controlled variable (kept the same for every plant)?</p>",
+      "choices": [
+        "Plant height",
+        "Hours of light",
+        "The amount of water each plant gets",
+        "The color of the plants' leaves"
+      ],
+      "answer": 2,
+      "explanation": "Every plant gets the same 50 mL of water every other day, so water is held constant and can't explain differences in height. Height is the result being measured, light is changed on purpose, and leaf color is neither controlled nor measured in this experiment."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "topic": "Life Science",
+      "skill": "Improve an experimental design",
+      "difficulty": "Medium",
+      "passage": "p-light-experiment",
+      "html": "<p>Which change would make the student's results more reliable?</p>",
+      "choices": [
+        "Test several plants at each light level and average their heights.",
+        "Use a different kind of plant for each light level.",
+        "Give the 12-hour plant extra water.",
+        "Measure only the tallest plant."
+      ],
+      "answer": 0,
+      "explanation": "With only one plant per group, one unusually weak or strong seed could change the results. Repeating the test with several plants and averaging the heights reduces the effect of chance. Using different plant types or changing the water would add new variables."
+    },
+    {
+      "id": "q4",
+      "type": "number",
+      "topic": "Life Science",
+      "skill": "Punnett square probability",
+      "difficulty": "Medium",
+      "html": "<p>In pea plants, the allele for purple flowers (<i>P</i>) is dominant over the allele for white flowers (<i>p</i>). Two plants that are both <i>Pp</i> are crossed. What percent of the offspring are expected to have white flowers?</p>",
+      "answer": 25,
+      "unit": "%",
+      "explanation": "A Pp × Pp cross gives PP, Pp, Pp, and pp, in a 1 : 2 : 1 ratio. Only pp plants have white flowers, which is 1 out of 4, or 25%."
+    },
+    {
+      "id": "q5",
+      "type": "dropdown",
+      "topic": "Life Science",
+      "skill": "Photosynthesis",
+      "difficulty": "Easy",
+      "html": "<p>During photosynthesis, plants take in carbon dioxide and water and use energy from [[1]] to make glucose. They release [[2]] as a by-product.</p>",
+      "blanks": [
+        {
+          "options": [
+            "sunlight",
+            "the soil",
+            "oxygen"
+          ],
+          "answer": 0
+        },
+        {
+          "options": [
+            "oxygen",
+            "carbon dioxide",
+            "nitrogen"
+          ],
+          "answer": 0
+        }
+      ],
+      "explanation": "Photosynthesis: carbon dioxide + water + light energy → glucose + oxygen. The energy comes from sunlight, and oxygen is released into the air."
+    },
+    {
+      "id": "q6",
+      "type": "choice",
+      "topic": "Life Science",
+      "skill": "Food chain roles",
+      "difficulty": "Easy",
+      "html": "<p>Look at this food chain:</p><p>grass → grasshopper → frog → snake → hawk</p><p>Which organism is a primary consumer?</p>",
+      "choices": [
+        "Grass",
+        "Grasshopper",
+        "Frog",
+        "Hawk"
+      ],
+      "answer": 1,
+      "explanation": "Grass is the producer. The first animal to eat the producer, the grasshopper, is the primary consumer. The frog is a secondary consumer, and the hawk is at the top of the chain."
+    },
+    {
+      "id": "q7",
+      "type": "number",
+      "topic": "Life Science",
+      "skill": "Energy pyramid (10% rule)",
+      "difficulty": "Medium",
+      "html": "<p>In the same food chain (grass → grasshopper → frog → snake → hawk), about 10% of the energy at each level passes to the next level. If the grass stores 10,000 kilocalories of energy, about how many kilocalories reach the frog?</p>",
+      "answer": 100,
+      "unit": "kcal",
+      "explanation": "Grass to grasshopper: 10% of 10,000 = 1,000 kcal. Grasshopper to frog: 10% of 1,000 = 100 kcal."
+    },
+    {
+      "id": "q8",
+      "type": "choice",
+      "topic": "Life Science",
+      "skill": "Cell organelles",
+      "difficulty": "Easy",
+      "html": "<p>Which cell part releases energy from food through cellular respiration?</p>",
+      "choices": [
+        "Nucleus",
+        "Cell wall",
+        "Mitochondrion",
+        "Chloroplast"
+      ],
+      "answer": 2,
+      "explanation": "Mitochondria carry out cellular respiration, breaking down glucose to release usable energy (ATP). The nucleus holds DNA, the cell wall gives plant cells structure, and chloroplasts capture light for photosynthesis.",
+      "wrong": {
+        "3": "Chloroplasts store energy in glucose by photosynthesis. Mitochondria release that energy."
+      }
+    },
+    {
+      "id": "q9",
+      "type": "choice",
+      "topic": "Life Science",
+      "skill": "Natural selection",
+      "difficulty": "Medium",
+      "html": "<p>Before the 1800s, most peppered moths in England were light-colored, which hid them on pale, lichen-covered tree bark. As factories spread, soot darkened the bark, and dark-colored moths became much more common. Which explanation is best supported by the theory of natural selection?</p>",
+      "choices": [
+        "The moths changed their color on purpose to match the trees.",
+        "Soot from factories dyed the light moths dark.",
+        "Light moths moved away to cleaner areas.",
+        "Birds spotted and ate more light moths on dark bark, so more dark moths survived to reproduce."
+      ],
+      "answer": 3,
+      "explanation": "Natural selection works through survival and reproduction. On dark bark, light moths were easier for birds to see. Dark moths survived more often and passed their color genes to their offspring. Individuals can't change their genes on purpose."
+    },
+    {
+      "id": "q10",
+      "type": "multi",
+      "topic": "Life Science",
+      "skill": "Homeostasis",
+      "difficulty": "Medium",
+      "html": "<p>Homeostasis is the way the body keeps its internal conditions stable. Which <b>two</b> are examples of homeostasis?</p>",
+      "choices": [
+        "Sweating when body temperature rises",
+        "Shivering when the body gets cold",
+        "Breaking a bone in a fall",
+        "Growing taller during the teen years",
+        "Catching a cold from a classmate"
+      ],
+      "answer": [
+        0,
+        1
+      ],
+      "explanation": "Sweating cools the body and shivering warms it, so both keep body temperature near normal. Growth, injury, and infection aren't responses that keep conditions steady."
+    },
+    {
+      "id": "q11",
+      "type": "choice",
+      "topic": "Life Science",
+      "skill": "Describe a growth pattern",
+      "difficulty": "Medium",
+      "html": "<p>A scientist counts the bacteria in a sample every hour. Which statement best describes the growth shown in the graph?</p>",
+      "chart": {
+        "type": "line",
+        "title": "Bacteria population",
+        "xLabel": "Time (hours)",
+        "yLabel": "Number of bacteria",
+        "labels": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "series": [
+          {
+            "name": "Bacteria",
+            "values": [
+              100,
+              200,
+              400,
+              800,
+              1600
+            ]
+          }
+        ]
+      },
+      "choices": [
+        "The population doubles every hour.",
+        "The population increases by 100 every hour.",
+        "The population stays the same after hour 2.",
+        "The population grows more slowly over time."
+      ],
+      "answer": 0,
+      "explanation": "100 → 200 → 400 → 800 → 1,600: each value is twice the one before. This is exponential growth, so the population grows faster over time, not slower. Only the first step adds exactly 100."
+    },
+    {
+      "id": "q12",
+      "type": "number",
+      "topic": "Physical Science",
+      "skill": "Average speed",
+      "difficulty": "Easy",
+      "html": "<p>A cyclist travels 36 kilometers in 1.5 hours. What is the cyclist's average speed in kilometers per hour?</p>",
+      "answer": 24,
+      "unit": "km/h",
+      "explanation": "Speed = distance ÷ time = 36 km ÷ 1.5 h = 24 km/h."
+    },
+    {
+      "id": "q13",
+      "type": "choice",
+      "topic": "Physical Science",
+      "skill": "Newton's laws",
+      "difficulty": "Easy",
+      "html": "<p>A swimmer pushes backward against the water and moves forward. Which law best explains this?</p>",
+      "choices": [
+        "Newton's third law: for every action there is an equal and opposite reaction",
+        "Newton's first law: an object at rest stays at rest unless a force acts on it",
+        "Newton's second law: force equals mass times acceleration",
+        "The law of conservation of mass"
+      ],
+      "answer": 0,
+      "explanation": "The swimmer pushes the water backward (action), and the water pushes the swimmer forward with an equal force (reaction). That is Newton's third law."
+    },
+    {
+      "id": "q14",
+      "type": "choice",
+      "topic": "Physical Science",
+      "skill": "Apply F = ma",
+      "difficulty": "Medium",
+      "html": "<p>What net force is needed to give a 1,200 kg car an acceleration of 3 m/s²? (Use <i>F</i> = <i>ma</i>.)</p>",
+      "choices": [
+        "400 N",
+        "1,203 N",
+        "3,600 N",
+        "4,800 N"
+      ],
+      "answer": 2,
+      "explanation": "F = ma = 1,200 kg × 3 m/s² = 3,600 N. 400 N comes from dividing instead of multiplying, and 1,203 N comes from adding.",
+      "wrong": {
+        "0": "That divides 1,200 by 3. Force is mass times acceleration."
+      }
+    },
+    {
+      "id": "q15",
+      "type": "dropdown",
+      "topic": "Physical Science",
+      "skill": "Physical vs. chemical change",
+      "difficulty": "Easy",
+      "html": "<p>Melting ice is a [[1]] change, while burning wood is a [[2]] change.</p>",
+      "blanks": [
+        {
+          "options": [
+            "physical",
+            "chemical"
+          ],
+          "answer": 0
+        },
+        {
+          "options": [
+            "physical",
+            "chemical"
+          ],
+          "answer": 1
+        }
+      ],
+      "explanation": "Melted ice is still water (H₂O) and can be frozen again, so melting is a physical change. Burning turns wood into new substances (ash, carbon dioxide, and water vapor), so it is a chemical change."
+    },
+    {
+      "id": "q16",
+      "type": "choice",
+      "topic": "Physical Science",
+      "skill": "Count atoms in an equation",
+      "difficulty": "Medium",
+      "html": "<p>Look at this balanced chemical equation:</p><p>2H₂ + O₂ → 2H₂O</p><p>How many oxygen atoms are on the product side?</p>",
+      "choices": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "The product is 2H₂O: two water molecules, each with one oxygen atom, for 2 oxygen atoms. That matches the 2 oxygen atoms in O₂ on the reactant side, which is why the equation is balanced."
+    },
+    {
+      "id": "q17",
+      "type": "choice",
+      "topic": "Physical Science",
+      "skill": "Conservation of mass",
+      "difficulty": "Medium",
+      "html": "<p>Inside a sealed bottle, 10 g of vinegar reacts with 2 g of baking soda. The mixture bubbles as a gas forms, but nothing can escape. What is the mass of everything inside the bottle after the reaction?</p>",
+      "choices": [
+        "Less than 12 g, because a gas is produced",
+        "More than 12 g",
+        "8 g",
+        "Exactly 12 g"
+      ],
+      "answer": 3,
+      "explanation": "Mass is conserved in a chemical reaction. The atoms are rearranged, not created or destroyed. Because the bottle is sealed, the gas stays inside, so the total is still 10 g + 2 g = 12 g. In an open container the gas would escape, and the mass would seem to drop.",
+      "wrong": {
+        "0": "The gas is still inside the sealed bottle, so its mass still counts."
+      }
+    },
+    {
+      "id": "q18",
+      "type": "choice",
+      "topic": "Physical Science",
+      "skill": "Use density data",
+      "difficulty": "Easy",
+      "passage": "p-densities",
+      "html": "<p>Equal amounts of the four liquids are poured into a tall glass. Which liquid will form the <b>top</b> layer?</p>",
+      "choices": [
+        "Honey",
+        "Corn syrup",
+        "Water",
+        "Vegetable oil"
+      ],
+      "answer": 3,
+      "explanation": "The least dense liquid floats on top. Vegetable oil has the lowest density (0.92 g/mL). Honey, the densest, sinks to the bottom."
+    },
+    {
+      "id": "q19",
+      "type": "number",
+      "topic": "Physical Science",
+      "skill": "Calculate density",
+      "difficulty": "Medium",
+      "html": "<p>A rock has a mass of 60 grams. When it is placed in a graduated cylinder, the water level rises by 24 mL. What is the rock's density in g/mL?</p>",
+      "answer": 2.5,
+      "unit": "g/mL",
+      "explanation": "The rock's volume equals the water it pushes aside: 24 mL. Density = mass ÷ volume = 60 g ÷ 24 mL = 2.5 g/mL."
+    },
+    {
+      "id": "q20",
+      "type": "choice",
+      "topic": "Physical Science",
+      "skill": "Energy transformations",
+      "difficulty": "Easy",
+      "html": "<p>Which sequence shows the energy changes in a battery-powered flashlight?</p>",
+      "choices": [
+        "Chemical → electrical → light and heat",
+        "Light → chemical → electrical",
+        "Electrical → chemical → nuclear",
+        "Heat → chemical → light"
+      ],
+      "answer": 0,
+      "explanation": "The battery stores chemical energy, which becomes electrical energy in the circuit. The bulb then turns it into light, along with some heat."
+    },
+    {
+      "id": "q21",
+      "type": "multi",
+      "topic": "Physical Science",
+      "skill": "Types of waves",
+      "difficulty": "Medium",
+      "html": "<p>Which <b>two</b> are electromagnetic waves, which can travel through empty space?</p>",
+      "choices": [
+        "Sound",
+        "Visible light",
+        "Ocean waves",
+        "X-rays",
+        "Earthquake (seismic) waves"
+      ],
+      "answer": [
+        1,
+        3
+      ],
+      "explanation": "Visible light and X-rays are part of the electromagnetic spectrum and can travel through a vacuum. Sound, ocean waves, and seismic waves are mechanical waves, which need matter to travel through."
+    },
+    {
+      "id": "q22",
+      "type": "choice",
+      "topic": "Physical Science",
+      "skill": "Kinetic energy relationships",
+      "difficulty": "Hard",
+      "html": "<p>Kinetic energy is found with KE = ½<i>mv</i>². A 2 kg ball and a 4 kg ball both roll at 3 m/s. Compared with the 2 kg ball, the 4 kg ball has</p>",
+      "choices": [
+        "the same kinetic energy",
+        "half as much kinetic energy",
+        "twice as much kinetic energy",
+        "four times as much kinetic energy"
+      ],
+      "answer": 2,
+      "explanation": "With the same speed, kinetic energy is proportional to mass. Doubling the mass doubles the KE: ½(2)(3²) = 9 J and ½(4)(3²) = 18 J. You'd get four times as much only by doubling the speed, because speed is squared.",
+      "wrong": {
+        "3": "Four times would happen if the speed doubled, because speed is squared. Here only the mass doubles."
+      }
+    },
+    {
+      "id": "q23",
+      "type": "choice",
+      "topic": "Earth & Space Science",
+      "skill": "Cause of seasons",
+      "difficulty": "Medium",
+      "html": "<p>What causes Earth's seasons?</p>",
+      "choices": [
+        "Changes in Earth's distance from the Sun",
+        "The tilt of Earth's axis as Earth orbits the Sun",
+        "The phases of the Moon",
+        "Changes in the number of sunspots"
+      ],
+      "answer": 1,
+      "explanation": "Earth's axis is tilted about 23.5°. As Earth orbits, each hemisphere takes turns leaning toward the Sun, so it gets more direct sunlight and longer days. Earth is actually closest to the Sun in early January, during the Northern Hemisphere's winter.",
+      "wrong": {
+        "0": "Earth is closest to the Sun in January, which is winter in the Northern Hemisphere, so distance can't be the cause."
+      }
+    },
+    {
+      "id": "q24",
+      "type": "choice",
+      "topic": "Earth & Space Science",
+      "skill": "Read a line graph",
+      "difficulty": "Medium",
+      "html": "<p>The graph shows the yearly average amount of carbon dioxide (CO₂) in the air, measured at Mauna Loa Observatory in Hawaii (values rounded). By about how much did the CO₂ level rise from 1960 to 2020?</p>",
+      "chart": {
+        "type": "line",
+        "title": "Atmospheric CO₂ at Mauna Loa (annual average)",
+        "xLabel": "Year",
+        "yLabel": "CO₂ (parts per million)",
+        "labels": [
+          "1960",
+          "1980",
+          "2000",
+          "2020"
+        ],
+        "series": [
+          {
+            "name": "CO₂ (ppm)",
+            "values": [
+              317,
+              339,
+              370,
+              414
+            ]
+          }
+        ]
+      },
+      "choices": [
+        "About 50 ppm",
+        "About 100 ppm",
+        "About 300 ppm",
+        "About 400 ppm"
+      ],
+      "answer": 1,
+      "explanation": "414 − 317 = 97, which is about 100 ppm. The answers near 300 and 400 are the levels themselves, not the change."
+    },
+    {
+      "id": "q25",
+      "type": "choice",
+      "topic": "Earth & Space Science",
+      "skill": "Plate boundaries",
+      "difficulty": "Medium",
+      "html": "<p>The Himalaya Mountains formed where the Indian Plate pushes into the Eurasian Plate. What type of plate boundary is this?</p>",
+      "choices": [
+        "Convergent",
+        "Divergent",
+        "Transform",
+        "Hot spot"
+      ],
+      "answer": 0,
+      "explanation": "At a convergent boundary, plates move toward each other. When two continental plates collide, the crust crumples and is pushed up into mountains. Divergent plates move apart, and transform plates slide past each other."
+    },
+    {
+      "id": "q26",
+      "type": "dropdown",
+      "topic": "Earth & Space Science",
+      "skill": "Rock cycle",
+      "difficulty": "Easy",
+      "html": "<p>When magma or lava cools and hardens, it forms [[1]] rock. When layers of sediment are pressed and cemented together, they form [[2]] rock.</p>",
+      "blanks": [
+        {
+          "options": [
+            "igneous",
+            "sedimentary",
+            "metamorphic"
+          ],
+          "answer": 0
+        },
+        {
+          "options": [
+            "igneous",
+            "sedimentary",
+            "metamorphic"
+          ],
+          "answer": 1
+        }
+      ],
+      "explanation": "Igneous rock forms from cooled magma or lava. Sedimentary rock forms from compacted, cemented layers of sediment. Metamorphic rock forms when existing rock is changed by heat and pressure."
+    },
+    {
+      "id": "q27",
+      "type": "choice",
+      "topic": "Earth & Space Science",
+      "skill": "Renewable resources",
+      "difficulty": "Easy",
+      "html": "<p>Which of these is a renewable energy resource?</p>",
+      "choices": [
+        "Coal",
+        "Natural gas",
+        "Wind",
+        "Oil"
+      ],
+      "answer": 2,
+      "explanation": "Wind is naturally replenished and won't run out. Coal, natural gas, and oil are fossil fuels that took millions of years to form, so they are nonrenewable."
+    },
+    {
+      "id": "q28",
+      "type": "choice",
+      "topic": "Earth & Space Science",
+      "skill": "Tides",
+      "difficulty": "Easy",
+      "html": "<p>What is the main cause of ocean tides on Earth?</p>",
+      "choices": [
+        "Wind blowing across the ocean",
+        "Earthquakes on the ocean floor",
+        "Earth's magnetic field",
+        "The Moon's gravitational pull"
+      ],
+      "answer": 3,
+      "explanation": "The Moon's gravity pulls on Earth's oceans, creating bulges of water that we experience as high tides. The Sun's gravity also plays a smaller role."
+    }
+  ]
+}

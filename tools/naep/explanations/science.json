@@ -1,0 +1,212 @@
+{
+ "5249": {
+  "why": "Sexual reproduction mixes DNA from two parents (and shuffles it during meiosis), so the offspring are genetically varied. Asexual reproduction makes near-copies of one parent, which is the opposite of C. Sexual reproduction doesn't necessarily produce more offspring (A), and nothing makes offspring \"perfectly\" adapted (D)."
+ },
+ "5257": {
+  "why": "Darwin's theory rests on three ideas: individuals vary (A), more offspring are born than can survive (C), and those with helpful traits survive and reproduce more (B). Whether mutations are usually harmful (D) is a later genetics idea, not one of Darwin's principles. Darwin didn't know about DNA."
+ },
+ "5387": {
+  "why": "Neurons (nerve cells) carry information: they receive signals from inside and outside the body and pass them along. Red blood cells carry oxygen (A), gland cells secrete enzymes (B), and white blood cells remove foreign particles (C)."
+ },
+ "5392": {
+  "why": "The nervous system sends fast electrical signals and the endocrine system sends slower hormone signals. Together they control and coordinate the rest of the body, for example in keeping temperature and blood sugar steady (homeostasis)."
+ },
+ "5403": {
+  "why": "Both species eat the same food, so they compete. Over the week Species S rises from 50 to 160, while Species T peaks at 90 and then falls to 20. S is winning the competition. Nothing shows S being eaten by T (A), and S ends up far more common than T, so B is wrong."
+ },
+ "10184": {
+  "why": "Each offspring gets a different mix of genes from two parents, so offspring vary from their parents and from one another. Identical genetic material (B, C) comes from asexual reproduction. Gametes carry half the DNA, so offspring don't have double (D)."
+ },
+ "10186": {
+  "why": "The steepest climb on the growth curve comes between roughly hour 1 and hour 8. That is the exponential (\"log\") phase, when cells divide fastest. At first growth is slow while the bacteria adjust (lag phase). After about 9 hours the curve levels off and then declines as nutrients run out."
+ },
+ "8364": {
+  "why": "On an evolutionary tree, two species are most closely related when they branch from the same most recent fork. Species 5 and 6 are paired directly, so they share the most recent common ancestor. Species 1 and 8 are on opposite sides of the oldest split, the most distant relationship."
+ },
+ "5377": {
+  "why": "Primary consumers eat producers directly. Arrows go from the producer (1) to organisms 2, 3 and 4, so those three eat the producer. Organisms 5, 6 and 7 eat other consumers, so they are secondary or higher-level consumers."
+ },
+ "5391": {
+  "why": "The beak is long, thin and needle-like, which is the shape of a hummingbird's beak. It reaches deep into tube-shaped flowers to sip nectar. Fish-eating and ground-feeding birds have thicker, hooked or probing beaks. Form fits function."
+ },
+ "34041": {
+  "why": "Carriers have one disorder allele and one normal allele but no symptoms, so the Group 2 carriers are Ff. Group 1 (has the disorder) must be ff, because a recessive disorder shows only with two copies. Group 3 (no disorder alleles) is FF. Note that the question labels the alleles in an unusual way, but carrier means one of each. The 1 : 2 : 1 split (24 : 51 : 25) matches a cross of two Ff parents."
+ },
+ "5495": {
+  "why": "A fair test changes only one variable, the type of plant food, and keeps everything else the same: same kind of plant, same amount, same place (light and temperature). It also uses several plants per group so one odd plant doesn't skew the result. Choice A also changes the room, so you couldn't tell what caused the difference."
+ },
+ "5493": {
+  "why": "Pulse is lowest at rest before running, highest during running, and still somewhat raised two minutes later while the heart recovers. Graph D shows that low, high, then in-between pattern."
+ },
+ "34020": {
+  "why": "Temperature is what the students change on purpose (independent variable), and it is already shown by beaker. What they observe and record for 30 seconds is the dependent variable: the number of times each fish opens and closes its mouth, or breaths.",
+  "choices": [
+   "Time (seconds)",
+   "Temperature (degrees Celsius)",
+   "Number of Goldfish",
+   "Number of Breaths"
+  ]
+ },
+ "5250": {
+  "why": "In nuclear reactions some mass is converted into energy (E = mc²). If energy is released, the products Y + Z must have less total mass than the original nucleus X, so X's mass is greater than the sum of Y and Z."
+ },
+ "5251": {
+  "why": "One half-life (5,700 years) leaves 50% of the carbon-14, and two half-lives leave 25%. So the wood is about 2 × 5,700 = 11,400 years old."
+ },
+ "5370": {
+  "why": "A fan's spinning blades are mechanical energy (motion), its motor warms up (heat), and it hums (sound). Nothing in a fan stores chemical energy, so D is wrong. A and B leave out the main conversion, motion."
+ },
+ "5380": {
+  "why": "Loudness depends on amplitude, the height of the wave or how much energy it carries. Pitch depends on frequency. Since the pitch is the same, the frequency and wavelength are unchanged. Sound speed in air depends on the air, not the loudness."
+ },
+ "5384": {
+  "why": "All radio waves travel at the speed of light, so the speed stays the same. Speed = frequency × wavelength, so if frequency goes up at a constant speed, the wavelength must go down."
+ },
+ "5399": {
+  "why": "H₂SO₄ contains hydrogen (H), sulfur (S) and oxygen (O), which is three different elements. Six and seven count atoms (2 H + 1 S + 4 O = 7 atoms), not kinds of elements."
+ },
+ "5400": {
+  "why": "Ionic compounds break into charged ions when dissolved, and moving ions conduct electricity. That is the most telling test. White crystals, density and a high melting point (B, C, D) also fit many substances that are not ionic."
+ },
+ "5407": {
+  "why": "Combustion releases energy stored in the chemical bonds of the fuel and oxygen. The bonds in the products (CO₂ and H₂O) hold less energy, and the difference comes out as heat. No nuclear reaction is involved (C)."
+ },
+ "10183": {
+  "why": "Water pushes up on anything placed in it (the buoyant force). The cork floats because that upward force balances its weight before it sinks very far. That happens because cork is less dense than water, so D has it backwards. Gravity never stops acting (C)."
+ },
+ "10196": {
+  "why": "Water is a polar molecule: its oxygen end is slightly negative and its hydrogen ends slightly positive. These charged ends attract ions and other polar molecules and pull them apart into solution, which is why water is called the \"universal solvent.\""
+ },
+ "8359": {
+  "why": "An ion is negative when it has more electrons than protons. Chlorine with 17 protons and 18 electrons has a −1 charge. Sodium with 11 protons and 10 electrons is a positive ion (+1). Hydrogen and magnesium here have equal numbers, so they are neutral."
+ },
+ "8371": {
+  "why": "Gravity follows an inverse-square law: force ∝ 1/distance². Doubling the distance makes the force 1/2² = 1/4 as strong, not 1/2."
+ },
+ "34033": {
+  "why": "Heat is being added at a constant rate, but after about 180 seconds the temperature stops rising and levels off near 150 °C. A flat section on a heating curve means the energy is going into changing phase, so the liquid is boiling. It is still absorbing energy, which rules out C."
+ },
+ "5490": {
+  "why": "Car 1 moves right (east) and Car 2 moves up (north) with equal speed and mass. When they stick together, their momentums combine into a diagonal toward the upper right, between the two directions. Point C lies in that direction."
+ },
+ "5372": {
+  "why": "Finding the same distinctive fossil in rock layers in different places lets geologists match those layers in age (index fossils). Because the clam is a sea creature, it also shows that both rock layers formed under the sea and were later raised into mountains."
+ },
+ "5388": {
+  "why": "Older layers are usually deeper, but folding, faulting, uplift and erosion can bring old rock close to the surface. So a shallow 200,000-year-old fossil is not proof of an error. Choice A supports the letter writer rather than arguing against him."
+ },
+ "5401": {
+  "why": "The Great Rift Valley is a divergent boundary, where plates pull apart. As they keep separating the valley widens and deepens and may eventually flood to become a sea, like the Red Sea. Folded mountains (A) form where plates collide."
+ },
+ "10197": {
+  "why": "Coal, oil and gas are \"fossil\" fuels: they formed from the remains of ancient plants and tiny sea organisms, buried and changed by heat and pressure over millions of years. That's why burning them releases stored solar energy and CO₂."
+ },
+ "8361": {
+  "why": "Earth's original crust has been melted, eroded and recycled by plate tectonics, so surface rocks are younger than the planet. Many meteorites formed with the early solar system and haven't changed since, so they preserve the original age, about 4.6 billion years."
+ },
+ "34035": {
+  "why": "Heat from Earth's interior drives slow convection currents in the mantle. Hot material rises at the mid-ocean ridge and spreads sideways, carrying the plates on either side apart. The Sun's gravity (A) and ocean water currents (D) are far too weak to move plates."
+ },
+ "5258": {
+  "why": "The first amphibians appeared about 370 million years ago (Devonian to Carboniferous). Land was then covered by vast forests of ferns and tree ferns, which later became coal. Cone-bearing and flowering plants came later. Algae (D) live in water, not on land."
+ },
+ "5473": {
+  "why": "The liver has many jobs no other organ can take over, such as filtering toxins, making proteins and processing nutrients, so a person cannot live without it. People live normally without an appendix, with one lung or with one kidney."
+ },
+ "5474": {
+  "why": "Genetic engineering means directly changing an organism's DNA, for example by inserting a gene for insect resistance. Growing a plant from one cell (A) is cloning or tissue culture, reading DNA (B) is sequencing, and attaching parts of plants (D) is grafting."
+ },
+ "5477": {
+  "why": "The lungs load oxygen into the blood, and the heart pumps that oxygen-rich blood to every organ (the cardiopulmonary system). Kidneys and liver have other jobs."
+ },
+ "5494": {
+  "why": "Fish gills absorb the oxygen gas that is dissolved in water as water flows over them. Fish cannot split H₂O molecules for oxygen (A), and most fish have no lungs (D)."
+ },
+ "10166": {
+  "why": "Every living cell needs energy to stay alive and do its work, getting it through cellular respiration or fermentation. Many cells don't make food (only producers do), don't move, and many reproduce asexually."
+ },
+ "34042": {
+  "why": "A child with the disorder must be ff, with one f from each parent. Since the parents are symptom-free, each must still have one normal F, so both are Ff carriers. Two Ff parents give a 1-in-4 chance of an ff child, which fits one affected child out of four."
+ },
+ "34043": {
+  "why": "Genes are instructions for building proteins. A mutation changes the instructions, so the cell makes a faulty protein. In cystic fibrosis, the faulty protein disrupts salt and water movement, which thickens mucus. The cells still divide and make RNA (B, C)."
+ },
+ "34047": {
+  "why": "Proteins are long chains of amino acids folded into shape. Simple sugars build carbohydrates, fatty acids build fats, and nucleotides build nucleic acids such as DNA."
+ },
+ "8363": {
+  "why": "Comparing DNA sequences gives the most direct evidence of relationship: the more DNA two species share, the more recently they split from a common ancestor. Anatomy can mislead when unrelated species evolve similar features to suit similar environments."
+ },
+ "10192": {
+  "why": "Forelimb 4 has a short upper arm and very long, many-jointed finger bones, which form a paddle-shaped flipper like a whale's. That shape is suited for steering through water. Limbs 1-3 have shapes for walking, grasping or digging."
+ },
+ "10193": {
+  "why": "Natural selection works on many small genetic changes over many generations. Helpful variations are passed on more often. B is wrong because one mutation doesn't remake a limb. C and D describe the mistaken idea that needs or the environment cause useful mutations."
+ },
+ "5503": {
+  "why": "Green algae contain chlorophyll and make their own food by photosynthesis, so they are producers at the base of the pond's food web."
+ },
+ "34017": {
+  "why": "Cellular respiration uses oxygen to break down sugar and release energy: sugar + O₂ → CO₂ + water + energy. Carbon dioxide is a product of respiration, not a requirement."
+ },
+ "5255": {
+  "why": "Avogadro's law: equal volumes of gases at the same temperature and pressure hold the same number of molecules, whatever the gas. So 10 liters of CO₂ matches 10 liters of O₂."
+ },
+ "5383": {
+  "why": "Carbon as charcoal is a solid that burns and doesn't dissolve. Its compound CO₂ is a gas that doesn't burn and does dissolve in water. Both physical properties (state, solubility) and chemical properties (combustibility) changed."
+ },
+ "5385": {
+  "why": "Wavelength is the distance from one point on a wave to the same point on the next wave, such as crest to crest. Distance A spans from one crest to the next. D shows the height, which relates to amplitude."
+ },
+ "5406": {
+  "why": "An element contains only one kind of atom. Cl₂ is two chlorine atoms bonded together, which is still pure chlorine. H₂O, NaCl and NH₃ each combine two different elements, so they are compounds."
+ },
+ "10189": {
+  "why": "At Position 1 the stretched trampoline stores elastic potential energy. As it springs back, that energy pushes the boy upward, becoming his kinetic energy (energy of motion) by Position 2."
+ },
+ "10190": {
+  "why": "Rising from Position 2 to the top (Position 3), the boy slows down while gaining height. His kinetic energy is being converted into gravitational potential energy, which is highest at the top."
+ },
+ "10198": {
+  "why": "In a chemical change a new substance forms. Carbon burning with oxygen makes carbon dioxide, a new substance. Boiling water (A), melting copper (B) and dissolving oxygen in water (D) are physical changes: the substances stay the same."
+ },
+ "8374": {
+  "why": "Add the two pulls. Dog 1 pulls up and to the right, and Dog 2 pulls straight down with equal strength. The downward pull cancels Dog 1's upward part and more, leaving a net force to the right and a little down, toward the southeast."
+ },
+ "34050": {
+  "why": "When water freezes, hydrogen bonds lock the molecules into an open crystal with more space between them. Ice is therefore less dense than liquid water, whose molecules are closer together, so ice floats. Individual molecules don't change mass or size (A, B)."
+ },
+ "5463": {
+  "why": "Newton's second law: acceleration = force ÷ mass. 4 N on 1 kg gives 4 m/s². The other cases give 1, 0.25 and 1 m/s², so the biggest force on the smallest mass wins."
+ },
+ "5476": {
+  "why": "All the pictures actually show is that the block in Jar 1 sits lower in its liquid. Without more information you can't know what the liquids or blocks are made of, or which block is heavier, because it depends on each liquid's density. The question tests separating observation from assumption."
+ },
+ "5479": {
+  "why": "Your breath contains warm water vapor. When it touches the cooler mirror it condenses into tiny liquid droplets, which form the cloudy film. CO₂, oxygen and nitrogen are invisible gases at room temperature."
+ },
+ "10202": {
+  "why": "Friction between the rock and the ice acts opposite to the motion, so it gradually slows the rock. Smooth ice has little friction, which is why the rock slides so far, but not none. Gravity (D) pulls down, not backward."
+ },
+ "34029": {
+  "why": "Conservation of mass: in a reaction atoms are rearranged, never created or destroyed. If 20 g of A and 10 g of B react completely and C is the only product, then 20 + 10 = 30 g of C forms."
+ },
+ "5252": {
+  "why": "Sunlight heats the equator most. Warm air is less dense, so it rises. At the cold poles the denser air sinks, and this rising and sinking drives global air circulation. Convection is always driven by differences in density."
+ },
+ "5378": {
+  "why": "Dry air is about 78% nitrogen and 21% oxygen. Carbon dioxide is only about 0.04%, and hydrogen is almost absent."
+ },
+ "5393": {
+  "why": "Galaxies moving away from us have their light stretched to longer wavelengths (redshift). That redshift is the evidence that the universe is expanding. Longer wavelength means lower frequency (not B), and light speed doesn't change (C)."
+ },
+ "10195": {
+  "why": "Every galaxy is a huge system of millions to trillions of stars, plus gas and dust. Galaxies come in spiral, elliptical and irregular shapes and many sizes, and they rotate around a central mass, often a black hole, not a single central star."
+ },
+ "34045": {
+  "why": "Volcanoes release gases from Earth's interior, including CO₂. Photosynthesis (B) removes CO₂ from the air, shell formation (C) locks carbon in rock, and condensation (A) involves water vapor."
+ },
+ "10172": {
+  "why": "The San Andreas is a transform fault where two plates slide past each other. Friction makes sections lock in place while stress builds, then they suddenly slip and release that energy as an earthquake. Subduction trenches (B) occur at convergent boundaries."
+ }
+}

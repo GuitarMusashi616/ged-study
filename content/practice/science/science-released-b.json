@@ -1,0 +1,767 @@
+{
+ "id": "science-released-b",
+ "kind": "practice",
+ "subject": "science",
+ "title": "Science · Released Questions B",
+ "description": "Real questions released from the National Assessment of Educational Progress (NAEP), chosen to match the GED content blueprint. Answer keys are the official NAEP keys.",
+ "timeMinutes": 90,
+ "provenance": "Released NAEP items (public domain). Explanations written for this study app.",
+ "passages": {},
+ "questions": [
+  {
+   "id": "naep-5258",
+   "type": "choice",
+   "topic": "Life Science",
+   "skill": "History of plants",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\">During the time in the Earth's history when the first amphibians appeared, which of the following was one of the major groups of plants that dominated the land habitats?</div></div></div>",
+   "choices": [
+    "<span><span>Cone-bearing trees (gymnosperms)</span></span>",
+    "<span><span>Flowering plants (angiosperms)</span></span>",
+    "<span><span>Ferns</span></span>",
+    "<span><span>Algae</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "The first amphibians appeared about 370 million years ago (Devonian to Carboniferous). Land was then covered by vast forests of ferns and tree ferns, which later became coal. Cone-bearing and flowering plants came later. Algae (D) live in water, not on land.",
+   "source": {
+    "label": "NAEP 2000 Science, Grade 12 · 2000-12S11 #10",
+    "naepId": "K052201",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2000 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5473",
+   "type": "choice",
+   "topic": "Life Science",
+   "skill": "Organ needed for survival",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">A human CANNOT survive the loss of which of the following?</div></div></div>",
+   "choices": [
+    "<span><span>The appendix</span></span>",
+    "<span><span>The liver</span></span>",
+    "<span><span>A lung</span></span>",
+    "<span><span>A kidney</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "The liver has many jobs no other organ can take over, such as filtering toxins, making proteins and processing nutrients, so a person cannot live without it. People live normally without an appendix, with one lung or with one kidney.",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 8 · 2005-8S11 #14",
+    "naepId": "K095001",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5474",
+   "type": "choice",
+   "topic": "Life Science",
+   "skill": "Example of genetic engineering",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\">Which of the following is an example of genetic engineering?</div></div></div>",
+   "choices": [
+    "<span><span>Growing a whole plant from a single cell.</span></span>",
+    "<span><span>Finding the sequences of bases in plant DNA.</span></span>",
+    "<span><span>Inserting a gene into plants that makes them resistant to insects.</span></span>",
+    "<span><span>Attaching the root of one type of plant to the stem of another type of plant.</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "Genetic engineering means directly changing an organism's DNA, for example by inserting a gene for insect resistance. Growing a plant from one cell (A) is cloning or tissue culture, reading DNA (B) is sequencing, and attaching parts of plants (D) is grafting.",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 8 · 2005-8S11 #15",
+    "naepId": "K091201",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5477",
+   "type": "choice",
+   "topic": "Life Science",
+   "skill": "Recognize organs that are responsible for oxygen delivery",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">In your body, what two organs work together to make sure that oxygen gets to all the other organs of your body?</div></div></div>",
+   "choices": [
+    "<span><span>Lungs and kidneys</span></span>",
+    "<span><span>Heart and lungs</span></span>",
+    "<span><span>Brain and kidneys</span></span>",
+    "<span><span>Heart and liver</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "The lungs load oxygen into the blood, and the heart pumps that oxygen-rich blood to every organ (the cardiopulmonary system). Kidneys and liver have other jobs.",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 8 · 2005-8S13 #2",
+    "naepId": "K035501",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5494",
+   "type": "choice",
+   "topic": "Life Science",
+   "skill": "Identify process fish use to obtain oxygen",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">How do most fish get the oxygen they need to survive?</div></div></div>",
+   "choices": [
+    "<span><span>They take in water and break it down into hydrogen and oxygen.</span></span>",
+    "<span><span>Using their gills, they take in oxygen that is dissolved in water.</span></span>",
+    "<span><span>They get their oxygen from the food they eat.</span></span>",
+    "<span><span>They come to the surface every few minutes to breathe air into their lungs.</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "Fish gills absorb the oxygen gas that is dissolved in water as water flows over them. Fish cannot split H₂O molecules for oxygen (A), and most fish have no lungs (D).",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 8 · 2005-8S14 #2",
+    "naepId": "K037101",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-10166",
+   "type": "choice",
+   "topic": "Life Science",
+   "skill": "Identify characteristic of all cells",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Which characteristic is shared by all cells?</div></div></div>",
+   "choices": [
+    "<span><span>They need energy.</span></span>",
+    "<span><span>They reproduce sexually.</span></span>",
+    "<span><span>They make their own food.</span></span>",
+    "<span><span>They move from place to place.</span></span>"
+   ],
+   "answer": 0,
+   "explanation": "Every living cell needs energy to stay alive and do its work, getting it through cellular respiration or fermentation. Many cells don't make food (only producers do), don't move, and many reproduce asexually.",
+   "source": {
+    "label": "NAEP 2011 Science, Grade 8 · 2011-8S11 #3",
+    "naepId": "K119201",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2011 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-34042",
+   "type": "choice",
+   "topic": "Life Science",
+   "skill": "Predict the genetic makeup of individuals",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-stdaln_img\"><img alt=\"Question refers to the following information.\nPeople with cystic fibrosis have thickened mucus and fluid buildup in their lungs. Cystic fibrosis is a recessive disorder caused by a mutation in a single gene. Individuals can be tested to determine if they are symptomless carriers of this disorder. \nA scientist tested 100 children whose parents were all symptomless carriers of the disorder to learn about the children’s genetic makeup. The table shows the scientist’s findings.\nGenetic Makeup of Children Tested\nColumn 1: Group; Column 2: Genetic makeup of children whose mothers and fathers were carriers\nGroup 1: 24 children who have the disorder\nGroup 2: 51 children who are carriers\nGroup 3: 25 children who do not have any alleles for the disorder and are not carriers\nThe scientist used F(uppercase F) to represent the dominant allele for the disorder and f (lowercase f) to represent the recessive allele.\nIn a family with 4 children from the same parents, one child is diagnosed with cystic fibrosis. The child’s siblings show no symptoms of the disorder. \nUsing the information in the table, what is the most likely genetic makeup of the parents of these children?\nA. Father FF (2 uppercase F) Mother ff (2 lowercase f)\nB. Father Ff (1 uppercase F 1 lowercase f) Mother FF (2 uppercase F)\nC. Father Ff (1 uppercase F 1 lowercase f) Mother Ff (1 uppercase F 1 lowercase f)\nD. Father ff (2 lowercase f) Mother ff (2 lowercase f)\" src=\"/assets/naep/8ad180d8a873bbb1.png\" height=\"515\" width=\"872\" class=\"naep-inln_img\"></div></div></div>",
+   "choices": [
+    "Father FF (2 uppercase F) Mother ff (2 lowercase f)",
+    "Father Ff (1 uppercase F 1 lowercase f) Mother FF (2 uppercase F)",
+    "Father Ff (1 uppercase F 1 lowercase f) Mother Ff (1 uppercase F 1 lowercase f)",
+    "Father ff (2 lowercase f) Mother ff (2 lowercase f)"
+   ],
+   "answer": 2,
+   "explanation": "A child with the disorder must be ff, with one f from each parent. Since the parents are symptom-free, each must still have one normal F, so both are Ff carriers. Two Ff parents give a 1-in-4 chance of an ff child, which fits one affected child out of four.",
+   "source": {
+    "label": "NAEP 2019 Science, Grade 12 · 2019-12S7 #10",
+    "naepId": "K142703",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2019 Science Assessment."
+   },
+   "screenshot": true
+  },
+  {
+   "id": "naep-34043",
+   "type": "choice",
+   "topic": "Life Science",
+   "skill": "Describe the effect of a gene mutation",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-stdaln_img\"><img alt=\"Question refers to the following information.\nPeople with cystic fibrosis have thickened mucus and fluid buildup in their lungs. Cystic fibrosis is a recessive disorder caused by a mutation in a single gene. Individuals can be tested to determine if they are symptomless carriers of this disorder. \nA scientist tested 100 children whose parents were all symptomless carriers of the disorder to learn about the children’s genetic makeup. The table shows the scientist’s findings.\nGenetic Makeup of Children Tested\nColumn 1: Group; Column 2: Genetic makeup of children whose mothers and fathers were carriers\nGroup 1: 24 children who have the disorder\nGroup 2: 51 children who are carriers\nGroup 3: 25 children who do not have any alleles for the disorder and are not carriers\nThe scientist used F(uppercase F) to represent the dominant allele for the disorder and f (lowercase f) to represent the recessive allele.\nA single gene mutation causes cystic fibrosis.\nWhich statement best describes how the gene mutation affects an individual with the disorder?\nA. A defective protein is produced.\nB. Cells lining the airway cannot divide.\nC. RNA transcription fails in cells.\nD. Chromosomes fail to separate during meiosis.\" src=\"/assets/naep/f987117aba16a174.png\" height=\"515\" width=\"872\" class=\"naep-inln_img\"></div></div></div>",
+   "choices": [
+    "A defective protein is produced.",
+    "Cells lining the airway cannot divide.",
+    "RNA transcription fails in cells.",
+    "Chromosomes fail to separate during meiosis."
+   ],
+   "answer": 0,
+   "explanation": "Genes are instructions for building proteins. A mutation changes the instructions, so the cell makes a faulty protein. In cystic fibrosis, the faulty protein disrupts salt and water movement, which thickens mucus. The cells still divide and make RNA (B, C).",
+   "source": {
+    "label": "NAEP 2019 Science, Grade 12 · 2019-12S7 #11",
+    "naepId": "K142704",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2019 Science Assessment."
+   },
+   "screenshot": true
+  },
+  {
+   "id": "naep-34047",
+   "type": "choice",
+   "topic": "Life Science",
+   "skill": "Identify the subunit of proteins",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-stdaln_img\"><img alt=\"Which subunit makes up protein molecules?\nA. Amino acid\nB. Simple sugar\nC. Fatty acid\nD. Nucleic acid\" src=\"/assets/naep/f41694e77db08040.png\" height=\"294\" width=\"312\" class=\"naep-inln_img\"></div></div></div>",
+   "choices": [
+    "Amino acid",
+    "Simple sugar",
+    "Fatty acid",
+    "Nucleic acid"
+   ],
+   "answer": 0,
+   "explanation": "Proteins are long chains of amino acids folded into shape. Simple sugars build carbohydrates, fatty acids build fats, and nucleotides build nucleic acids such as DNA.",
+   "source": {
+    "label": "NAEP 2019 Science, Grade 12 · 2019-12S7 #15",
+    "naepId": "K137801",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2019 Science Assessment."
+   },
+   "screenshot": true
+  },
+  {
+   "id": "naep-8363",
+   "type": "choice",
+   "topic": "Life Science",
+   "skill": "Identify information used to determine evolutionary relationships",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the following information.<div class=\"naep-prose1\"><div class=\"naep-paragraph\">Scientists are studying the evolutionary history of a group of plants in the United States, and they develop an evolutionary tree, as shown below.<div class=\"naep-paragraph\"><img alt=\"Evolutionary diagram showing 8 separate species grouped in pairs. The result of the pairing of Species 3 and 4 is combined with the result from Species 5 and 6. This result is then combined with result of the pairing of Species 1 and 2. The result of this combination is then combined with the result of the pairing of Species 7 and 8.\" src=\"/assets/naep/d16dbacd4c772b7f.png\" height=\"577\" width=\"1039\"></div></div></div></div><div class=\"naep-paragraph\">What information about the organisms best helps the scientists to determine the evolutionary relationships among them?</div></div></div>",
+   "choices": [
+    "<span><span>DNA sequences</span></span>",
+    "<span><span>Anatomical features</span></span>",
+    "<span><span>Habitat types</span></span>",
+    "<span><span>Reproductive strategies</span></span>"
+   ],
+   "answer": 0,
+   "explanation": "Comparing DNA sequences gives the most direct evidence of relationship: the more DNA two species share, the more recently they split from a common ancestor. Anatomy can mislead when unrelated species evolve similar features to suit similar environments.",
+   "source": {
+    "label": "NAEP 2009 Science, Grade 12 · 2009-12S9 #5",
+    "naepId": "K131101",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2009 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-10192",
+   "type": "choice",
+   "topic": "Life Science",
+   "skill": "Relate anatomical structure to habitat",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the following diagram of forelimbs of different animals.<div class=\"naep-prose1\"><div class=\"naep-paragraph\"><div class=\"naep-paragraph\"><img alt=\"Anatomical sketches of the forelimbs of 4 different animals. Diagram 1 has 3 long bones attached to a wrist bone, attached to a thumb and 4 fingers; Diagram 2 has 3 short bones attached to a wrist bone attached to 5 fingers; Diagram 3 has three long bones attached to a small wrist, attached to 5 long slender bones; Diagram 5 has 3 short, stubby bones attached to long talons.\" src=\"/assets/naep/f6011f821548d429.png\" height=\"1402\" width=\"1322\"></div></div></div></div><div class=\"naep-paragraph\">Based on the anatomical structure of the forelimbs, which animal most likely evolved to live only in an aquatic (water) environment?</div></div></div>",
+   "choices": [
+    "<span><span>1</span></span>",
+    "<span><span>2</span></span>",
+    "<span><span>3</span></span>",
+    "<span><span>4</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "Forelimb 4 has a short upper arm and very long, many-jointed finger bones, which form a paddle-shaped flipper like a whale's. That shape is suited for steering through water. Limbs 1-3 have shapes for walking, grasping or digging.",
+   "source": {
+    "label": "NAEP 2009 Science, Grade 12 · 2009-12S10 #10",
+    "naepId": "K130401",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2009 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-10193",
+   "type": "choice",
+   "topic": "Life Science",
+   "skill": "Explain variations in development of anatomical features",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the following diagram of forelimbs of different animals.<div class=\"naep-prose1\"><div class=\"naep-paragraph\"><div class=\"naep-paragraph\"><img alt=\"Anatomical sketches of the forelimbs of 4 different animals. Diagram 1 has 3 long bones attached to a wrist bone, attached to a thumb and 4 fingers; Diagram 2 has 3 short bones attached to a wrist bone attached to 5 fingers; Diagram 3 has three long bones attached to a small wrist, attached to 5 long slender bones; Diagram 5 has 3 short, stubby bones attached to long talons.\" src=\"/assets/naep/f6011f821548d429.png\" height=\"1402\" width=\"1322\"></div></div></div></div><div class=\"naep-paragraph\">Which statement best helps to explain how these different structures could arise from a common precursor?</div></div></div>",
+   "choices": [
+    "<span><span>Mutations in the genes regulating limb development led to gradual changes in structure, which provided a selective advantage to the organisms.</span></span>",
+    "<span><span>A single mutation in the genes regulating limb development resulted in a change in structure, which led to the modified limbs in offspring.</span></span>",
+    "<span><span>Changes in the environment caused mutations in the genes regulating limb development, which provided a means to thrive under the new conditions.</span></span>",
+    "<span><span>Limbs changed in response to the changing needs of the organisms, which led to the modified limbs in offspring.</span></span>"
+   ],
+   "answer": 0,
+   "explanation": "Natural selection works on many small genetic changes over many generations. Helpful variations are passed on more often. B is wrong because one mutation doesn't remake a limb. C and D describe the mistaken idea that needs or the environment cause useful mutations.",
+   "source": {
+    "label": "NAEP 2009 Science, Grade 12 · 2009-12S10 #11",
+    "naepId": "K130402",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2009 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5503",
+   "type": "choice",
+   "topic": "Life Science",
+   "skill": "Recognize ecological role of organism",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\"><div class=\"naep-prose1\">Sarah looked at some pond water with a microscope. She used the low-power objective lens to look at some green algae. The picture below shows what Sarah saw through the microscope.<img alt=\"An image of algae in pond water under a microscope.\" src=\"/assets/naep/932b0f34c5988418.jpg\" height=\"308\" width=\"308\"></div></div><div class=\"naep-paragraph\">What is the role of the pond organisms that Sarah saw in her field of view?</div></div></div>",
+   "choices": [
+    "<span><span>Producer</span></span>",
+    "<span><span>Primary consumer</span></span>",
+    "<span><span>Secondary consumer</span></span>",
+    "<span><span>Decomposer</span></span>"
+   ],
+   "answer": 0,
+   "explanation": "Green algae contain chlorophyll and make their own food by photosynthesis, so they are producers at the base of the pond's food web.",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 8 · 2005-8S14 #11",
+    "naepId": "K038001",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-34017",
+   "type": "choice",
+   "topic": "Life Science",
+   "skill": "Identify the substance involved in cellular respiration",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-stdaln_img\"><img alt=\"During cellular respiration, cells break down sugar to obtain usable energy for an organism. Which substance is required for cellular respiration?\nA. Carbon dioxide\nB. Sodium\nC. Nitrogen\nD. Oxygen\" src=\"/assets/naep/b965904ba5791691.png\" height=\"358\" width=\"671\" class=\"naep-inln_img\"></div></div></div>",
+   "choices": [
+    "Carbon dioxide",
+    "Sodium",
+    "Nitrogen",
+    "Oxygen"
+   ],
+   "answer": 3,
+   "explanation": "Cellular respiration uses oxygen to break down sugar and release energy: sugar + O₂ → CO₂ + water + energy. Carbon dioxide is a product of respiration, not a requirement.",
+   "source": {
+    "label": "NAEP 2019 Science, Grade 8 · 2019-8S7 #3",
+    "naepId": "K166801",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2019 Science Assessment."
+   },
+   "screenshot": true
+  },
+  {
+   "id": "naep-5255",
+   "type": "choice",
+   "topic": "Physical Science",
+   "skill": "Comparison of amounts of gas",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\">A 10-liter sample of CO<sub>2</sub> gas contains the same number of molecules as how many liters of O<sub>2</sub> gas at the same temperature and pressure?</div></div></div>",
+   "choices": [
+    "<span><span>5 liters</span></span>",
+    "<span><span>10 liters</span></span>",
+    "<span><span>20 liters</span></span>",
+    "<span><span>30 liters</span></span>"
+   ],
+   "answer": 1,
+   "explanation": "Avogadro's law: equal volumes of gases at the same temperature and pressure hold the same number of molecules, whatever the gas. So 10 liters of CO₂ matches 10 liters of O₂.",
+   "source": {
+    "label": "NAEP 2000 Science, Grade 12 · 2000-12S11 #7",
+    "naepId": "K051901",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2000 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5383",
+   "type": "choice",
+   "topic": "Physical Science",
+   "skill": "Comparing elements and their compounds",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\"><div class=\"naep-paragraph\"><div class=\"naep-stdaln_img\"><img alt=\"Table indicating formula, state at room temperature, soluble in water and combustible in air of charcoal and carbon dioxide. For charcoal, the formula is C, it&#x27;s a solid at room temperature, it&#x27;s not soluble in water and it is combustible in air. For carbon dioxide, the formula is COsubscript 2, it&#x27;s a gas at room temperature, it&#x27;s soluble in water and it&#x27;s not combustible in air.\" src=\"/assets/naep/69f0051fcfd0c46d.gif\" height=\"101\" width=\"350\" class=\"naep-inln_img\"></div></div></div><div class=\"naep-paragraph\">Based on the information in the table above, which is a reasonable hypothesis regarding elements and their compounds?</div></div></div>",
+   "choices": [
+    "<span><span>An element retains its physical and chemical properties when it is combined into a compound.</span></span>",
+    "<span><span>When an element reacts to form a compound, its chemical properties are changed but its physical properties are not.</span></span>",
+    "<span><span>When an element reacts to form a compound, its physical properties are changed but its chemical properties are not.</span></span>",
+    "<span><span>Both the chemical and physical properties of a compound are different from the properties of the elements of which it is composed.</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "Carbon as charcoal is a solid that burns and doesn't dissolve. Its compound CO₂ is a gas that doesn't burn and does dissolve in water. Both physical properties (state, solubility) and chemical properties (combustibility) changed.",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 12 · 2005-12S11 #14",
+    "naepId": "K105901",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5385",
+   "type": "choice",
+   "topic": "Physical Science",
+   "skill": "Wavelength of ocean waves",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\"><div class=\"naep-paragraph\"><img alt=\"Wavelengths of ocean waves, portions labeled A, B, C, and D.\" src=\"/assets/naep/83f7172abd7245dd.jpg\" height=\"106\" width=\"598\"></div></div><div class=\"naep-paragraph\">The figure above shows some ocean waves. Which of the labeled distances represents the wavelength?</div></div></div>",
+   "choices": [
+    "<span><span><strong>A</strong></span></span>",
+    "<span><span><strong>B</strong></span></span>",
+    "<span><span><strong>C</strong></span></span>",
+    "<span><span><strong>D</strong></span></span>"
+   ],
+   "answer": 0,
+   "explanation": "Wavelength is the distance from one point on a wave to the same point on the next wave, such as crest to crest. Distance A spans from one crest to the next. D shows the height, which relates to amplitude.",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 12 · 2005-12S13 #1",
+    "naepId": "K058601",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5406",
+   "type": "choice",
+   "topic": "Physical Science",
+   "skill": "Formula of chemical element",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\">Which of the following is the chemical formula for an element?</div></div></div>",
+   "choices": [
+    "<span><span>H<sub>2</sub>O</span></span>",
+    "<span><span>NaCl</span></span>",
+    "<span><span>Cl<sub>2</sub></span></span>",
+    "<span><span>NH<sub>3</sub></span></span>"
+   ],
+   "answer": 2,
+   "explanation": "An element contains only one kind of atom. Cl₂ is two chlorine atoms bonded together, which is still pure chlorine. H₂O, NaCl and NH₃ each combine two different elements, so they are compounds.",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 12 · 2005-12S14 #8",
+    "naepId": "K053301",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-10189",
+   "type": "choice",
+   "topic": "Physical Science",
+   "skill": "Relate motion to conversion of kinetic energy to potential energy",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the following diagram, which shows a boy jumping on a trampoline.<div class=\"naep-prose1\"><div class=\"naep-paragraph\"><div class=\"naep-paragraph\"><img alt=\"Image of a boy jumping on a trampoline. In position 1, he is at a standstill at the lowest point; in position 2, his feet are moving off the trampoline; in position 3, he is up in the air at the highest point.\" src=\"/assets/naep/11b5b1f571328c12.png\" height=\"691\" width=\"1881\"></div></div></div></div><div class=\"naep-paragraph\">Which statement best explains the energy transfer as the boy moves from Position 1 to Position 2?</div></div></div>",
+   "choices": [
+    "<span><span>The boy's kinetic energy is transferred to the elastic potential energy of the trampoline.</span></span>",
+    "<span><span>The boy's gravitational potential energy is transferred to the elastic potential energy of the trampoline.</span></span>",
+    "<span><span>The gravitational potential energy of the trampoline is transferred to the boy's kinetic energy.</span></span>",
+    "<span><span>The elastic potential energy of the trampoline is transferred to the boy's kinetic energy.</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "At Position 1 the stretched trampoline stores elastic potential energy. As it springs back, that energy pushes the boy upward, becoming his kinetic energy (energy of motion) by Position 2.",
+   "source": {
+    "label": "NAEP 2009 Science, Grade 12 · 2009-12S10 #7",
+    "naepId": "K140201",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2009 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-10190",
+   "type": "choice",
+   "topic": "Physical Science",
+   "skill": "Relate motion to conversion of kinetic energy to potential energy",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Question refers to the following diagram, which shows a boy jumping on a trampoline.<div class=\"naep-prose1\"><div class=\"naep-paragraph\"><div class=\"naep-paragraph\"><img alt=\"Image of a boy jumping on a trampoline. In position 1, he is at a standstill at the lowest point; in position 2, his feet are moving off the trampoline; in position 3, he is up in the air at the highest point.\" src=\"/assets/naep/11b5b1f571328c12.png\" height=\"691\" width=\"1881\"></div></div></div></div><div class=\"naep-paragraph\">Which statement best explains the energy transfer as the boy moves from Position 2 to Position 3?</div></div></div>",
+   "choices": [
+    "<span><span>The boy's kinetic energy is transferred to the boy's gravitational potential energy.</span></span>",
+    "<span><span>The boy's gravitational potential energy is transferred to the boy's kinetic energy.</span></span>",
+    "<span><span>The boy's gravitational potential energy is transferred to the kinetic energy of the air molecules around him.</span></span>",
+    "<span><span>The kinetic energy of the air molecules around the boy is transferred to the boy's kinetic energy.</span></span>"
+   ],
+   "answer": 0,
+   "explanation": "Rising from Position 2 to the top (Position 3), the boy slows down while gaining height. His kinetic energy is being converted into gravitational potential energy, which is highest at the top.",
+   "source": {
+    "label": "NAEP 2009 Science, Grade 12 · 2009-12S10 #8",
+    "naepId": "K140202",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2009 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-10198",
+   "type": "choice",
+   "topic": "Physical Science",
+   "skill": "Recognize the example of a chemical change",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Which equation represents a chemical change?</div></div></div>",
+   "choices": [
+    "<span><span><img alt=\"H2O (liquid) results in H2O (gas)\" src=\"/assets/naep/c6e3516780c689cd.png\" height=\"64\" width=\"550\"></span></span>",
+    "<span><span><img alt=\"Cu (solid) results in Cu (liquid)\" src=\"/assets/naep/71fa7d57187ba343.png\" height=\"50\" width=\"525\"></span></span>",
+    "<span><span><img alt=\"C (solid) plus O2 (gas) results in CO2 (gas)\" src=\"/assets/naep/555f97f212fea8ba.png\" height=\"66\" width=\"682\"></span></span>",
+    "<span><span><img alt=\"O2 (gas) plus H2O (liquid) results in O2 (aqueous) plus H2O (liquid) \" src=\"/assets/naep/c65229f7242c2ba9.png\" height=\"66\" width=\"1168\"></span></span>"
+   ],
+   "answer": 2,
+   "explanation": "In a chemical change a new substance forms. Carbon burning with oxygen makes carbon dioxide, a new substance. Boiling water (A), melting copper (B) and dissolving oxygen in water (D) are physical changes: the substances stay the same.",
+   "source": {
+    "label": "NAEP 2009 Science, Grade 12 · 2009-12S10 #16",
+    "naepId": "K140601",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2009 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-8374",
+   "type": "choice",
+   "topic": "Physical Science",
+   "skill": "Predict motion when unbalanced forces are applied",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Two dogs pull on a flat-bottom sled with forces of equal magnitude in the directions indicated by the arrows below. The dot represents the sled.</div><div class=\"naep-paragraph\"><img alt=\"Image of a central point labeled Sled. Dog 1 pulls in a northeast direction; Dog 2 pulls south\" src=\"/assets/naep/50f7d5c79eb9837f.png\" height=\"543\" width=\"311\"></div><div class=\"naep-paragraph\">Which arrow best represents the direction of motion of the sled?</div></div></div>",
+   "choices": [
+    "<span><span><img alt=\"Sled is being pulled in a northeast direction.\" src=\"/assets/naep/6cd2238dc34f2054.png\" height=\"69\" width=\"169\"></span></span>",
+    "<span><span><img alt=\"Sled is being pulled in a mostly east direction\" src=\"/assets/naep/c8e1073439e55f5e.png\" height=\"50\" width=\"175\"></span></span>",
+    "<span><span><img alt=\"Sled is being pulled in a southeast direction\" src=\"/assets/naep/a85938750e16028e.png\" height=\"57\" width=\"174\"></span></span>",
+    "<span><span><img alt=\"Sled is being pulled in almost a southerly direction\" src=\"/assets/naep/4f96703039d7f9d4.png\" height=\"102\" width=\"137\"></span></span>"
+   ],
+   "answer": 2,
+   "explanation": "Add the two pulls. Dog 1 pulls up and to the right, and Dog 2 pulls straight down with equal strength. The downward pull cancels Dog 1's upward part and more, leaving a net force to the right and a little down, toward the southeast.",
+   "source": {
+    "label": "NAEP 2009 Science, Grade 12 · 2009-12S9 #16",
+    "naepId": "K128201",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2009 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-34050",
+   "type": "choice",
+   "topic": "Physical Science",
+   "skill": "Explain a physical property in molecular terms",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-stdaln_img\"><img alt=\"Ice floats on water. Which statement best explains why?\nA. A molecule of liquid water has a greater mass than a molecule of solid ice.\nB. A molecule of liquid water has a smaller volume than a molecule of solid ice.\nC. The molecules of liquid water are closer together than the molecules of solid ice.\nD. The molecules of liquid water are freer to move than the molecules of solid ice.\" src=\"/assets/naep/e1e718f1c6718fbe.png\" height=\"366\" width=\"644\" class=\"naep-inln_img\"></div></div></div>",
+   "choices": [
+    "A molecule of liquid water has a greater mass than a molecule of solid ice.",
+    "A molecule of liquid water has a smaller volume than a molecule of solid ice.",
+    "The molecules of liquid water are closer together than the molecules of solid ice.",
+    "The molecules of liquid water are freer to move than the molecules of solid ice."
+   ],
+   "answer": 2,
+   "explanation": "When water freezes, hydrogen bonds lock the molecules into an open crystal with more space between them. Ice is therefore less dense than liquid water, whose molecules are closer together, so ice floats. Individual molecules don't change mass or size (A, B).",
+   "source": {
+    "label": "NAEP 2019 Science, Grade 12 · 2019-12S7 #18",
+    "naepId": "K141301",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2019 Science Assessment."
+   },
+   "screenshot": true
+  },
+  {
+   "id": "naep-5463",
+   "type": "choice",
+   "topic": "Physical Science",
+   "skill": "Recognize relationship between applied force and acceleration",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Each figure below shows a force measured in newtons pushing on a block. If there are no other forces pushing on the block, in which case is the acceleration of the block greatest?</div></div></div>",
+   "choices": [
+    "<span><span><img alt=\"A: 4 Newtons pushing against 4 Kilograms\" src=\"/assets/naep/a992df2e632c9ba8.jpg\" height=\"88\" width=\"284\"></span></span>",
+    "<span><span><img alt=\"B: 1 Newton pushing against 4 Kilograms\" src=\"/assets/naep/d9cb28409ac13ea0.jpg\" height=\"88\" width=\"284\"></span></span>",
+    "<span><span><img alt=\"C: 4 Newtons pushing against 1 Kilogram\" src=\"/assets/naep/036f6c454e6e12a5.jpg\" height=\"48\" width=\"205\"></span></span>",
+    "<span><span><img alt=\"D: 1 Newton pushing against 1 Kilogram\" src=\"/assets/naep/b4a0db98dce4d2ce.jpg\" height=\"48\" width=\"205\"></span></span>"
+   ],
+   "answer": 2,
+   "explanation": "Newton's second law: acceleration = force ÷ mass. 4 N on 1 kg gives 4 m/s². The other cases give 1, 0.25 and 1 m/s², so the biggest force on the smallest mass wins.",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 8 · 2005-8S11 #4",
+    "naepId": "K047101",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5476",
+   "type": "choice",
+   "topic": "Physical Science",
+   "skill": "Solid blocks in jar of liquid",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">Look at the two pictures below. They show what happened when two solid blocks were each put in a jar containing a liquid. Based just on what you can see in the pictures, what can you say about the blocks and the jars?</div><div class=\"naep-paragraph\"><img alt=\"Jar 1: Block in jar of liquid 1. Jar 2: Block in jar floating on liquid 2.\" src=\"/assets/naep/94c2741bc3b83db4.jpg\" height=\"117\" width=\"327\"></div></div></div>",
+   "choices": [
+    "<span><span>The liquid in the jars must be water.</span></span>",
+    "<span><span>The block in jar 1 weighs more than the block in jar 2.</span></span>",
+    "<span><span>The block in jar 1 is floating lower in its liquid than is the block in jar 2.</span></span>",
+    "<span><span>The block in jar 1 must be made of metal and the block in jar 2 must be made of wood.</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "All the pictures actually show is that the block in Jar 1 sits lower in its liquid. Without more information you can't know what the liquids or blocks are made of, or which block is heavier, because it depends on each liquid's density. The question tests separating observation from assumption.",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 8 · 2005-8S13 #1",
+    "naepId": "K035401",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5479",
+   "type": "choice",
+   "topic": "Physical Science",
+   "skill": "Condensation on mirror",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\"></div><div class=\"naep-paragraph\">If you breathe on a mirror, part of the mirror clouds up. What are you actually seeing when you see the mirror cloud up?</div></div></div>",
+   "choices": [
+    "<span><span>Water droplets that formed from cooled water vapor in your breath</span></span>",
+    "<span><span>Carbon dioxide that you are breathing out from your lungs</span></span>",
+    "<span><span>Oxygen that you are breathing out from your lungs</span></span>",
+    "<span><span>Cooled nitrogen in the air around you</span></span>"
+   ],
+   "answer": 0,
+   "explanation": "Your breath contains warm water vapor. When it touches the cooler mirror it condenses into tiny liquid droplets, which form the cloudy film. CO₂, oxygen and nitrogen are invisible gases at room temperature.",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 8 · 2005-8S13 #4",
+    "naepId": "K035701",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-10202",
+   "type": "choice",
+   "topic": "Physical Science",
+   "skill": "Explain what causes an object to change its motion",
+   "difficulty": "Easy",
+   "html": "<div><div><div class=\"naep-paragraph\">Kelly slides a flat rock across the smooth ice of a frozen pond. The rock slows down after several seconds. What causes the rock to slow down?</div></div></div>",
+   "choices": [
+    "<span><span>The thickness of the ice</span></span>",
+    "<span><span>The temperature of the air above the ice</span></span>",
+    "<span><span>The force of friction between the ice and the rock</span></span>",
+    "<span><span>The gravitational force between the ice and the rock</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "Friction between the rock and the ice acts opposite to the motion, so it gradually slows the rock. Smooth ice has little friction, which is why the rock slides so far, but not none. Gravity (D) pulls down, not backward.",
+   "source": {
+    "label": "NAEP 2009 Science, Grade 8 · 2009-8S10 #1",
+    "naepId": "K116401",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2009 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-34029",
+   "type": "choice",
+   "topic": "Physical Science",
+   "skill": "Predict the property of product based on conservation of mass",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-stdaln_img\"><img alt=\"A 20-gram (g) sample of substance A and a 10 g sample of substance B react completely to form substance C. No other products are formed.\nWhich statement must be true?\nA. Substance A reacts faster than substance B does.\nB. Substance A is less dense than substance C is.\nC. 30 g of substance C is formed.\nD. 20 g of substance C is formed with 10 g of substance A left over.\" src=\"/assets/naep/b207c07d191905ea.png\" height=\"379\" width=\"706\" class=\"naep-inln_img\"></div></div></div>",
+   "choices": [
+    "Substance A reacts faster than substance B does.",
+    "Substance A is less dense than substance C is.",
+    "30 g of substance C is formed.",
+    "20 g of substance C is formed with 10 g of substance A left over."
+   ],
+   "answer": 2,
+   "explanation": "Conservation of mass: in a reaction atoms are rearranged, never created or destroyed. If 20 g of A and 10 g of B react completely and C is the only product, then 20 + 10 = 30 g of C forms.",
+   "source": {
+    "label": "NAEP 2019 Science, Grade 8 · 2019-8S7 #15",
+    "naepId": "K155401",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2019 Science Assessment."
+   },
+   "screenshot": true
+  },
+  {
+   "id": "naep-5252",
+   "type": "choice",
+   "topic": "Earth & Space Science",
+   "skill": "Cause of convection in atmosphere",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\">Air in the atmosphere continuously moves by convection. At the equator, air rises; at the poles, it sinks. This occurs because</div></div></div>",
+   "choices": [
+    "<span><span>the Earth's ozone layer is thinner at the equator than at the poles</span></span>",
+    "<span><span>the Earth's magnetic field is stronger at the poles than at the equator</span></span>",
+    "<span><span>warm air can hold less water vapor than can cold air</span></span>",
+    "<span><span>warm air is less dense than cold air</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "Sunlight heats the equator most. Warm air is less dense, so it rises. At the cold poles the denser air sinks, and this rising and sinking drives global air circulation. Convection is always driven by differences in density.",
+   "source": {
+    "label": "NAEP 2000 Science, Grade 12 · 2000-12S11 #4",
+    "naepId": "K051601",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2000 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5378",
+   "type": "choice",
+   "topic": "Earth & Space Science",
+   "skill": "Composition of Earth's atmosphere",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\">What two gases make up most of the Earth's atmosphere?</div></div></div>",
+   "choices": [
+    "<span><span>Hydrogen and oxygen</span></span>",
+    "<span><span>Hydrogen and nitrogen</span></span>",
+    "<span><span>Oxygen and carbon dioxide</span></span>",
+    "<span><span>Oxygen and nitrogen</span></span>"
+   ],
+   "answer": 3,
+   "explanation": "Dry air is about 78% nitrogen and 21% oxygen. Carbon dioxide is only about 0.04%, and hydrogen is almost absent.",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 12 · 2005-12S11 #9",
+    "naepId": "K047601",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-5393",
+   "type": "choice",
+   "topic": "Earth & Space Science",
+   "skill": "Relate Doppler effect to properties of light reaching Earth in an expanding universe ",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">In the Doppler effect, light reaching the Earth from a distant galaxy in an expanding universe is shifted to</div></div></div>",
+   "choices": [
+    "<span><span>longer wavelengths</span></span>",
+    "<span><span>higher frequencies</span></span>",
+    "<span><span>greater velocities</span></span>",
+    "<span><span>greater amplitudes</span></span>"
+   ],
+   "answer": 0,
+   "explanation": "Galaxies moving away from us have their light stretched to longer wavelengths (redshift). That redshift is the evidence that the universe is expanding. Longer wavelength means lower frequency (not B), and light speed doesn't change (C).",
+   "source": {
+    "label": "NAEP 2005 Science, Grade 12 · 2005-12S13 #9",
+    "naepId": "K059701",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2005 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-10195",
+   "type": "choice",
+   "topic": "Earth & Space Science",
+   "skill": "Identify a property of galaxies",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-paragraph\">What is a property of all galaxies?</div></div></div>",
+   "choices": [
+    "<span><span>All galaxies have a spiral shape.</span></span>",
+    "<span><span>All galaxies are the same size.</span></span>",
+    "<span><span>All galaxies contain a large number of stars.</span></span>",
+    "<span><span>All galaxies rotate around a central star.</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "Every galaxy is a huge system of millions to trillions of stars, plus gas and dust. Galaxies come in spiral, elliptical and irregular shapes and many sizes, and they rotate around a central mass, often a black hole, not a single central star.",
+   "source": {
+    "label": "NAEP 2009 Science, Grade 12 · 2009-12S10 #13",
+    "naepId": "K129801",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2009 Science Assessment."
+   }
+  },
+  {
+   "id": "naep-34045",
+   "type": "choice",
+   "topic": "Earth & Space Science",
+   "skill": "Identify a source of atmospheric carbon dioxide",
+   "difficulty": "Medium",
+   "html": "<div><div><div class=\"naep-stdaln_img\"><img alt=\"Which process releases CO2 into the atmosphere?\nA. Condensation\nB. Photosynthesis\nC. Shell formation in seawater\nD. Volcanic eruption\" src=\"/assets/naep/461363b018ab170d.png\" height=\"294\" width=\"350\" class=\"naep-inln_img\"></div></div></div>",
+   "choices": [
+    "Condensation",
+    "Photosynthesis",
+    "Shell formation in seawater",
+    "Volcanic eruption"
+   ],
+   "answer": 3,
+   "explanation": "Volcanoes release gases from Earth's interior, including CO₂. Photosynthesis (B) removes CO₂ from the air, shell formation (C) locks carbon in rock, and condensation (A) involves water vapor.",
+   "source": {
+    "label": "NAEP 2019 Science, Grade 12 · 2019-12S7 #13",
+    "naepId": "K141901",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2019 Science Assessment."
+   },
+   "screenshot": true
+  },
+  {
+   "id": "naep-10172",
+   "type": "choice",
+   "topic": "Earth & Space Science",
+   "skill": "Explain why seismic activity occurs near fault",
+   "difficulty": "Hard",
+   "html": "<div><div><div class=\"naep-paragraph\">The diagram below shows the movement of the Pacific and North American plates along the San Andreas fault located in California.</div><div class=\"naep-paragraph\"><img alt=\"Image of the map of California. Near the coastline on the map is drawn a dotted line labeled San Andreas Fault. To the left of the fault line is labeled Pacific Plate; to the right is labeled North American Plate.\" src=\"/assets/naep/dbee9e8fc7840bb1.png\" height=\"406\" width=\"352\"></div><div class=\"naep-paragraph\">Why do earthquakes occur near the San Andreas fault?</div></div></div>",
+   "choices": [
+    "<span><span>One plate slowly pushes the other plate up.</span></span>",
+    "<span><span>A trench is created as one plate slides under the other plate.</span></span>",
+    "<span><span>Portions of the plates get stuck and then suddenly loosen and move.</span></span>",
+    "<span><span>One plate pushes hard enough to reverse the motion of the other plate.</span></span>"
+   ],
+   "answer": 2,
+   "explanation": "The San Andreas is a transform fault where two plates slide past each other. Friction makes sections lock in place while stress builds, then they suddenly slip and release that energy as an earthquake. Subduction trenches (B) occur at convergent boundaries.",
+   "source": {
+    "label": "NAEP 2011 Science, Grade 8 · 2011-8S11 #9",
+    "naepId": "K120101",
+    "url": "https://www.nationsreportcard.gov/nqt/searchquestions",
+    "acknowledgment": "SOURCE: U.S. Department of Education, Institute of Education Sciences, National Center for Education Statistics, National Assessment of Educational Progress (NAEP), 2011 Science Assessment."
+   }
+  }
+ ]
+}

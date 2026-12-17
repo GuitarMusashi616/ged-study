@@ -1,0 +1,263 @@
+{
+  "id": "rla-generated-2-quick",
+  "title": "RLA · AI Quick Check",
+  "description": "16 questions on three passages: a famous 1873 speech by Susan B. Anthony (a founding-era style \"Great American Conversation\" text like the GED uses), a library notice, and a cover letter to edit.",
+  "timeMinutes": 35,
+  "difficulty": "Mixed",
+  "generatedBy": "Claude Opus 5.5",
+  "createdAt": "2026-12-17",
+  "passages": {
+    "p-anthony": "<h4>from \"Is It a Crime for a Citizen of the United States to Vote?\"</h4><p><i>by Susan B. Anthony (1873). Anthony gave this speech after she was arrested for voting in the 1872 presidential election.</i></p><p>Friends and fellow citizens: I stand before you tonight under indictment for the alleged crime of having voted at the last presidential election, without having a lawful right to vote. It shall be my work this evening to prove to you that in thus voting, I not only committed no crime, but, instead, simply exercised my citizen's rights, guaranteed to me and all United States citizens by the National Constitution, beyond the power of any state to deny.</p><p>The preamble of the Federal Constitution says: \"We, the people of the United States, in order to form a more perfect union, establish justice, insure domestic tranquillity, provide for the common defence, promote the general welfare, and secure the blessings of liberty to ourselves and our posterity, do ordain and establish this Constitution for the United States of America.\"</p><p>It was we, the people; not we, the white male citizens; nor yet we, the male citizens; but we, the whole people, who formed the Union. And we formed it, not to give the blessings of liberty, but to secure them; not to the half of ourselves and the half of our posterity, but to the whole people — women as well as men. And it is a downright mockery to talk to women of their enjoyment of the blessings of liberty while they are denied the use of the only means of securing them provided by this democratic-republican government — the ballot.</p><p><i>Public domain.</i></p>",
+    "p-library": "<h4>Lakeside Public Library: Changes to Borrowing, Starting June 1</h4><ul><li><b>No more late fines.</b> Items returned late will no longer be charged a daily fine.</li><li><b>Long-overdue items.</b> Items more than 30 days overdue will be marked as lost, and the borrower's account will be charged the replacement cost. If the item is later returned in good condition, the charge will be removed.</li><li><b>More renewals.</b> You may now renew items up to three times, unless another patron has placed a hold on the item.</li><li><b>Technology.</b> Laptops and Wi-Fi hotspots may be borrowed for 7 days and cannot be renewed.</li></ul><p><b>Why the change?</b> Late fines brought in less than 1% of our budget, but they kept many families, especially those with children, from using the library at all. We would rather have our books back, and our readers too.</p><p><i>Original passage written for this practice test.</i></p>",
+    "p-cover-letter": "<h4>Cover letter (draft)</h4><p>Dear Ms. Reyes,</p><p>I am writing to apply for the warehouse supervisor position <b>[1]</b> on your company's website last week. For the past four years, I <b>[2]</b> at Delta Freight, where I train new employees and lead a team of six.</p><p>In that role, I reduced shipping errors by 30 percent <b>[3]</b> a simple checklist for every order. I also earned my forklift certification and completed a workplace safety course. <b>[4]</b></p><p>I would welcome the chance to discuss how my experience could help your team. <b>[5]</b></p><p><b>[6]</b><br>Jordan Ellis</p><p><i>Original passage written for this practice test.</i></p>"
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "topic": "Arguments & Evidence",
+      "skill": "Identify the main claim",
+      "difficulty": "Easy",
+      "passage": "p-anthony",
+      "html": "<p>What is Anthony's main claim in this excerpt?</p>",
+      "choices": [
+        "By voting, she committed no crime and only used a right the Constitution guarantees to all citizens.",
+        "The Constitution should be rewritten to remove the Preamble.",
+        "Each state should decide for itself who is allowed to vote.",
+        "Women should stop trying to vote until the law is changed."
+      ],
+      "answer": 0,
+      "explanation": "Anthony says she will \"prove to you that in thus voting, I not only committed no crime, but, instead, simply exercised my citizen's rights.\" She also argues those rights are \"beyond the power of any state to deny,\" so choice C is the opposite of her view."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "topic": "Arguments & Evidence",
+      "skill": "Analyze use of evidence",
+      "difficulty": "Medium",
+      "passage": "p-anthony",
+      "html": "<p>Why does Anthony quote the Preamble to the Constitution?</p>",
+      "choices": [
+        "To show that the Constitution has many goals besides liberty",
+        "To prove that women were present when the Constitution was written",
+        "To argue that the Constitution was created by and for all \"the people,\" which includes women",
+        "To show that the Constitution is out of date"
+      ],
+      "answer": 2,
+      "explanation": "Right after the quotation she says, \"It was we, the people; not we, the white male citizens… but we, the whole people.\" She uses the Constitution's own words as evidence that its rights belong to women as well as men."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "topic": "Arguments & Evidence",
+      "skill": "Analyze rhetorical technique",
+      "difficulty": "Hard",
+      "passage": "p-anthony",
+      "html": "<p>Read the sentence.</p><blockquote><p>It was we, the people; not we, the white male citizens; nor yet we, the male citizens; but we, the whole people, who formed the Union.</p></blockquote><p>What is the main effect of repeating \"we, the…\" in this sentence?</p>",
+      "choices": [
+        "It shows that Anthony is unsure what the Preamble means.",
+        "It lists the groups who opposed the Constitution.",
+        "It suggests that only white men formed the Union.",
+        "It rejects narrower readings of \"the people\" one by one, emphasizing that the phrase means everyone."
+      ],
+      "answer": 3,
+      "explanation": "The parallel structure names and rejects two limited definitions (\"white male citizens,\" \"male citizens\") before landing on \"the whole people.\" The repetition makes her point forceful and memorable. She is sure of her reading, not doubtful."
+    },
+    {
+      "id": "q4",
+      "type": "choice",
+      "topic": "Arguments & Evidence",
+      "skill": "Word meaning in context",
+      "difficulty": "Medium",
+      "passage": "p-anthony",
+      "html": "<p>Anthony says it is \"a downright mockery\" to talk to women about enjoying the blessings of liberty. In this context, \"mockery\" means</p>",
+      "choices": [
+        "a sincere form of praise",
+        "something so false that it is insulting",
+        "a requirement written into law",
+        "a careful prediction about the future"
+      ],
+      "answer": 1,
+      "explanation": "Anthony says women are told they enjoy liberty while being denied the ballot, which is the means of securing it. That talk is so empty that it amounts to ridicule. A mockery is an insulting imitation of something real."
+    },
+    {
+      "id": "q5",
+      "type": "multi",
+      "topic": "Arguments & Evidence",
+      "skill": "Determine tone",
+      "difficulty": "Medium",
+      "passage": "p-anthony",
+      "html": "<p>Which <b>two</b> words best describe Anthony's tone in this excerpt?</p>",
+      "choices": ["Determined", "Playful", "Indignant", "Uncertain", "Apologetic"],
+      "answer": [0, 2],
+      "explanation": "She confidently sets out to \"prove\" her case (determined) and calls the denial of women's votes \"a downright mockery\" (indignant, meaning angry at an injustice). She doesn't joke, hesitate, or apologize. In fact, she insists she committed no crime."
+    },
+    {
+      "id": "q6",
+      "type": "choice",
+      "topic": "Workplace & Practical Documents",
+      "skill": "Apply information from a notice",
+      "difficulty": "Easy",
+      "passage": "p-library",
+      "html": "<p>After June 1, a patron returns a book 10 days late. What will happen?</p>",
+      "choices": [
+        "The patron pays a daily late fine for 10 days.",
+        "The book is marked as lost.",
+        "Nothing. There is no fine.",
+        "The patron's account is charged the replacement cost."
+      ],
+      "answer": 2,
+      "explanation": "The notice says there are \"no more late fines.\" Items are marked lost and charged only after more than 30 days, and 10 days is well under that."
+    },
+    {
+      "id": "q7",
+      "type": "choice",
+      "topic": "Workplace & Practical Documents",
+      "skill": "Apply a rule with a condition",
+      "difficulty": "Medium",
+      "passage": "p-library",
+      "html": "<p>A patron's DVD is 35 days overdue, so it is marked as lost and the replacement cost is charged. A week later the patron returns it in good condition. What happens to the charge?</p>",
+      "choices": [
+        "The patron must still pay the full charge.",
+        "The patron pays half the charge.",
+        "The charge becomes a daily late fine.",
+        "The charge is removed."
+      ],
+      "answer": 3,
+      "explanation": "The notice says, \"If the item is later returned in good condition, the charge will be removed.\""
+    },
+    {
+      "id": "q8",
+      "type": "choice",
+      "topic": "Workplace & Practical Documents",
+      "skill": "Locate a detail",
+      "difficulty": "Easy",
+      "passage": "p-library",
+      "html": "<p>Which item <b>cannot</b> be renewed under the new rules?</p>",
+      "choices": [
+        "A laptop",
+        "A novel with no holds on it",
+        "A DVD that has been renewed once",
+        "A children's picture book"
+      ],
+      "answer": 0,
+      "explanation": "Laptops and Wi-Fi hotspots \"cannot be renewed.\" Other items can be renewed up to three times unless someone has placed a hold, so a DVD renewed once can still be renewed."
+    },
+    {
+      "id": "q9",
+      "type": "choice",
+      "topic": "Workplace & Practical Documents",
+      "skill": "Identify the reason for a decision",
+      "difficulty": "Medium",
+      "passage": "p-library",
+      "html": "<p>Why did the library get rid of late fines?</p>",
+      "choices": [
+        "The library had too many books and wanted fewer returned.",
+        "Fines brought in little money but kept many families away from the library.",
+        "The city passed a law banning library fines.",
+        "Patrons were returning books too early."
+      ],
+      "answer": 1,
+      "explanation": "The \"Why the change?\" section says fines were \"less than 1% of our budget\" but \"kept many families… from using the library at all.\" A small benefit wasn't worth losing readers."
+    },
+    {
+      "id": "q10",
+      "type": "dropdown",
+      "topic": "Language Conventions",
+      "skill": "Clear verb phrases",
+      "difficulty": "Medium",
+      "passage": "p-cover-letter",
+      "html": "<p>Choose the option that correctly completes blank <b>[1]</b>.</p><p>I am writing to apply for the warehouse supervisor position [[1]] on your company's website last week.</p>",
+      "blanks": [{ "options": ["that posted", "that was posted", "posting it", "posted it"], "answer": 1 }],
+      "explanation": "The position didn't post anything. It was posted by the company, so the passive \"that was posted\" is correct. \"That posted\" would mean the position did the posting."
+    },
+    {
+      "id": "q11",
+      "type": "dropdown",
+      "topic": "Language Conventions",
+      "skill": "Verb tense",
+      "difficulty": "Easy",
+      "passage": "p-cover-letter",
+      "html": "<p>Choose the correct verb for blank <b>[2]</b>.</p><p>For the past four years, I [[1]] at Delta Freight, where I train new employees and lead a team of six.</p>",
+      "blanks": [{ "options": ["working", "works", "have worked", "had been work"], "answer": 2 }],
+      "explanation": "\"For the past four years\" describes something that started in the past and continues now, which calls for the present perfect \"have worked.\" \"Working\" alone isn't a complete verb, \"works\" doesn't agree with \"I,\" and \"had been work\" isn't a correct verb form."
+    },
+    {
+      "id": "q12",
+      "type": "dropdown",
+      "topic": "Language Conventions",
+      "skill": "Punctuation and verb form",
+      "difficulty": "Medium",
+      "passage": "p-cover-letter",
+      "html": "<p>Choose the option that correctly completes blank <b>[3]</b>.</p><p>In that role, I reduced shipping errors by 30 percent [[1]] a simple checklist for every order.</p>",
+      "blanks": [{ "options": ["by creating", "; by creating", ". By creating", "by created"], "answer": 0 }],
+      "explanation": "\"By creating a simple checklist\" explains how the errors were reduced, so it flows directly in the same sentence with no punctuation. A semicolon or period would cut off a phrase that can't stand alone, and \"by created\" is the wrong verb form."
+    },
+    {
+      "id": "q13",
+      "type": "dropdown",
+      "topic": "Language Conventions",
+      "skill": "Parallel structure",
+      "difficulty": "Hard",
+      "passage": "p-cover-letter",
+      "html": "<p>The writer wants to add a sentence at <b>[4]</b> that combines these ideas: <i>I am organized. I am dependable. I work well under pressure.</i> Which version is best?</p><p>[[1]]</p>",
+      "blanks": [{
+        "options": [
+          "I am organized, dependable, and I work well under pressure.",
+          "I am organized, dependable, and able to work well under pressure.",
+          "I am organized, I am dependable, I work well under pressure.",
+          "Organized and dependable, and working well under pressure."
+        ],
+        "answer": 1
+      }],
+      "explanation": "Items in a list should have the same grammatical form. \"Organized, dependable, and able…\" are all adjectives that follow \"I am.\" The first option switches to a full clause (\"I work\"), the third is a run-on with three independent clauses joined by commas, and the fourth is a fragment with no subject or verb."
+    },
+    {
+      "id": "q14",
+      "type": "dropdown",
+      "topic": "Language Conventions",
+      "skill": "Usage and punctuation",
+      "difficulty": "Easy",
+      "passage": "p-cover-letter",
+      "html": "<p>Choose the correct sentence for blank <b>[5]</b>.</p><p>[[1]]</p>",
+      "blanks": [{
+        "options": [
+          "Thank you for your time and consideration.",
+          "Thanks for you're time.",
+          "Thank you, for your time and consideration.",
+          "Thank you for your time, and, consideration."
+        ],
+        "answer": 0
+      }],
+      "explanation": "The first option is correct and has the right formal tone. \"You're\" means \"you are\" (the possessive is \"your\"), and the commas in the last two options break up phrases that belong together."
+    },
+    {
+      "id": "q15",
+      "type": "dropdown",
+      "topic": "Language Conventions",
+      "skill": "Capitalization and punctuation in a closing",
+      "difficulty": "Easy",
+      "passage": "p-cover-letter",
+      "html": "<p>Choose the correct closing for blank <b>[6]</b>.</p><p>[[1]]</p>",
+      "blanks": [{ "options": ["Sincerely yours.", "sincerely,", "Sincerely,", "Sincerely;"], "answer": 2 }],
+      "explanation": "A letter's closing is capitalized and followed by a comma: \"Sincerely,\". It doesn't end with a period or semicolon, and it must start with a capital letter."
+    },
+    {
+      "id": "q16",
+      "type": "choice",
+      "topic": "Workplace & Practical Documents",
+      "skill": "Relevance and organization",
+      "difficulty": "Medium",
+      "passage": "p-cover-letter",
+      "html": "<p>The writer wants to end the second paragraph with a sentence that connects the skills described there to the job. Which sentence works best?</p>",
+      "choices": [
+        "I have two dogs who love going on long walks.",
+        "Delta Freight was founded in 1985.",
+        "My favorite part of any job is the lunch break.",
+        "These skills would help me keep your warehouse running safely and efficiently."
+      ],
+      "answer": 3,
+      "explanation": "The paragraph lists accomplishments (fewer errors, forklift certification, safety training). The best closing sentence ties them to the employer's needs. The other options are off-topic or, in the last case, make a poor impression."
+    }
+  ]
+}

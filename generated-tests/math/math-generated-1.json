@@ -1,0 +1,374 @@
+{
+  "id": "math-generated-1",
+  "title": "Math · AI Practice Test 1",
+  "description": "30 questions modeled on the real test. Questions 1–5 are no-calculator (Part 1), and the calculator and formula sheet are available after that. About 45% quantitative and 55% algebraic, with fill-in, drop-down, and graph items.",
+  "timeMinutes": 75,
+  "difficulty": "Test-level",
+  "generatedBy": "Claude Opus 5.5",
+  "createdAt": "2026-12-17",
+  "questions": [
+    {
+      "id": "q1",
+      "type": "number",
+      "topic": "Quantitative Problem Solving",
+      "skill": "Order of operations",
+      "difficulty": "Medium",
+      "calculator": false,
+      "html": "<p>Evaluate: 3 + 4 × (6 − 2)² ÷ 8</p>",
+      "answer": 11,
+      "explanation": "Parentheses first: 6 − 2 = 4. Exponent: 4² = 16. Then multiply and divide left to right: 4 × 16 = 64, and 64 ÷ 8 = 8. Last, add: 3 + 8 = 11."
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "topic": "Quantitative Problem Solving",
+      "skill": "Compare fractions and decimals",
+      "difficulty": "Easy",
+      "calculator": false,
+      "html": "<p>Which number is the greatest?</p>",
+      "choices": ["0.6", "5/8", "2/3", "0.65"],
+      "answer": 2,
+      "explanation": "Convert to decimals: 5/8 = 0.625 and 2/3 ≈ 0.667. Comparing 0.6, 0.625, 0.667, and 0.65, the greatest is 2/3."
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "topic": "Algebraic Problem Solving",
+      "skill": "Simplify an expression",
+      "difficulty": "Easy",
+      "calculator": false,
+      "html": "<p>Which expression is equivalent to 2(<i>x</i> − 3) + 5<i>x</i>?</p>",
+      "choices": ["7<i>x</i> − 3", "7<i>x</i> − 6", "3<i>x</i> − 6", "7<i>x</i> + 6"],
+      "answer": 1,
+      "explanation": "Distribute: 2(x − 3) = 2x − 6. Then combine like terms: 2x + 5x − 6 = 7x − 6.",
+      "wrong": { "0": "Distribute the 2 to both terms: 2 × 3 = 6, not 3." }
+    },
+    {
+      "id": "q4",
+      "type": "number",
+      "topic": "Quantitative Problem Solving",
+      "skill": "Square roots and exponents",
+      "difficulty": "Easy",
+      "calculator": false,
+      "html": "<p>Evaluate: √81 + 2³</p>",
+      "answer": 17,
+      "explanation": "√81 = 9 because 9 × 9 = 81, and 2³ = 2 × 2 × 2 = 8. 9 + 8 = 17."
+    },
+    {
+      "id": "q5",
+      "type": "choice",
+      "topic": "Quantitative Problem Solving",
+      "skill": "Operations with negative numbers",
+      "difficulty": "Easy",
+      "calculator": false,
+      "html": "<p>What is the value of −8 − (−3)?</p>",
+      "choices": ["−11", "−5", "5", "11"],
+      "answer": 1,
+      "explanation": "Subtracting a negative is the same as adding: −8 − (−3) = −8 + 3 = −5."
+    },
+    {
+      "id": "q6",
+      "type": "choice",
+      "topic": "Quantitative Problem Solving",
+      "skill": "Discount and sales tax",
+      "difficulty": "Medium",
+      "html": "<p>A $250 jacket is on sale for 30% off. A sales tax of 8% is charged on the sale price. What is the total cost?</p>",
+      "choices": ["$175.00", "$189.00", "$195.00", "$270.00"],
+      "answer": 1,
+      "explanation": "Sale price: $250 × (1 − 0.30) = $175. Add 8% tax: $175 × 1.08 = $189. $195 comes from subtracting 22% (30% − 8%), which isn't how a discount and a tax combine.",
+      "wrong": { "0": "$175 is the sale price before tax." }
+    },
+    {
+      "id": "q7",
+      "type": "number",
+      "topic": "Quantitative Problem Solving",
+      "skill": "Proportions",
+      "difficulty": "Easy",
+      "html": "<p>A recipe uses 3 cups of flour for every 2 cups of sugar. How many cups of sugar are needed with 7.5 cups of flour?</p>",
+      "answer": 5,
+      "unit": "cups",
+      "explanation": "Set up the proportion 3/2 = 7.5/s. Cross-multiply: 3s = 15, so s = 5 cups."
+    },
+    {
+      "id": "q8",
+      "type": "choice",
+      "topic": "Quantitative Problem Solving",
+      "skill": "Median",
+      "difficulty": "Easy",
+      "html": "<p>Five test scores are 72, 85, 90, 85, and 78. What is the median score?</p>",
+      "choices": ["78", "82", "85", "90"],
+      "answer": 2,
+      "explanation": "Put the scores in order: 72, 78, 85, 85, 90. The middle value is 85. (82 is the mean, not the median.)",
+      "wrong": { "1": "82 is the mean (average). The median is the middle value after sorting." }
+    },
+    {
+      "id": "q9",
+      "type": "number",
+      "topic": "Quantitative Problem Solving",
+      "skill": "Mean",
+      "difficulty": "Easy",
+      "html": "<p>Five test scores are 72, 85, 90, 85, and 78. What is the mean (average) score?</p>",
+      "answer": 82,
+      "explanation": "Add the scores: 72 + 85 + 90 + 85 + 78 = 410. Divide by the number of scores: 410 ÷ 5 = 82."
+    },
+    {
+      "id": "q10",
+      "type": "choice",
+      "topic": "Quantitative Problem Solving",
+      "skill": "Area of a circle",
+      "difficulty": "Medium",
+      "html": "<p>A circular rug has a radius of 6 feet. What is its area? Use 3.14 for π.</p>",
+      "choices": ["18.84 sq ft", "37.68 sq ft", "113.04 sq ft", "452.16 sq ft"],
+      "answer": 2,
+      "explanation": "Area = πr² = 3.14 × 6² = 3.14 × 36 = 113.04 square feet. 37.68 is the circumference (2πr), and 452.16 comes from using the diameter in place of the radius.",
+      "wrong": { "1": "That is the circumference, 2πr. Area uses πr².", "3": "That uses 12 (the diameter) instead of the radius 6." }
+    },
+    {
+      "id": "q11",
+      "type": "number",
+      "topic": "Quantitative Problem Solving",
+      "skill": "Volume of a cylinder",
+      "difficulty": "Medium",
+      "html": "<p>A cylindrical water tank has a radius of 3 meters and a height of 10 meters. What is its volume in cubic meters? Round to the nearest tenth. (The formula sheet gives V = πr²h.)</p>",
+      "answer": 282.7,
+      "tolerance": 0.15,
+      "unit": "m³",
+      "explanation": "V = πr²h = π × 3² × 10 = 90π ≈ 282.7 m³. (Using 3.14 for π gives 282.6, which also counts.)"
+    },
+    {
+      "id": "q12",
+      "type": "choice",
+      "topic": "Quantitative Problem Solving",
+      "skill": "Pythagorean theorem",
+      "difficulty": "Medium",
+      "html": "<p>A 13-foot ladder leans against a wall. The bottom of the ladder is 5 feet from the wall. How high up the wall does the ladder reach?</p>",
+      "choices": ["8 ft", "12 ft", "14 ft", "18 ft"],
+      "answer": 1,
+      "explanation": "The ladder is the hypotenuse: 5² + h² = 13², so 25 + h² = 169, h² = 144, and h = 12 feet. 8 is 13 − 5, and 18 is 13 + 5, neither of which uses the theorem."
+    },
+    {
+      "id": "q13",
+      "type": "choice",
+      "topic": "Quantitative Problem Solving",
+      "skill": "Simple probability",
+      "difficulty": "Easy",
+      "html": "<p>A bag holds 4 red, 6 blue, and 10 green marbles. One marble is picked at random. What is the probability it is blue?</p>",
+      "choices": ["3/10", "1/3", "3/7", "3/5"],
+      "answer": 0,
+      "explanation": "There are 4 + 6 + 10 = 20 marbles, and 6 are blue. 6/20 simplifies to 3/10. 3/7 would be blue compared with the 14 marbles that aren't blue, which is odds, not probability."
+    },
+    {
+      "id": "q14",
+      "type": "choice",
+      "topic": "Quantitative Problem Solving",
+      "skill": "Percent change from a graph",
+      "difficulty": "Medium",
+      "html": "<p>The graph shows a store's monthly sales. By what percent did sales increase from March to April?</p>",
+      "chart": {
+        "type": "bar",
+        "title": "Monthly sales",
+        "xLabel": "Month",
+        "yLabel": "Sales (thousands of dollars)",
+        "labels": ["Jan", "Feb", "Mar", "Apr"],
+        "series": [{ "name": "Sales ($ thousands)", "values": [120, 150, 160, 200] }]
+      },
+      "choices": ["20%", "25%", "40%", "80%"],
+      "answer": 1,
+      "explanation": "The change is 200 − 160 = 40 thousand. Divide by the original (March) value: 40 ÷ 160 = 0.25, or 25%. Dividing by April's 200 gives 20%, which uses the wrong starting value.",
+      "wrong": { "0": "Percent change divides by the original value (March, 160), not the new value." }
+    },
+    {
+      "id": "q15",
+      "type": "number",
+      "topic": "Algebraic Problem Solving",
+      "skill": "Solve a linear equation",
+      "difficulty": "Medium",
+      "html": "<p>Solve for <i>x</i>: 5<i>x</i> + 9 = 2<i>x</i> − 12</p>",
+      "answer": -7,
+      "explanation": "Subtract 2x from both sides: 3x + 9 = −12. Subtract 9: 3x = −21. Divide by 3: x = −7."
+    },
+    {
+      "id": "q16",
+      "type": "choice",
+      "topic": "Algebraic Problem Solving",
+      "skill": "Solve an inequality",
+      "difficulty": "Medium",
+      "html": "<p>Which inequality is the solution to −3<i>x</i> + 4 &gt; 19?</p>",
+      "choices": ["<i>x</i> &lt; −5", "<i>x</i> &gt; −5", "<i>x</i> &lt; 5", "<i>x</i> &gt; 5"],
+      "answer": 0,
+      "explanation": "Subtract 4: −3x > 15. Divide by −3 and flip the inequality sign, because you're dividing by a negative: x < −5.",
+      "wrong": { "1": "When you divide both sides by a negative number, the inequality sign must flip." }
+    },
+    {
+      "id": "q17",
+      "type": "number",
+      "topic": "Algebraic Problem Solving",
+      "skill": "Slope from two points",
+      "difficulty": "Easy",
+      "html": "<p>What is the slope of the line through the points (2, 3) and (6, 11)?</p>",
+      "answer": 2,
+      "explanation": "Slope = (y₂ − y₁) ÷ (x₂ − x₁) = (11 − 3) ÷ (6 − 2) = 8 ÷ 4 = 2."
+    },
+    {
+      "id": "q18",
+      "type": "choice",
+      "topic": "Algebraic Problem Solving",
+      "skill": "Slope-intercept form",
+      "difficulty": "Easy",
+      "html": "<p>A line has a slope of −3 and crosses the <i>y</i>-axis at (0, 4). Which is its equation?</p>",
+      "choices": ["<i>y</i> = 4<i>x</i> − 3", "<i>y</i> = 3<i>x</i> + 4", "<i>y</i> = −3<i>x</i> − 4", "<i>y</i> = −3<i>x</i> + 4"],
+      "answer": 3,
+      "explanation": "Slope-intercept form is y = mx + b, where m is the slope and b is the y-intercept. With m = −3 and b = 4: y = −3x + 4."
+    },
+    {
+      "id": "q19",
+      "type": "dropdown",
+      "topic": "Algebraic Problem Solving",
+      "skill": "Read slope and intercept",
+      "difficulty": "Easy",
+      "html": "<p>The line <i>y</i> = 2<i>x</i> − 5 has a slope of [[1]] and a <i>y</i>-intercept of [[2]].</p>",
+      "blanks": [
+        { "options": ["−5", "2", "5", "1/2"], "answer": 1 },
+        { "options": ["−5", "2", "5", "−2"], "answer": 0 }
+      ],
+      "explanation": "In y = mx + b, the coefficient of x is the slope (2) and the constant is the y-intercept (−5). The sign stays with the number."
+    },
+    {
+      "id": "q20",
+      "type": "choice",
+      "topic": "Algebraic Problem Solving",
+      "skill": "Evaluate a function",
+      "difficulty": "Medium",
+      "html": "<p>If <i>f</i>(<i>x</i>) = <i>x</i>² − 3<i>x</i> + 2, what is <i>f</i>(−2)?</p>",
+      "choices": ["0", "4", "8", "12"],
+      "answer": 3,
+      "explanation": "Substitute −2 for x: (−2)² − 3(−2) + 2 = 4 + 6 + 2 = 12. A common mistake is writing (−2)² as −4, or −3(−2) as −6.",
+      "wrong": { "0": "Check the signs: (−2)² = +4 and −3 × (−2) = +6." }
+    },
+    {
+      "id": "q21",
+      "type": "choice",
+      "topic": "Algebraic Problem Solving",
+      "skill": "Factor a quadratic",
+      "difficulty": "Medium",
+      "html": "<p>Which is the factored form of <i>x</i>² + 2<i>x</i> − 15?</p>",
+      "choices": ["(<i>x</i> − 5)(<i>x</i> + 3)", "(<i>x</i> − 5)(<i>x</i> − 3)", "(<i>x</i> + 15)(<i>x</i> − 1)", "(<i>x</i> + 5)(<i>x</i> − 3)"],
+      "answer": 3,
+      "explanation": "Find two numbers that multiply to −15 and add to +2: those are 5 and −3. So x² + 2x − 15 = (x + 5)(x − 3). Check: x² − 3x + 5x − 15 = x² + 2x − 15. Choice A multiplies out to x² − 2x − 15.",
+      "wrong": { "0": "(x − 5)(x + 3) = x² − 2x − 15. The middle term has the wrong sign." }
+    },
+    {
+      "id": "q22",
+      "type": "number",
+      "topic": "Algebraic Problem Solving",
+      "skill": "Linear equation word problem",
+      "difficulty": "Medium",
+      "html": "<p>A phone plan costs $25 per month plus $0.10 for each text message. Jordan's bill this month was $41.50. How many text messages did Jordan send?</p>",
+      "answer": 165,
+      "unit": "texts",
+      "explanation": "Set up 25 + 0.10t = 41.50. Subtract 25: 0.10t = 16.50. Divide by 0.10: t = 165."
+    },
+    {
+      "id": "q23",
+      "type": "choice",
+      "topic": "Algebraic Problem Solving",
+      "skill": "Write an expression",
+      "difficulty": "Easy",
+      "html": "<p>Adult tickets cost $12 and children's tickets cost $7. Which expression gives the total cost of <i>a</i> adult tickets and <i>c</i> children's tickets?</p>",
+      "choices": ["12<i>a</i> + 7<i>c</i>", "12<i>c</i> + 7<i>a</i>", "19(<i>a</i> + <i>c</i>)", "84<i>ac</i>"],
+      "answer": 0,
+      "explanation": "Each adult ticket costs $12, so a adult tickets cost 12a. Each child ticket costs $7, so c tickets cost 7c. The total is 12a + 7c."
+    },
+    {
+      "id": "q24",
+      "type": "choice",
+      "topic": "Algebraic Problem Solving",
+      "skill": "Solve a system of equations",
+      "difficulty": "Medium",
+      "html": "<p>What is the solution to this system of equations?</p><p><i>x</i> + <i>y</i> = 10<br><i>x</i> − <i>y</i> = 4</p>",
+      "choices": ["(3, 7)", "(6, 4)", "(7, 3)", "(5, 5)"],
+      "answer": 2,
+      "explanation": "Add the equations: 2x = 14, so x = 7. Substitute: 7 + y = 10, so y = 3. The solution is (7, 3). (3, 7) gives x − y = −4, not 4.",
+      "wrong": { "0": "Order matters: the point is (x, y). With x = 3 and y = 7, x − y = −4, not 4." }
+    },
+    {
+      "id": "q25",
+      "type": "choice",
+      "topic": "Algebraic Problem Solving",
+      "skill": "Find a rule from a table",
+      "difficulty": "Medium",
+      "html": "<p>Which equation describes the relationship in the table?</p><table><thead><tr><th><i>x</i></th><th>0</th><th>1</th><th>2</th><th>3</th></tr></thead><tbody><tr><th><i>y</i></th><td>5</td><td>8</td><td>11</td><td>14</td></tr></tbody></table>",
+      "choices": ["<i>y</i> = 5<i>x</i> + 3", "<i>y</i> = <i>x</i> + 5", "<i>y</i> = 3<i>x</i> + 5", "<i>y</i> = 8<i>x</i>"],
+      "answer": 2,
+      "explanation": "When x = 0, y = 5, so the y-intercept is 5. Each time x goes up by 1, y goes up by 3, so the slope is 3. That gives y = 3x + 5. Check: x = 3 gives 9 + 5 = 14."
+    },
+    {
+      "id": "q26",
+      "type": "multi",
+      "topic": "Algebraic Problem Solving",
+      "skill": "Points on a line",
+      "difficulty": "Medium",
+      "html": "<p>Which <b>two</b> points lie on the line <i>y</i> = 2<i>x</i> + 1?</p>",
+      "choices": ["(1, 2)", "(0, 1)", "(3, 6)", "(2, 5)", "(−1, 3)"],
+      "answer": [1, 3],
+      "explanation": "Plug in each x-value. x = 0 gives y = 1, so (0, 1) works. x = 2 gives y = 5, so (2, 5) works. x = 1 gives 3 (not 2), x = 3 gives 7 (not 6), and x = −1 gives −1 (not 3)."
+    },
+    {
+      "id": "q27",
+      "type": "choice",
+      "topic": "Algebraic Problem Solving",
+      "skill": "Solve a quadratic by factoring",
+      "difficulty": "Medium",
+      "html": "<p>What are the solutions of <i>x</i>² − 5<i>x</i> + 6 = 0?</p>",
+      "choices": ["<i>x</i> = −2 or <i>x</i> = −3", "<i>x</i> = 1 or <i>x</i> = 6", "<i>x</i> = −1 or <i>x</i> = 6", "<i>x</i> = 2 or <i>x</i> = 3"],
+      "answer": 3,
+      "explanation": "Factor: (x − 2)(x − 3) = 0, so x = 2 or x = 3. Check: 2² − 5(2) + 6 = 0 and 3² − 5(3) + 6 = 0. The negative pair would solve x² + 5x + 6 = 0.",
+      "wrong": { "0": "Setting x − 2 = 0 gives x = +2. The signs flip when you solve each factor." }
+    },
+    {
+      "id": "q28",
+      "type": "choice",
+      "topic": "Algebraic Problem Solving",
+      "skill": "Model a graph with an equation",
+      "difficulty": "Easy",
+      "html": "<p>The graph shows the distance a car travels at a steady speed. Which equation gives the distance <i>d</i> (in miles) after <i>t</i> hours?</p>",
+      "chart": {
+        "type": "line",
+        "title": "Distance traveled",
+        "xLabel": "Time (hours)",
+        "yLabel": "Distance (miles)",
+        "labels": ["0", "1", "2", "3"],
+        "series": [{ "name": "Distance (miles)", "values": [0, 60, 120, 180] }]
+      },
+      "choices": ["<i>d</i> = 60<i>t</i>", "<i>d</i> = <i>t</i> + 60", "<i>d</i> = 180<i>t</i>", "<i>d</i> = <i>t</i> ÷ 60"],
+      "answer": 0,
+      "explanation": "The car goes 60 miles every hour, and the graph starts at (0, 0), so d = 60t. Check: t = 3 gives 180 miles, which matches the graph."
+    },
+    {
+      "id": "q29",
+      "type": "dropdown",
+      "topic": "Quantitative Problem Solving",
+      "skill": "Unit rates",
+      "difficulty": "Medium",
+      "html": "<p>A car uses 12 gallons of gas to travel 348 miles. Its fuel economy is [[1]] miles per gallon, so it would need [[2]] gallons to travel 580 miles.</p>",
+      "blanks": [
+        { "options": ["24", "29", "31", "36"], "answer": 1 },
+        { "options": ["16", "18", "20", "24"], "answer": 2 }
+      ],
+      "explanation": "Fuel economy is 348 ÷ 12 = 29 miles per gallon. Gas needed for 580 miles is 580 ÷ 29 = 20 gallons."
+    },
+    {
+      "id": "q30",
+      "type": "dropdown",
+      "topic": "Algebraic Problem Solving",
+      "skill": "Exponent rules",
+      "difficulty": "Medium",
+      "html": "<p>(<i>x</i><sup>3</sup>)(<i>x</i><sup>4</sup>) simplifies to [[1]], and (<i>x</i><sup>3</sup>)<sup>4</sup> simplifies to [[2]].</p>",
+      "blanks": [
+        { "options": ["x⁷", "x¹²", "x⁸¹", "2x⁷"], "answer": 0 },
+        { "options": ["x⁷", "x¹²", "x⁸¹", "x⁶⁴"], "answer": 1 }
+      ],
+      "explanation": "When you multiply powers with the same base, add the exponents (3 + 4 = 7), so x³ · x⁴ = x⁷. When you raise a power to a power, multiply the exponents (3 × 4 = 12), so (x³)⁴ = x¹²."
+    }
+  ]
+}
