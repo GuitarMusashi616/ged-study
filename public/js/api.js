@@ -1,6 +1,8 @@
 // Thin client for the local server API.
 // In the static build (GitHub Pages) there is no server: tests are read from prebuilt JSON
-// files under data/, and AI grading is unavailable (it needs the local app).
+// files under data/, and AI grading runs in the browser (see browser-ai.js).
+import * as browserAi from "./browser-ai.js";
+
 export const STATIC = document.querySelector('meta[name="ged-mode"]')?.content === "static";
 
 async function req(method, url, body) {
@@ -46,17 +48,13 @@ export async function test(kind, subject, id) {
   return testCache.get(key);
 }
 
-function noServer() {
-  const e = new Error("AI grading needs the GED Study app running on your computer.");
-  e.status = 501;
-  return Promise.reject(e);
-}
-
 export const ai = STATIC
   ? {
-      status: async () => ({ static: true, connected: false, providers: {} }),
-      configure: noServer, setKey: noServer, models: noServer, test: noServer,
-      loginStart: noServer, loginCode: noServer, loginCancel: noServer, loginState: noServer,
+      status: browserAi.status,
+      configure: browserAi.configure,
+      setKey: browserAi.setKey,
+      models: browserAi.listModels,
+      test: browserAi.testConnection,
     }
   : {
       status: () => req("GET", "api/ai/status"),
@@ -70,8 +68,13 @@ export const ai = STATIC
       loginState: () => req("GET", "api/ai/login"),
     };
 
-export const grade = (subject, testId, questionId, answer) =>
-  STATIC ? noServer() : req("POST", "api/grade", { kind: "written", subject, testId, questionId, answer });
+// Grade a typed answer. The server looks the question up itself; in the static build the
+// browser grades with the already-loaded test.
+export const grade = (subject, testId, questionId, answer, { test, question } = {}) =>
+  STATIC ? browserAi.grade(test, question, answer) : req("POST", "api/grade", { kind: "written", subject, testId, questionId, answer });
+
+// Subscription hand-off (static build only): the grading request to open in Claude or ChatGPT.
+export const handoff = browserAi.handoff;
 
 // Where to send people who want the full app (AI grading). Shown on the static site.
 export const REPO_URL = "https://github.com/GuitarMusashi616/ged-study";

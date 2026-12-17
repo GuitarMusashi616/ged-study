@@ -282,6 +282,11 @@ math { font-size: 1.08em; }
 .answer-box.essay textarea { min-height: 420px; }
 .wordcount { font-size: .85rem; color: var(--ink-3); }
 .grade-card { border: 1.5px solid var(--line-strong); border-radius: 12px; padding: 1rem 1.2rem; background: var(--surface); margin-top: 1rem; }
+.grade-card.handoff { display: grid; gap: .75rem; border-color: var(--accent); }
+.grade-card.handoff .steps { margin: 0; padding-left: 1.3rem; }
+.grade-card.handoff .steps li + li { margin-top: .35rem; }
+.paste-reply { min-height: 130px; font-family: var(--mono); font-size: .88rem; line-height: 1.45; }
+.disclosure .paste-reply { margin-top: .5rem; min-height: 180px; }
 .grade-score { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; margin-bottom: .6rem; }
 .grade-score .pts { font-size: 2rem; font-weight: 700; }
 .trait-table { width: 100%; border-collapse: collapse; margin: .6rem 0; }
@@ -301,7 +306,7 @@ details.disclosure > summary { cursor: pointer; font-weight: 700; padding: .5rem
 @keyframes spin { to { transform: rotate(360deg); } }
 
 /* ---------- settings ---------- */
-.provider { display: grid; gap: .6rem; grid-template-columns: minmax(0, 1fr); min-width: 0; }
+.provider { display: grid; gap: .6rem; grid-template-columns: minmax(0, 1fr); min-width: 0; align-content: start; }
 .provider select { width: 100%; max-width: 100%; min-width: 0; text-overflow: ellipsis; }
 .provider.is-active { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft), var(--shadow); }
 .provider-head { display: flex; gap: .6rem; align-items: center; flex-wrap: wrap; }

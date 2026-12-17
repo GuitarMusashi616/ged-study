@@ -6,6 +6,7 @@ import { written as store } from "./store.js";
 import { renderPassage, sourceLine, workLayout } from "./question.js";
 import { toolButtons, closeTools } from "./tools.js";
 import { subjectName, SUBJECT_INFO, SUBJECT_ORDER, errorBox } from "./common.js";
+import { parseJsonLoose, looksLikeGrade, normalizeResult } from "./grade-core.js";
 
 let cleanup = null;
 export function teardown() {
@@ -25,12 +26,9 @@ async function aiStatus() {
 function connectBanner(st) {
   if (st.connected) {
     const p = st.providers[st.active];
-    return h("div", { class: "callout info" }, h("p", {}, h("b", {}, "AI grading is on. "), `Graded by ${p.label} (${p.model}). `, h("a", { href: "#/settings" }, "Change")));
-  }
-  if (st.static) {
-    return h("div", { class: "callout info" },
-      h("p", {}, h("b", {}, "AI grading isn't available on the web version. "), "You can still write answers and compare them with the model answer and scoring guide. To have an AI grade your answers with your Claude or ChatGPT subscription or an API key, run GED Study on your own computer."),
-      h("a", { class: "btn small", href: api.REPO_URL + "#run-it-on-your-computer", target: "_blank", rel: "noopener" }, "How to run it locally"));
+    return h("div", { class: "callout info" }, h("p", {}, h("b", {}, "AI grading is on. "),
+      p.kind === "chat" ? `Graded with your ${p.label} (opens ${p.app} in a new tab). ` : `Graded by ${p.label} (${p.model}). `,
+      h("a", { href: "#/settings" }, "Change")));
   }
   return h("div", { class: "callout warn" },
     h("p", {}, h("b", {}, "Connect an AI to get your answers graded. "), "Use your Claude or ChatGPT subscription, or an API key. Until then you can still write answers and compare them with the model answer yourself."),
@@ -121,25 +119,23 @@ export async function writtenQuestion(main, { subject, id, qid }) {
   }
   cleanup = () => { clearInterval(interval); clearTimeout(saveT); const s = store.get(subject, id, qid); s.draft = ta.value; store.set(subject, id, qid, s); };
 
+  const chat = st.connected && st.providers[st.active].kind === "chat" ? st.active : null;
+  const chatApp = chat ? st.providers[chat].app : null;
   const resultSlot = h("div");
   const answerKey = h("div");
-  const gradeBtn = h("button", { class: "btn primary", disabled: !st.connected, title: st.connected ? "" : st.static ? "Run the app on your computer to use AI grading" : "Connect an AI in Settings first" }, st.connected ? "Submit for AI grading" : st.static ? "AI grading: local app only" : "AI grading: connect in Settings");
+  const gradeBtn = h("button", { class: "btn primary", disabled: !st.connected, title: st.connected ? "" : "Connect an AI in Settings first" },
+    !st.connected ? "AI grading: connect in Settings" : chat ? `Grade with ${chatApp} ↗` : "Submit for AI grading");
   const showKeyBtn = h("button", { class: "btn ghost" }, "Show model answer");
   gradeBtn.addEventListener("click", async () => {
     if (busy) return;
     if (!ta.value.trim()) { ta.focus(); return; }
+    if (chat) { startHandoff(); return; }
     busy = true;
     gradeBtn.disabled = true;
     fill(resultSlot, h("div", { class: "grade-card" }, h("span", { class: "spinner" }), " Grading your answer… this usually takes 5–20 seconds."));
     try {
-      const r = await api.grade(subject, id, qid, ta.value);
-      const s = store.get(subject, id, qid);
-      s.attempts = [{ ...r, date: new Date().toISOString(), answer: ta.value }, ...(s.attempts || [])].slice(0, 10);
-      s.draft = ta.value;
-      store.set(subject, id, qid, s);
-      fill(resultSlot, gradeCard(q, r));
-      showKey();
-      resultSlot.scrollIntoView({ behavior: "smooth", block: "start" });
+      const r = await api.grade(subject, id, qid, ta.value, { test, question: q });
+      saveAndShow(r, ta.value);
     } catch (e) {
       fill(resultSlot, h("div", { class: "callout bad" }, h("p", {}, h("b", {}, "Couldn't grade: "), e.message), e.status === 409 || e.status === 401 ? h("a", { class: "btn small", href: "#/settings" }, "Open Settings") : null));
     } finally {
@@ -147,6 +143,63 @@ export async function writtenQuestion(main, { subject, id, qid }) {
       gradeBtn.disabled = false;
     }
   });
+  function saveAndShow(r, answer) {
+    const s = store.get(subject, id, qid);
+    s.attempts = [{ ...r, date: new Date().toISOString(), answer }, ...(s.attempts || [])].slice(0, 10);
+    s.draft = answer;
+    store.set(subject, id, qid, s);
+    fill(resultSlot, gradeCard(q, r));
+    showKey();
+    resultSlot.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  // Subscription grading: open Claude or ChatGPT with the request, then take the pasted reply.
+  // Runs inside the click handler so the new tab isn't blocked as a pop-up.
+  function startHandoff() {
+    const answer = ta.value;
+    const ho = api.handoff(chat, test, q, answer);
+    window.open(ho.url, "_blank", "noopener,noreferrer");
+    const copyMsg = h("span", { class: "small muted" });
+    const copy = async () => {
+      try { await navigator.clipboard.writeText(ho.prompt); copyMsg.textContent = "✓ Copied"; }
+      catch { copyMsg.textContent = "Couldn't copy automatically. Open “Show the grading request” below and copy it."; }
+    };
+    copy();
+    const reply = h("textarea", { class: "paste-reply", "aria-label": `${ho.app}'s reply`, placeholder: `Paste ${ho.app}'s whole reply here…`, spellcheck: "false" });
+    const err = h("p", { class: "small", style: { color: "var(--bad)", margin: 0 }, role: "alert" });
+    const show = () => {
+      err.textContent = "";
+      let data;
+      try { data = parseJsonLoose(reply.value); } catch { data = null; }
+      if (!looksLikeGrade(q, data)) {
+        err.textContent = reply.value.trim()
+          ? `That doesn't look like the grading reply. In ${ho.app}, use the copy button under its reply (or copy all of it) and paste it here.`
+          : `Paste ${ho.app}'s reply first.`;
+        reply.focus();
+        return;
+      }
+      saveAndShow(normalizeResult(q, data, { provider: chat, model: `${ho.app} (your subscription)` }), answer);
+    };
+    fill(resultSlot, h("section", { class: "grade-card handoff", "aria-live": "polite" },
+      h("h3", { style: { margin: 0 } }, `Grade with ${ho.app}`),
+      h("ol", { class: "tight steps" },
+        h("li", {}, ho.prefilled
+          ? `${ho.app} opened in a new tab with your answer and the scoring guide filled in. Send the message. (If the message box is empty, paste: the request is copied.)`
+          : `${ho.app} opened in a new tab. Paste into the message box (the grading request is copied) and send it.`),
+        h("li", {}, `When ${ho.app} replies, copy the whole reply and paste it below.`)),
+      h("div", { class: "row" },
+        h("a", { class: "btn small", href: ho.url, target: "_blank", rel: "noopener noreferrer" }, `Open ${ho.app} again ↗`),
+        h("button", { class: "btn small ghost", type: "button", onclick: copy }, "Copy the request again"), copyMsg),
+      reply,
+      err,
+      h("div", { class: "row" },
+        h("button", { class: "btn primary", type: "button", onclick: show }, "Show my score"),
+        h("button", { class: "btn ghost small", type: "button", onclick: () => clear(resultSlot) }, "Cancel")),
+      h("details", { class: "disclosure" }, h("summary", {}, "Show the grading request"),
+        h("textarea", { class: "paste-reply", readonly: true, "aria-label": "Grading request", onfocus: (e) => e.target.select() }, ho.prompt))));
+    resultSlot.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
   function showKey() {
     showKeyBtn.remove();
     fill(answerKey, keyPanel(q));
@@ -166,9 +219,7 @@ export async function writtenQuestion(main, { subject, id, qid }) {
         h("div", { class: "stem" }, sanitize(q.html)),
         h("div", { class: "answer-box" + (isEssay ? " essay" : "") }, ta),
         h("div", { class: "runner-actions static" }, gradeBtn, showKeyBtn, h("span", { class: "spacer" }), wc),
-        st.connected ? null : st.static
-          ? h("p", { class: "small muted" }, "AI grading works when you ", h("a", { href: api.REPO_URL + "#run-it-on-your-computer", target: "_blank", rel: "noopener" }, "run GED Study on your computer"), ". Use “Show model answer” to check yourself.")
-          : h("p", { class: "small muted" }, h("a", { href: "#/settings" }, "Connect Claude, ChatGPT, or an API key"), " to turn on AI grading."),
+        st.connected ? null : h("p", { class: "small muted" }, h("a", { href: "#/settings" }, "Connect Claude, ChatGPT, or an API key"), " to turn on AI grading."),
         resultSlot,
         answerKey,
         saved.attempts?.length ? h("details", { class: "disclosure" }, h("summary", {}, `Past attempts (${saved.attempts.length})`),

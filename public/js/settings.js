@@ -35,9 +35,13 @@ export async function settingsPage(main) {
           h("button", { class: "btn danger small", onclick: () => { if (confirm("Erase all saved progress, results and written drafts in this browser? AI connection settings are kept.")) { resetAll(); applyTheme(); alert("Progress erased."); } } }, "Reset all progress")))),
     h("section", { class: "section" },
       h("h2", {}, "AI grading for written answers"),
-      h("p", { class: "muted", style: { maxWidth: "75ch" } }, "Written-answer and essay questions are graded by an AI that compares your answer with the scoring guide and model answer.", api.STATIC ? null : " Connect one of these options. Subscriptions use the Claude Code or Codex app installed on this computer, so grading counts against your plan's usage, not a separate bill. A fast, light model is used by default; you can change it below."),
+      h("p", { class: "muted", style: { maxWidth: "75ch" } }, "Written-answer and essay questions are graded by an AI that compares your answer with the scoring guide and model answer.", api.STATIC
+        ? " Pick one. With a Claude or ChatGPT subscription, the site opens Claude or ChatGPT with your answer and the scoring guide ready to send, and you paste the reply back here. It counts against your plan's usage, not a separate bill. With an API key, grading happens right on this page using a fast, light model by default (you can change it)."
+        : " Connect one of these options. Subscriptions use the Claude Code or Codex app installed on this computer, so grading counts against your plan's usage, not a separate bill. A fast, light model is used by default; you can change it below."),
       aiSlot,
-      api.STATIC ? null : h("p", { class: "small muted" }, "API keys are stored only on this computer, in data/settings.json, and are never sent to the web page. Only the question, the scoring guide and your answer are sent to the AI provider you choose.")));
+      h("p", { class: "small muted", style: { maxWidth: "75ch", marginTop: "1rem" } }, api.STATIC
+        ? "An API key you save here stays in this browser and is sent only to Anthropic or OpenAI, never to this site. On a shared or public computer, untick “Remember on this device” so the key is forgotten when you close the tab, and set a monthly spending limit on your API account. Only the question, the scoring guide and your answer are sent to the AI."
+        : "API keys are stored only on this computer, in data/settings.json, and are never sent to the web page. Only the question, the scoring guide and your answer are sent to the AI provider you choose.")));
   await drawAi(aiSlot);
 }
 
@@ -54,13 +58,7 @@ async function drawAi(slot, st) {
     return;
   }
   clear(slot);
-  if (st.static) {
-    slot.append(h("div", { class: "callout info" },
-      h("p", {}, h("b", {}, "You're using the web version. "), "AI grading signs in through the Claude Code or Codex app on your computer, or uses an API key stored on your computer, so it only works when you run GED Study locally. It takes a few minutes: install Node.js, download the project, then run ", h("code", {}, "npm install"), " and ", h("code", {}, "npm start"), "."),
-      h("a", { class: "btn small", href: api.REPO_URL + "#run-it-on-your-computer", target: "_blank", rel: "noopener" }, "Setup instructions")));
-    return;
-  }
-  const order = ["claude-cli", "codex-cli", "anthropic", "openai"];
+  const order = st.static ? ["claude-chat", "chatgpt-chat", "anthropic", "openai"] : ["claude-cli", "codex-cli", "anthropic", "openai"];
   for (const id of order) slot.append(providerCard(id, st.providers[id], st, slot));
   if (st.login && ["starting", "waiting", "verifying"].includes(st.login.state)) pollLogin(slot);
 }
@@ -69,9 +67,10 @@ function providerCard(id, p, st, slot) {
   const active = st.active === id;
   const card = h("section", { class: "card provider" + (active ? " is-active" : "") });
   const ready = p.ready;
-  const statusText = id.endsWith("-cli")
+  const statusText = p.kind === "chat" ? "Nothing to install. Grading opens in a new tab"
+    : id.endsWith("-cli")
     ? !p.installed ? "Not installed on this computer" : p.loggedIn ? `Signed in${p.method ? " (" + p.method + (p.plan ? ", " + p.plan : "") + ")" : ""}` : "Installed, not signed in"
-    : p.keySet ? `Key saved (${p.keyHint})` : "No key saved";
+    : p.keySet ? `Key saved${st.static ? (p.remembered ? " in this browser" : " until you close this tab") : ""} (${p.keyHint})` : "No key saved";
   card.append(
     h("div", { class: "provider-head" },
       h("span", { class: "status-dot " + (ready ? "ok" : "off"), "aria-hidden": "true" }),
@@ -79,7 +78,10 @@ function providerCard(id, p, st, slot) {
       active ? h("span", { class: "tag real" }, "In use") : null),
     h("p", { class: "small muted", style: { margin: 0 } }, `${p.via} · ${statusText}`));
 
-  if (id === "claude-cli" && !p.installed) {
+  if (p.kind === "chat") {
+    card.append(h("p", { class: "small", style: { margin: 0 } }, `Uses the ${p.app === "Claude" ? "Claude Pro or Max" : "ChatGPT Plus or Pro"} plan you're already signed in to. When you submit an answer, ${p.app} opens with the grading request ready to send (it's also copied, so you can paste it if the box is empty). Send it, copy ${p.app}'s reply, and paste it back here to see your score.`),
+      h("p", { class: "small muted", style: { margin: 0 } }, `Why not a sign-in button? ${p.app === "Claude" ? "Anthropic" : "OpenAI"} doesn't let websites like this one sign in to your subscription for you, so the site hands the work to the ${p.app} app instead. Your login stays between you and ${p.app}.`));
+  } else if (id === "claude-cli" && !p.installed) {
     card.append(h("p", { class: "small" }, "Install Claude Code (", h("a", { href: "https://claude.com/claude-code", target: "_blank", rel: "noopener" }, "claude.com/claude-code"), "), then come back and sign in with your Claude Pro or Max account."));
   } else if (id === "codex-cli" && !p.installed) {
     card.append(h("p", { class: "small" }, "Install the Codex CLI (", h("span", { class: "kbd" }, "npm i -g @openai/codex"), "), then come back and sign in with your ChatGPT account."));
@@ -93,18 +95,24 @@ function providerCard(id, p, st, slot) {
   if (id === "anthropic" || id === "openai") {
     const input = h("input", { type: "password", autocomplete: "off", spellcheck: "false", placeholder: id === "anthropic" ? "sk-ant-…" : "sk-…", "aria-label": `${p.label}` });
     const msg = h("span", { class: "small" });
+    const remember = st.static ? h("input", { type: "checkbox", checked: p.keySet ? p.remembered : true }) : null;
     card.append(h("div", { class: "row" }, input,
       h("button", { class: "btn", onclick: async () => {
-        try { msg.textContent = ""; const ns = await api.ai.setKey(id, input.value); input.value = ""; drawAi(slot, ns); }
+        try { msg.textContent = ""; const ns = await api.ai.setKey(id, input.value, { remember: remember ? remember.checked : true }); input.value = ""; drawAi(slot, ns); }
         catch (e) { msg.textContent = e.message; msg.style.color = "var(--bad)"; }
       } }, "Save key"),
       p.keySet ? h("button", { class: "btn ghost small danger", onclick: async () => drawAi(slot, await api.ai.setKey(id, "")) }, "Remove") : null), msg,
+      remember ? h("label", { class: "switch small" }, remember, "Remember on this device") : null,
       h("p", { class: "small muted", style: { margin: 0 } }, id === "anthropic"
         ? ["Create a key at ", h("a", { href: "https://platform.claude.com/settings/keys", target: "_blank", rel: "noopener" }, "platform.claude.com"), ". Uses pay-as-you-go API billing."]
         : ["Create a key at ", h("a", { href: "https://platform.openai.com/api-keys", target: "_blank", rel: "noopener" }, "platform.openai.com"), ". Uses pay-as-you-go API billing."]));
   }
 
-  if (ready) {
+  if (ready && p.kind === "chat") {
+    card.append(h("div", { class: "row" },
+      active ? h("button", { class: "btn ghost small", onclick: async () => drawAi(slot, await api.ai.configure(null)) }, "Turn off")
+        : h("button", { class: "btn primary", onclick: async () => drawAi(slot, await api.ai.configure(id)) }, "Use for grading")));
+  } else if (ready) {
     const sel = h("select", { "aria-label": "Model", onchange: async (e) => drawAi(slot, await api.ai.configure(id, e.target.value)) },
       modelOptions(p));
     const row = h("div", { class: "row" }, h("label", { class: "field", style: { margin: 0, flex: "1" } }, h("span", {}, "Model"), sel));

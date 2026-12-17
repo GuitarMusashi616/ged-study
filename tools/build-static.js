@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Builds a static copy of the site into dist/ for GitHub Pages (or any static host).
-// Practice tests, Learn mode, AI-generated tests and written prompts all work there;
-// AI grading needs the local server (npm start) and is turned off in this build.
+// Everything works there. AI grading runs in the browser: with the student's own API key
+// (sent only to Anthropic or OpenAI) or by handing the request to their Claude/ChatGPT app.
 // Usage: node tools/build-static.js [outDir]
 import { cp, mkdir, readFile, rm, writeFile, readdir } from "node:fs/promises";
 import path from "node:path";
@@ -39,7 +39,24 @@ for (const t of tests) {
 const indexFile = path.join(OUT, "index.html");
 const html = await readFile(indexFile, "utf8");
 if (!html.includes('<meta name="ged-mode" content="server">')) throw new Error("index.html is missing the ged-mode meta tag");
-await writeFile(indexFile, html.replace('<meta name="ged-mode" content="server">', '<meta name="ged-mode" content="static">'));
+if (!html.includes('<meta charset="utf-8">')) throw new Error("index.html is missing the charset meta tag (the security policy goes after it)");
+// GitHub Pages can't send security headers, so set the policy in the page. The only outside
+// hosts the page may talk to are the two AI APIs, which limits where an API key could ever go.
+const CSP = [
+  "default-src 'self'",
+  "script-src 'self'",
+  "style-src 'self'",
+  "img-src 'self' data:",
+  "font-src 'self'",
+  "connect-src 'self' https://api.anthropic.com https://api.openai.com",
+  "manifest-src 'self'",
+  "object-src 'none'",
+  "base-uri 'none'",
+  "form-action 'self'",
+].join("; ");
+await writeFile(indexFile, html
+  .replace('<meta name="ged-mode" content="server">', '<meta name="ged-mode" content="static">')
+  .replace('<meta charset="utf-8">', `<meta charset="utf-8">\n  <meta http-equiv="Content-Security-Policy" content="${CSP}">\n  <meta name="referrer" content="no-referrer">`));
 await writeFile(path.join(OUT, ".nojekyll"), "");
 
 console.log(`Static site written to ${path.relative(ROOT, OUT) || "."}/ (${n} tests).`);
