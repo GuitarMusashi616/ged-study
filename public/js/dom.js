@@ -114,7 +114,11 @@ export function textOf(html) {
 
 export function fmtDate(iso) {
   try {
-    return new Date(iso).toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" });
+    // A bare "YYYY-MM-DD" is parsed as UTC midnight, which shows as the day before in the
+    // Americas. Treat it as a local calendar date instead.
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || "");
+    const d = m ? new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3])) : new Date(iso);
+    return d.toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" });
   } catch {
     return "";
   }
