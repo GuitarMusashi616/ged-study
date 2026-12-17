@@ -11,7 +11,7 @@
     "start": "node server/index.js",
     "dev": "node --watch server/index.js",
     "validate": "node tools/validate.js",
-    "test": "node --test test/",
+    "test": "node --test \"test/*.test.js\"",
     "build": "node tools/build-static.js"
   },
   "dependencies": {
