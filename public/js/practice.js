@@ -1,5 +1,6 @@
 // Practice-test runner (real and AI-generated tests) and the results page.
 import { h, clear, fmtDuration, announce, fill, focusMode, shuffle } from "./dom.js";
+import { setLearnOrder } from "./learn.js";
 import * as api from "./api.js";
 import { prefs, sessions, results, learn as learnStore } from "./store.js";
 import { isAnswered, isCorrect, summarize, scoreBand, responseLabel, answerLabel } from "./grading.js";
@@ -37,6 +38,7 @@ function startScreen(main, test, saved) {
   const startLabel = saved ? "Start a new attempt" : "Start test";
   const start = h("button", { class: "btn primary big", onclick: () => {
     if (learnInput.checked) {
+      setLearnOrder(test, shuffleInput.checked);
       go(`#/learn/${test.kind}/${test.subject}/${test.id}`);
       return;
     }
@@ -49,7 +51,6 @@ function startScreen(main, test, saved) {
       radio("fb", "instant", feedback === "instant", "Tell me right away", "See if you got it right, and why, after each question. Your score updates as you go.", () => (feedback = "instant")),
       radio("fb", "end", feedback === "end", "Save feedback for the end", "Like the real test: no right/wrong until you finish. Then you see your score and every explanation.", () => (feedback = "end"))));
   const practiceOptions = h("div", {},
-    h("p", {}, h("label", { class: "switch" }, shuffleInput, "Shuffle question order")),
     h("label", { class: "switch" }, h("input", { type: "checkbox", checked: timed, onchange: (e) => (timed = e.target.checked) }), minutes ? `Show a ${minutes}-minute countdown` : "Show a timer"),
     h("p", { class: "small muted", style: { marginTop: ".6rem" } }, "The timer is only a guide; you can keep working after time runs out."),
     test.subject === "math" ? h("p", { class: "small muted" }, "A calculator and the formula sheet are available during the test.") : null,
@@ -69,14 +70,15 @@ function startScreen(main, test, saved) {
         h("button", { class: "btn primary", onclick: () => runTest(main, test, saved) }, "Resume"),
         h("button", { class: "btn", onclick: () => { sessions.clear(test); startScreen(main, test, null); } }, "Start over"))) : null,
     h("div", { class: "grid cols-2" },
-      feedbackCard,
-      h("section", { class: "card" },
-        h("h2", {}, "Options"),
+      h("section", { class: "card test-options" },
+        h("h2", {}, "Test options"),
+        h("label", { class: "switch" }, shuffleInput, "Shuffle question order"),
         h("label", { class: "switch" }, learnInput, "Learn mode"),
         h("details", { class: "disclosure" },
           h("summary", {}, "How Learn mode works"),
-          h("p", { class: "small" }, "Answer questions in random order and get feedback after each one. Missed questions return in the next round until you’ve answered every question correctly.")),
-        practiceOptions)),
+          h("p", { class: "small" }, "Get feedback after each question. Repeat only the questions you missed until you get them all right. Each round follows test order unless you turn on shuffle.")),
+        practiceOptions),
+      feedbackCard),
     h("div", { class: "row", style: { marginTop: "1.4rem" } }, start),
   );
 }
@@ -88,6 +90,7 @@ function radio(name, value, checked, title, desc, onpick) {
 function newSession(test, feedback, timed, shuffled) {
   const ids = test.questions.map((q) => q.id);
   return {
+    shuffled,
     order: shuffled ? shuffle(ids) : ids,
     index: 0,
     responses: {},
@@ -297,6 +300,7 @@ function runTest(main, test, s) {
       date: new Date().toISOString(),
       mode: "test",
       feedback: s.feedback,
+      shuffled: s.shuffled,
       durationMs: Math.round(s.elapsedMs),
       responses: s.responses,
       ...sum,
@@ -408,6 +412,6 @@ export async function resultsPage(main, stamp) {
 
 function drillMissed(r) {
   const t = { kind: r.kind, subject: r.subject, id: r.id };
-  learnStore.set(t, { subset: r.missed.slice(), fresh: true });
+  learnStore.set(t, { subset: r.missed.slice(), fresh: true, shuffled: Boolean(r.shuffled) });
   go(`#/learn/${r.kind}/${r.subject}/${r.id}`);
 }

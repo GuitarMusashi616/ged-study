@@ -1,5 +1,4 @@
-// Learn mode, in the spirit of Quizlet: questions come in random order; anything you miss comes
-// back in the next round, and rounds continue until you've answered every question correctly.
+// Missed questions return each round until every question has been answered correctly.
 import { h, clear, shuffle, announce, fill, focusMode } from "./dom.js";
 import * as api from "./api.js";
 import { learn as store, results } from "./store.js";
@@ -15,25 +14,51 @@ export function teardown() {
   closeTools();
 }
 
-function freshState(test, subset) {
+function roundOrder(pool, ids, shuffled) {
+  if (shuffled) return shuffle(ids);
+  const included = new Set(ids);
+  return pool.filter((id) => included.has(id));
+}
+
+export function setLearnOrder(test, shuffled) {
+  const state = store.get(test);
+  if (!state?.pool || state.fresh) {
+    store.set(test, { fresh: true, subset: state?.subset, shuffled });
+    return;
+  }
+  if (state.shuffled === shuffled) return;
+  // Keep completed questions and any answer currently on screen in place.
+  const keepCurrent = state.current?.revealed || state.current?.response != null;
+  const offset = state.pos + (keepCurrent ? 1 : 0);
+  const remaining = roundOrder(state.pool, state.queue.slice(offset), shuffled);
+  state.queue = state.queue.slice(0, offset).concat(remaining);
+  state.shuffled = shuffled;
+  store.set(test, state);
+}
+
+function freshState(test, subset, shuffled = false) {
   const ids = test.questions.map((q) => q.id);
   const pool = subset && subset.length ? ids.filter((id) => subset.includes(id)) : ids;
-  return { pool, subset: subset && subset.length ? pool : null, round: 1, queue: shuffle(pool), pos: 0, next: [], mastered: [], stats: {}, roundLog: {}, current: null, done: false, startedAt: new Date().toISOString() };
+  return { pool, subset: subset && subset.length ? pool : null, round: 1, shuffled, queue: roundOrder(pool, pool, shuffled), pos: 0, next: [], mastered: [], stats: {}, roundLog: {}, current: null, done: false, startedAt: new Date().toISOString() };
 }
 
 export async function learnPage(main, { kind, subject, id }) {
   teardown();
   const test = await api.test(kind, subject, id);
   let st = store.get(test);
+  if (st?.pool && st.shuffled == null) {
+    setLearnOrder(test, false);
+    st = store.get(test);
+  }
   if (!st || st.fresh || !Array.isArray(st.pool)) {
-    st = freshState(test, st?.subset);
+    st = freshState(test, st?.subset, st?.shuffled);
     store.set(test, st);
     return run(main, test, st);
   }
   // drop questions that no longer exist (test file edited)
   const known = new Set(test.questions.map((q) => q.id));
   for (const k of ["pool", "queue", "next", "mastered"]) st[k] = st[k].filter((x) => known.has(x));
-  if (!st.pool.length) { st = freshState(test); store.set(test, st); }
+  if (!st.pool.length) { st = freshState(test, null, st.shuffled); store.set(test, st); }
   return intro(main, test, st);
 }
 
@@ -46,8 +71,8 @@ function intro(main, test, st) {
       progress(st),
       h("div", { class: "row" },
         st.done ? null : h("button", { class: "btn primary", onclick: () => run(main, test, st) }, "Keep going"),
-        h("button", { class: "btn", onclick: () => { const ns = freshState(test, null); store.set(test, ns); run(main, test, ns); } }, `Start over with all ${test.questions.length} questions`),
-        st.subset ? h("button", { class: "btn ghost", onclick: () => { const ns = freshState(test, st.subset); store.set(test, ns); run(main, test, ns); } }, `Restart the ${st.subset.length} missed questions`) : null)),
+        h("button", { class: "btn", onclick: () => { const ns = freshState(test, null, st.shuffled); store.set(test, ns); run(main, test, ns); } }, `Start over with all ${test.questions.length} questions`),
+        st.subset ? h("button", { class: "btn ghost", onclick: () => { const ns = freshState(test, st.subset, st.shuffled); store.set(test, ns); run(main, test, ns); } }, `Restart the ${st.subset.length} missed questions`) : null)),
     howItWorks(),
   );
 }
@@ -55,7 +80,7 @@ function intro(main, test, st) {
 function howItWorks() {
   return h("details", { class: "disclosure" }, h("summary", {}, "How Learn mode works"),
     h("ul", { class: "tight" },
-      h("li", {}, "Questions come in random order, and you see right or wrong (and why) after each one."),
+      h("li", {}, "Each round follows test order unless you select shuffle. You get feedback after every question."),
       h("li", {}, "Every question you miss goes into the next round. Questions you get right are learned."),
       h("li", {}, "Rounds keep going, with only the misses, until every question is learned."),
       h("li", {}, "Your progress is saved in this browser, so you can stop and come back anytime.")));
@@ -204,7 +229,7 @@ function run(main, test, st) {
 
   function nextRound() {
     st.round++;
-    st.queue = shuffle(st.next);
+    st.queue = roundOrder(st.pool, st.next, st.shuffled);
     st.next = [];
     st.pos = 0;
     st.roundLog = {};
@@ -222,7 +247,7 @@ function run(main, test, st) {
         h("p", {}, `You answered all ${st.pool.length} questions correctly${st.round > 1 ? ` in ${st.round} rounds` : " on the first try"}.`),
         tough.length ? h("div", {}, h("h2", {}, "Toughest questions"), h("ul", { class: "tight" }, tough.map(([id, v]) => h("li", {}, `${questionSummaryText(byId.get(id) || { html: id }).slice(0, 120)}… (missed ${v.wrong}×)`)))) : null,
         h("div", { class: "row" },
-          h("button", { class: "btn primary", onclick: () => { const ns = freshState(test, null); store.set(test, ns); Object.assign(st, ns); render(); } }, "Learn the whole set again"),
+          h("button", { class: "btn primary", onclick: () => { const ns = freshState(test, null, st.shuffled); store.set(test, ns); Object.assign(st, ns); render(); } }, "Learn the whole set again"),
           h("a", { class: "btn", href: `#/test/${test.kind}/${test.subject}/${test.id}` }, "Take it as a practice test"),
           h("a", { class: "btn ghost", href: `#/subject/${test.subject}` }, "Back to " + subjectName(test.subject))))));
   }
