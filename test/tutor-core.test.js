@@ -99,3 +99,28 @@ test("lookups from a generated explanation include the parent lookup", () => {
   assert.deepEqual(prompt.sourceExplanation, lookup);
   assert.equal(prompt.context.correctAnswer, undefined);
 });
+
+test("context questions use the material and history without giving the tutor answers", () => {
+  const history = [{ ask: "Which trees?", answer: "Fruit trees." }];
+  for (const type of ["choice", "written", "essay"]) {
+    const item = { ...question, type, modelAnswer: "secret", keyPoints: ["secret"] };
+    const { user, schema } = tutorRequest(item, passage, {
+      task: "context-followup", history, ask: "When do they bear fruit?", response: 1, fromFeedback: true,
+    });
+    const prompt = JSON.parse(user);
+    assert.equal(prompt.context.passageHtml, passage);
+    assert.equal(prompt.context.questionHtml, question.html);
+    assert.deepEqual(prompt.history, history);
+    assert.deepEqual(schema.required, ["answer"]);
+    assert.doesNotMatch(user, /secret|correctAnswer|feedbackHtml|studentAnswer/);
+  }
+});
+
+test("written material supports vocabulary help without practice feedback", () => {
+  for (const type of ["written", "essay"]) {
+    const item = { type, html: "Explain the passage." };
+    const input = { task: "word", term: "yield", excerpt: "trees yield fruit" };
+    assert.deepEqual(tutorRequest(item, passage, input).schema.required, ["english", "vietnamese"]);
+    assert.throws(() => tutorRequest(item, passage, { ...input, fromFeedback: true }), { status: 400 });
+  }
+});

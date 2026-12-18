@@ -1,13 +1,16 @@
 // Renders one question (all supported item types) and its feedback panel.
 import { h, sanitize, LETTERS } from "./dom.js";
-import { followupHelp, wordHelp } from "./tutor.js";
+import { contextHelp, followupHelp, wordHelp } from "./tutor.js";
 import { wrongNotes } from "./tutor-core.js";
 import { renderChart } from "./chart.js";
 import { isCorrect, isAnswered, answerLabel } from "./grading.js";
 
 export function renderPassage(test, q) {
   if (!q.passage || !test.passages || !test.passages[q.passage]) return null;
-  return h("article", { class: "passage", tabindex: "0", "aria-label": "Passage" }, sanitize(test.passages[q.passage]));
+  const label = q.type === "essay" ? "Sources" : "Passage";
+  const html = test.passages[q.passage];
+  return h("article", { class: "passage", tabindex: "0", "aria-label": label },
+    contextHelp(test, q, label, html), sanitize(html));
 }
 
 // Lays out a question card next to its passage. On phones and narrow tablets the two can't

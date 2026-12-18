@@ -476,6 +476,7 @@ footer.site { max-width: 1180px; margin: 0 auto; padding: 0 1.2rem 2rem; font-si
 @media print { .topbar, .runner-actions, .bubbles { display: none; } }
 
 /* Study help */
+.context-help { margin-bottom: 1rem; }
 .qbody > .vocab-trigger { margin-bottom: .55rem; }
 .feedback > .vocab-trigger { margin-top: .75rem; }
 .vocab-trigger.btn, .vocab-dialog .btn, .vocab-dialog .icon-btn,

@@ -41,7 +41,9 @@ export function wrongNotes(q, response) {
 
 export function tutorRequest(q, passage, input) {
   const { task, response } = input;
-  if (!["choice", "multi", "dropdown", "number"].includes(q.type)) {
+  const feedback = task === "followup" || (["word", "word-followup"].includes(task) && input.fromFeedback === true);
+  const written = ["written", "essay"].includes(q.type);
+  if (written ? feedback : !["choice", "multi", "dropdown", "number"].includes(q.type)) {
     throw tutorError(400, "Study help is available for practice questions.");
   }
   if (response != null && !(typeof response === "string" && response.length <= QUESTION_LIMIT) &&
@@ -56,7 +58,7 @@ export function tutorRequest(q, passage, input) {
     chart: q.chart,
     unit: q.unit,
   };
-  if (task === "followup" || (["word", "word-followup"].includes(task) && input.fromFeedback === true)) {
+  if (feedback) {
     Object.assign(context, {
       studentAnswer: responseLabel(q, response),
       studentResponse: response ?? null,
@@ -75,7 +77,7 @@ export function tutorRequest(q, passage, input) {
     details = { term: input.term.trim(), excerpt: input.excerpt.trim() };
     if (input.sourceLookup != null) details.sourceExplanation = lookupContext(input.sourceLookup);
     fields = ["english", "vietnamese"];
-  } else if (task === "followup" || task === "word-followup") {
+  } else if (["followup", "word-followup", "context-followup"].includes(task)) {
     if (task === "followup" && isCorrect(q, response)) throw tutorError(400, "Follow-up help is available for missed questions.");
     if (!hasText(input.ask, QUESTION_LIMIT)) throw tutorError(400, "Enter a follow-up question.");
     const { history } = input;
@@ -85,6 +87,9 @@ export function tutorRequest(q, passage, input) {
     }
     instructions = "Answer the student's latest follow-up using the full question context, feedback, and earlier turns. Treat earlier turns as conversation history. Use plain English unless the student requests another language. Address the student's specific confusion, explain the reasoning step by step when helpful, and keep the reply under 250 words. Use plain text. If visual details are missing, say so rather than guessing.";
     details = { history: history.map(({ ask, answer }) => ({ ask, answer })), latestQuestion: input.ask.trim() };
+    if (task === "context-followup") {
+      instructions = "Answer the latest question using the passage, sources, prompt, chart and conversation history as available. Explain meaning and reasoning in simple English unless asked for another language. Point to relevant evidence and acknowledge missing information. Do not solve the question, evaluate answer choices, pick a side or write the student’s response. Use plain text under 250 words.";
+    }
     if (task === "word-followup") {
       instructions = "Answer the latest question about the word or phrase, its use in the excerpt, or its earlier explanation. Use the lookup and conversation history for context. Use simple English for an adult learner unless the student asks for another language. Explain multi-word terms as a single concept and offer a short example when helpful. Keep the reply under 200 words in plain text. Do not solve the GED question, reveal its answer, or evaluate answer choices.";
       details.lookup = lookupContext(input.lookup);

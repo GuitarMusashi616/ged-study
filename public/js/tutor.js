@@ -123,7 +123,7 @@ function wordPicker(groups, select) {
     }));
 }
 
-export function wordHelp(test, q, sources, feedback) {
+export function wordHelp(test, q, sources, feedback, location = "question") {
   const groups = sources.map(([label, content, plain]) => wordGroup(label, plain ? content : textOf(content)));
   if (groups.every(({ words }) => !words.length)) return null;
 
@@ -131,7 +131,7 @@ export function wordHelp(test, q, sources, feedback) {
   const context = { fromFeedback: Boolean(feedback), response: feedback?.response };
   const trigger = h("button", {
     class: "btn small vocab-trigger", type: "button", "aria-haspopup": "dialog",
-    "aria-label": feedback ? "Look up a word or phrase in the explanation" : "Look up a word or phrase in the question",
+    "aria-label": feedback ? "Look up a word or phrase in the explanation" : `Look up a word or phrase in the ${location}`,
     onclick: () => open(),
   }, "Look up a word or phrase");
 
@@ -221,6 +221,12 @@ export function wordHelp(test, q, sources, feedback) {
     dialog.showModal();
   }
   return trigger;
+}
+
+export function contextHelp(test, q, label, html) {
+  return h("div", { class: "context-help" },
+    wordHelp(test, q, [[label, html]], undefined, label.toLowerCase()),
+    tutorConversation(test, q, { task: "context-followup" }));
 }
 
 export function followupHelp(test, q, response) {

@@ -3,6 +3,7 @@
 import { h, clear, sanitize, fmtDuration, fmtDate, fill, focusMode } from "./dom.js";
 import * as api from "./api.js";
 import { written as store } from "./store.js";
+import { contextHelp } from "./tutor.js";
 import { renderPassage, sourceLine, workLayout } from "./question.js";
 import { toolButtons, closeTools } from "./tools.js";
 import { subjectName, SUBJECT_INFO, SUBJECT_ORDER, errorBox } from "./common.js";
@@ -216,6 +217,7 @@ export async function writtenQuestion(main, { subject, id, qid }) {
       h("span", { class: "spacer" }), timerEl, toolButtons(subject)),
     workLayout(passage,
       h("section", { class: "qcard" },
+        contextHelp(test, q, "Prompt", q.html),
         h("div", { class: "stem" }, sanitize(q.html)),
         h("div", { class: "answer-box" + (isEssay ? " essay" : "") }, ta),
         h("div", { class: "runner-actions static" }, gradeBtn, showKeyBtn, h("span", { class: "spacer" }), wc),
