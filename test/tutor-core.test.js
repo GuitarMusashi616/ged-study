@@ -124,3 +124,26 @@ test("written material supports vocabulary help without practice feedback", () =
     assert.throws(() => tutorRequest(item, passage, { ...input, fromFeedback: true }), { status: 400 });
   }
 });
+
+test("written feedback conversations use the graded submission, comments and scoring criteria", () => {
+  const input = {
+    task: "written-followup", answer: "Fruit trees grow.".repeat(100),
+    feedback: "1/2 — Explain when the fruit appears.", ask: "Which detail did I miss?",
+    history: [{ ask: "How did I do?", answer: "You earned one point." }],
+  };
+  for (const type of ["written", "essay"]) {
+    const item = { type, html: "Explain the harvest.", [type === "essay" ? "traits" : "rubric"]: ["Evidence"] };
+    const { user, schema } = tutorRequest(item, passage, input);
+    const { context, history } = JSON.parse(user);
+    assert.equal(context.studentAnswer, input.answer);
+    assert.equal(context.gradingFeedback, input.feedback);
+    assert.equal(context.passageHtml, passage);
+    assert.deepEqual(context.scoringGuide, ["Evidence"]);
+    assert.deepEqual(history, input.history);
+    assert.deepEqual(schema.required, ["answer"]);
+    for (const invalid of [{ feedback: "" }, { answer: "" }, { answer: "x".repeat(20001) }]) {
+      assert.throws(() => tutorRequest(item, passage, { ...input, ...invalid }), { status: 400 });
+    }
+  }
+  assert.throws(() => tutorRequest(question, passage, input), { status: 400 });
+});

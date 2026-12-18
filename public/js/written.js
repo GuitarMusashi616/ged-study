@@ -3,7 +3,7 @@
 import { h, clear, sanitize, fmtDuration, fmtDate, fill, focusMode } from "./dom.js";
 import * as api from "./api.js";
 import { written as store } from "./store.js";
-import { contextHelp } from "./tutor.js";
+import { contextHelp, writtenFeedbackHelp } from "./tutor.js";
 import { renderPassage, sourceLine, workLayout } from "./question.js";
 import { toolButtons, closeTools } from "./tools.js";
 import { subjectName, SUBJECT_INFO, SUBJECT_ORDER, errorBox } from "./common.js";
@@ -135,8 +135,9 @@ export async function writtenQuestion(main, { subject, id, qid }) {
     gradeBtn.disabled = true;
     fill(resultSlot, h("div", { class: "grade-card" }, h("span", { class: "spinner" }), " Grading your answer… this usually takes 5–20 seconds."));
     try {
-      const r = await api.grade(subject, id, qid, ta.value, { test, question: q });
-      saveAndShow(r, ta.value);
+      const answer = ta.value;
+      const r = await api.grade(subject, id, qid, answer, { test, question: q });
+      saveAndShow(r, answer);
     } catch (e) {
       fill(resultSlot, h("div", { class: "callout bad" }, h("p", {}, h("b", {}, "Couldn't grade: "), e.message), e.status === 409 || e.status === 401 ? h("a", { class: "btn small", href: "#/settings" }, "Open Settings") : null));
     } finally {
@@ -147,9 +148,9 @@ export async function writtenQuestion(main, { subject, id, qid }) {
   function saveAndShow(r, answer) {
     const s = store.get(subject, id, qid);
     s.attempts = [{ ...r, date: new Date().toISOString(), answer }, ...(s.attempts || [])].slice(0, 10);
-    s.draft = answer;
+    s.draft = ta.value;
     store.set(subject, id, qid, s);
-    fill(resultSlot, gradeCard(q, r));
+    fill(resultSlot, gradeCard(test, q, r, answer));
     showKey();
     resultSlot.scrollIntoView({ behavior: "smooth", block: "start" });
   }
@@ -233,7 +234,7 @@ export async function writtenQuestion(main, { subject, id, qid }) {
       { key: `written/${id}/${qid}`, passageKey: `written/${id}/${q.passage || qid}`, labels: isEssay ? ["Sources", "Your essay"] : ["Passage", "Your answer"] }));
 }
 
-function gradeCard(q, r) {
+function gradeCard(test, q, r, answer) {
   const pct = r.maxScore ? r.score / r.maxScore : 0;
   const cls = pct >= 0.99 ? "real" : pct === 0 ? "bad" : "warn";
   return h("section", { class: "grade-card", "aria-live": "polite" },
@@ -247,6 +248,7 @@ function gradeCard(q, r) {
       h("tbody", {}, r.traits.map((t) => h("tr", {}, h("td", {}, `${t.trait}. ${t.name}`), h("td", { class: "tscore" }, `${t.score}/2`), h("td", {}, t.comment))))) : null,
     r.strengths?.length ? h("div", {}, h("b", {}, "What you did well"), h("ul", { class: "tight" }, r.strengths.map((x) => h("li", {}, x)))) : null,
     (r.missing?.length || r.improvements?.length) ? h("div", {}, h("b", {}, r.type === "essay" ? "How to improve" : "Missing or incorrect"), h("ul", { class: "tight" }, (r.missing || r.improvements).map((x) => h("li", {}, x)))) : null,
+    writtenFeedbackHelp(test, q, r, answer),
     r.type === "essay" ? h("p", { class: "small muted" }, "On the real GED the essay is scored 0–6 and counts double within the RLA score. AI scoring is an estimate.") : h("p", { class: "small muted" }, "AI grading is a study aid and can make mistakes. Compare with the model answer below."));
 }
 

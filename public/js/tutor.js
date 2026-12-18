@@ -229,6 +229,23 @@ export function contextHelp(test, q, label, html) {
     tutorConversation(test, q, { task: "context-followup" }));
 }
 
+export function writtenFeedbackHelp(test, q, grade, answer) {
+  const sections = [
+    ["Score", [`${grade.score}/${grade.maxScore}`, grade.level].filter(Boolean).join(" ")],
+    ["Feedback", grade.feedback],
+    ...(grade.traits || []).map((t) => [`Trait ${t.trait}`, `${t.name} (${t.score}/2) — ${t.comment}`]),
+    ["What you did well", grade.strengths?.join("\n")],
+    ["Missing or incorrect", grade.missing?.join("\n")],
+    ["How to improve", grade.improvements?.join("\n")],
+  ].filter(([, text]) => text);
+  return h("div", { class: "context-help" },
+    wordHelp(test, q, sections.map(([label, text]) => [label, text, true]), undefined, "feedback"),
+    tutorConversation(test, q, {
+      task: "written-followup", answer,
+      feedback: sections.map(([label, text]) => `${label}: ${text}`).join("\n"),
+    }));
+}
+
 export function followupHelp(test, q, response) {
   return tutorConversation(test, q, { task: "followup", response });
 }
