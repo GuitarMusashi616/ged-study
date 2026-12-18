@@ -42,8 +42,8 @@ function wordsIn(text) {
   return text.matchAll(/\p{L}[\p{L}\p{M}\p{N}]*(?:[’'\-][\p{L}\p{M}\p{N}]+)*/gu);
 }
 
-function wordGroup(label, text, language = "en") {
-  return { label, text, language, words: [...wordsIn(text)]
+function wordGroup(label, text) {
+  return { label, text, words: [...wordsIn(text)]
     .map((match) => ({ word: match[0], index: match.index }))
     .filter(({ word }) => word.length <= TERM_LIMIT) };
 }
@@ -109,7 +109,7 @@ function wordPicker(groups, select) {
         h("label", { class: "vocab-phrase-mode" }, phraseMode, "Select a phrase"), lookup, clear),
       instructions),
     groups.filter(({ words }) => words.length).map((group) => {
-      const { label, text, words, language } = group;
+      const { label, text, words } = group;
       const content = [];
       let cursor = 0;
       for (const match of words) {
@@ -119,7 +119,7 @@ function wordPicker(groups, select) {
         content.push(text.slice(cursor, index), button);
         cursor = index + word.length;
       }
-      return h("section", {}, h("h3", {}, label), h("div", { class: "vocab-text", lang: language }, content, text.slice(cursor)));
+      return h("section", {}, h("h3", {}, label), h("div", { class: "vocab-text", lang: "en" }, content, text.slice(cursor)));
     }));
 }
 
@@ -195,14 +195,10 @@ export function wordHelp(test, q, sources, feedback) {
           const lookupHere = h("details", { class: "vocab-lookup-here" },
             h("summary", {}, "Look up a word here"),
             wordPicker([wordGroup("English explanation", reply.english)], nested));
-          const translationPicker = wordPicker([wordGroup("Vietnamese explanation", reply.vietnamese, "vi")], nested);
-          translationPicker.hidden = true;
-          lookupHere.append(translationPicker);
           const translation = h("p", { lang: "vi", hidden: true }, reply.vietnamese);
           const toggle = h("button", {
             class: "btn", type: "button", "aria-expanded": "false", onclick: () => {
               translation.hidden = !translation.hidden;
-              translationPicker.hidden = translation.hidden;
               toggle.setAttribute("aria-expanded", String(!translation.hidden));
             },
           }, "Vietnamese / ", h("span", { lang: "vi" }, "Tiếng Việt"));

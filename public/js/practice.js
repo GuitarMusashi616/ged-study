@@ -1,5 +1,5 @@
 // Practice-test runner (real and AI-generated tests) and the results page.
-import { h, clear, fmtDuration, announce, fill, focusMode } from "./dom.js";
+import { h, clear, fmtDuration, announce, fill, focusMode, shuffle } from "./dom.js";
 import * as api from "./api.js";
 import { prefs, sessions, results, learn as learnStore } from "./store.js";
 import { isAnswered, isCorrect, summarize, scoreBand, responseLabel, answerLabel } from "./grading.js";
@@ -28,6 +28,32 @@ function startScreen(main, test, saved) {
   const qs = test.questions;
   const best = results.best(test);
   const minutes = test.timeMinutes;
+  const shuffleInput = h("input", { type: "checkbox" });
+  const learnInput = h("input", { type: "checkbox", onchange: () => {
+    const learning = learnInput.checked;
+    feedbackCard.hidden = practiceOptions.hidden = learning;
+    start.textContent = learning ? "Start Learn mode" : startLabel;
+  } });
+  const startLabel = saved ? "Start a new attempt" : "Start test";
+  const start = h("button", { class: "btn primary big", onclick: () => {
+    if (learnInput.checked) {
+      go(`#/learn/${test.kind}/${test.subject}/${test.id}`);
+      return;
+    }
+    sessions.clear(test);
+    runTest(main, test, newSession(test, feedback, timed, shuffleInput.checked));
+  } }, startLabel);
+  const feedbackCard = h("section", { class: "card" },
+    h("h2", {}, "Feedback"),
+    h("div", { class: "choice-toggle", role: "radiogroup" },
+      radio("fb", "instant", feedback === "instant", "Tell me right away", "See if you got it right, and why, after each question. Your score updates as you go.", () => (feedback = "instant")),
+      radio("fb", "end", feedback === "end", "Save feedback for the end", "Like the real test: no right/wrong until you finish. Then you see your score and every explanation.", () => (feedback = "end"))));
+  const practiceOptions = h("div", {},
+    h("p", {}, h("label", { class: "switch" }, shuffleInput, "Shuffle question order")),
+    h("label", { class: "switch" }, h("input", { type: "checkbox", checked: timed, onchange: (e) => (timed = e.target.checked) }), minutes ? `Show a ${minutes}-minute countdown` : "Show a timer"),
+    h("p", { class: "small muted", style: { marginTop: ".6rem" } }, "The timer is only a guide; you can keep working after time runs out."),
+    test.subject === "math" ? h("p", { class: "small muted" }, "A calculator and the formula sheet are available during the test.") : null,
+    h("p", { class: "small muted kbd-hint" }, "Keyboard: press A–E to choose, Enter to check or go on, ← → to move."));
   fill(main, 
     h("div", { class: "crumbs" }, h("a", { href: "#/" }, "Subjects"), " › ", h("a", { href: `#/subject/${test.subject}` }, subjectName(test.subject))),
     h("div", { class: "page-head" },
@@ -43,20 +69,15 @@ function startScreen(main, test, saved) {
         h("button", { class: "btn primary", onclick: () => runTest(main, test, saved) }, "Resume"),
         h("button", { class: "btn", onclick: () => { sessions.clear(test); startScreen(main, test, null); } }, "Start over"))) : null,
     h("div", { class: "grid cols-2" },
-      h("section", { class: "card" },
-        h("h2", {}, "Feedback"),
-        h("div", { class: "choice-toggle", role: "radiogroup" },
-          radio("fb", "instant", feedback === "instant", "Tell me right away", "See if you got it right, and why, after each question. Your score updates as you go.", () => (feedback = "instant")),
-          radio("fb", "end", feedback === "end", "Save feedback for the end", "Like the real test: no right/wrong until you finish. Then you see your score and every explanation.", () => (feedback = "end")))),
+      feedbackCard,
       h("section", { class: "card" },
         h("h2", {}, "Options"),
-        h("label", { class: "switch" }, h("input", { type: "checkbox", checked: timed, onchange: (e) => (timed = e.target.checked) }), minutes ? `Show a ${minutes}-minute countdown` : "Show a timer"),
-        h("p", { class: "small muted", style: { marginTop: ".6rem" } }, "The timer is only a guide; you can keep working after time runs out."),
-        test.subject === "math" ? h("p", { class: "small muted" }, "A calculator and the formula sheet are available during the test.") : null,
-        h("p", { class: "small muted kbd-hint" }, "Keyboard: press A–E to choose, Enter to check or go on, ← → to move."))),
-    h("div", { class: "row", style: { marginTop: "1.4rem" } },
-      h("button", { class: "btn primary big", onclick: () => { sessions.clear(test); runTest(main, test, newSession(test, feedback, timed)); } }, saved ? "Start a new attempt" : "Start test"),
-      h("a", { class: "btn ghost", href: `#/learn/${test.kind}/${test.subject}/${test.id}` }, "Use Learn mode instead →")),
+        h("label", { class: "switch" }, learnInput, "Learn mode"),
+        h("details", { class: "disclosure" },
+          h("summary", {}, "How Learn mode works"),
+          h("p", { class: "small" }, "Answer questions in random order and get feedback after each one. Missed questions return in the next round until you’ve answered every question correctly.")),
+        practiceOptions)),
+    h("div", { class: "row", style: { marginTop: "1.4rem" } }, start),
   );
 }
 
@@ -64,9 +85,10 @@ function radio(name, value, checked, title, desc, onpick) {
   return h("label", {}, h("input", { type: "radio", name, value, checked, onchange: onpick }), h("span", {}, h("b", {}, title), h("small", {}, desc)));
 }
 
-function newSession(test, feedback, timed) {
+function newSession(test, feedback, timed, shuffled) {
+  const ids = test.questions.map((q) => q.id);
   return {
-    order: test.questions.map((q) => q.id),
+    order: shuffled ? shuffle(ids) : ids,
     index: 0,
     responses: {},
     checked: {},
