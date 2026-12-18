@@ -28,6 +28,8 @@ jobs:
       - run: npm run validate
       - run: npm test
       - run: npm run build
+        env:
+          OPENROUTER_DEMO_API_KEY: ${{ secrets.OPENROUTER_DEMO_API_KEY }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

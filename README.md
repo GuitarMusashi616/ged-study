@@ -18,9 +18,9 @@ Everything works on the website, including AI grading of typed answers. Use your
 - **Typed answers graded by AI.** Short constructed-response prompts in every subject plus full RLA extended-response essays. The AI compares your answer with a scoring guide and a model answer, then gives you a score, what you did well, and what was missing. You can connect:
   - your **Claude** subscription, or
   - your **ChatGPT** subscription, or
-  - an **Anthropic** or **OpenAI API key**.
+  - an **Anthropic**, **OpenAI**, or **OpenRouter API key** (OpenRouter is available on the website).
 
-  A fast, light model is used by default (Claude Haiku / GPT-6-Luna), and you can pick another in Settings.
+  A fast, light model is used by default, and you can pick another in Settings.
 - **Works on phones.** On a phone you get a bottom tab bar, a compact test header that stays at the top, and Check/Next buttons that stay within thumb reach. Reading passages and questions get their own tabs instead of a cramped split screen. The calculator and formula sheet slide up from the bottom. You can add the site to your home screen and it opens like an app.
 - Progress, results and drafts are saved in your browser. There are no accounts, and there's a dark mode.
 
@@ -34,10 +34,13 @@ Open **Settings** on the [live site](https://guitarmusashi616.github.io/ged-stud
 | ChatGPT subscription | Same as Claude, but in ChatGPT. | Counts against your ChatGPT plan |
 | Anthropic API key | Paste a key from [platform.claude.com](https://platform.claude.com/settings/keys). Answers are graded right on the page. | Pay-as-you-go |
 | OpenAI API key | Paste a key from [platform.openai.com](https://platform.openai.com/api-keys). Answers are graded right on the page. | Pay-as-you-go |
+| OpenRouter API key | Paste a key from [openrouter.ai](https://openrouter.ai/keys), click **Save key**, then click **Test connection**. GPT-4.1 Mini is the default. Use **Load compatible models** to choose another. | OpenRouter credits |
 
 Why is there no "Sign in with Claude/ChatGPT" button? Anthropic and OpenAI don't let ordinary websites sign in to your subscription and use it for you. So the site hands the grading request to the Claude or ChatGPT app you're already signed in to. On your own computer, the app can sign in through Claude Code or Codex instead (see below).
 
-API keys on the website stay in your browser and are sent only to Anthropic or OpenAI, never to this site. The page's security policy blocks it from connecting anywhere else. On a shared computer, untick **Remember on this device** so the key is forgotten when you close the tab, and set a spending limit on your API account.
+Visitors can try grading with the shared OpenRouter demo while credits last. Personal API keys are stored in your browser and sent directly to your chosen API provider. Each visitor can save their own key in Settings. On a shared computer, untick **Remember on this device** so the key is forgotten when you close the tab, and set a spending limit on your API account.
+
+The Pages workflow reads the optional `OPENROUTER_DEMO_API_KEY` GitHub Actions secret at build time. When set, the build publishes the demo key in the page and uses it by default for new visitors. Treat this credential as public and use a dedicated, limited key. Remove the secret and redeploy to disable the demo, and revoke the published key to stop its use.
 
 ## Run it on your computer
 

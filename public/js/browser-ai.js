@@ -2,12 +2,14 @@
 //   claude-chat / chatgpt-chat - the student's own Claude or ChatGPT subscription. We open the
 //       Claude or ChatGPT app with the grading request filled in; the student sends it and pastes
 //       the reply back. (Neither company lets a website sign in to a subscription on your behalf.)
-//   anthropic / openai - the student's own API key. The browser calls the provider directly; the
+//   anthropic / openai / openrouter - the student's own API key. The browser calls the provider directly; the
 //       key is kept in this browser only and is sent nowhere except that provider's API.
 // The public API mirrors the local server's /api/ai/* endpoints so the Settings page can share code.
 import { gradingRequest, chatPrompt, normalizeResult, emptyAnswerResult, parseJsonLoose, MAX_ANSWER_CHARS } from "./grade-core.js";
 
 const CFG_KEY = "gedai.config"; // not under "ged." so "Reset all progress" keeps the connection
+const demoKey = globalThis.document?.querySelector('meta[name="ged-openrouter-demo-key"]')?.content || null;
+const defaultProvider = demoKey ? "openrouter" : null;
 const keyName = (p) => `gedai.key.${p}`;
 
 export const PROVIDERS = {
@@ -48,7 +50,17 @@ export const PROVIDERS = {
     defaultModel: "gpt-6-luna",
     models: [{ id: "gpt-6-luna", label: "gpt-6-luna: fast and light (recommended)" }],
   },
+  openrouter: {
+    label: "OpenRouter API key",
+    via: "OpenRouter API",
+    kind: "key",
+    keyPrefix: "sk-or-v1-",
+    defaultModel: "openai/gpt-4.1-mini",
+    models: [{ id: "openai/gpt-4.1-mini", label: "GPT-4.1 Mini (default)" }],
+  },
 };
+
+const MODEL_ID = /^[A-Za-z0-9._:\-\/]{1,80}$/;
 
 function err(status, message) {
   const e = new Error(message);
@@ -61,9 +73,10 @@ function err(status, message) {
 function readCfg() {
   try {
     const c = JSON.parse(localStorage.getItem(CFG_KEY) || "{}");
-    return { provider: typeof c.provider === "string" ? c.provider : null, models: c.models && typeof c.models === "object" ? c.models : {} };
+    const provider = Object.hasOwn(c, "provider") ? c.provider : defaultProvider;
+    return { provider: typeof provider === "string" ? provider : null, models: c.models && typeof c.models === "object" ? c.models : {} };
   } catch {
-    return { provider: null, models: {} };
+    return { provider: defaultProvider, models: {} };
   }
 }
 
@@ -73,6 +86,10 @@ function writeCfg(c) {
 
 function getKey(p) {
   try { return sessionStorage.getItem(keyName(p)) || localStorage.getItem(keyName(p)) || null; } catch { return null; }
+}
+
+function getRequestKey(provider) {
+  return getKey(provider) || (provider === "openrouter" ? demoKey : null);
 }
 
 function keyRemembered(p) {
@@ -103,7 +120,8 @@ export async function status() {
     if (p.kind === "chat") providers[id] = { ...p, ready: true };
     else {
       const k = getKey(id);
-      providers[id] = { ...p, keySet: Boolean(k), keyHint: maskKey(k), remembered: keyRemembered(id), ready: Boolean(k), model: c.models[id] || p.defaultModel };
+      const demo = id === "openrouter" && !k && Boolean(demoKey);
+      providers[id] = { ...p, keySet: Boolean(k), keyHint: maskKey(k), remembered: keyRemembered(id), demo, ready: Boolean(k) || demo, model: c.models[id] || p.defaultModel };
     }
   }
   const active = c.provider && providers[c.provider]?.ready ? c.provider : null;
@@ -119,7 +137,7 @@ export async function configure(provider, model) {
   if (model !== undefined) {
     const p = provider ?? c.provider;
     if (!p || PROVIDERS[p].kind !== "key") throw err(400, "Choose an API-key provider first");
-    if (typeof model !== "string" || !/^[A-Za-z0-9._:\-\/]{1,80}$/.test(model)) throw err(400, "Invalid model name");
+    if (typeof model !== "string" || !MODEL_ID.test(model)) throw err(400, "Invalid model name");
     c.models[p] = model;
   }
   writeCfg(c);
@@ -148,6 +166,7 @@ export async function setKey(provider, key, { remember = true } = {}) {
 
 const ANTHROPIC = "https://api.anthropic.com/v1";
 const OPENAI = "https://api.openai.com/v1";
+const OPENROUTER = "https://openrouter.ai/api/v1";
 const FALLBACK_MODELS = new Set(["claude-opus-5-5", "claude-sonnet-5-5", "claude-fable-5-2", "claude-opus-5"]);
 const TIMEOUT_MS = 120_000;
 
@@ -252,21 +271,47 @@ async function callOpenAI(key, model, system, user, schema) {
   return parseJsonLoose(parts.join(""));
 }
 
+async function callOpenRouter(key, model, system, user, schema) {
+  const { res, data } = await call(`${OPENROUTER}/chat/completions`, {
+    method: "POST",
+    headers: { authorization: `Bearer ${key}`, "content-type": "application/json" },
+    body: JSON.stringify({
+      model,
+      messages: [{ role: "system", content: system }, { role: "user", content: user }],
+      response_format: { type: "json_schema", json_schema: { name: "grade", schema, strict: true } },
+      provider: { require_parameters: true },
+    }),
+  }, "OpenRouter");
+  if (!res.ok || data?.error) {
+    if (res.status === 401) throw err(401, "OpenRouter rejected the API key. Check it in Settings.");
+    if (res.status === 402) throw err(402, "Check your OpenRouter credits and API key spending limit.");
+    if (res.status === 404) throw err(404, "No OpenRouter endpoint is available for this model and request. Pick another model in Settings.");
+    if (res.status === 429) throw err(429, "OpenRouter rate limit hit. Wait a moment and try again.");
+    throw err(res.ok ? 502 : res.status, `OpenRouter: ${apiMessage(data) || `request failed (${res.status})`}`);
+  }
+  const choice = data?.choices?.[0];
+  if (choice?.message?.refusal || choice?.finish_reason === "content_filter") throw err(422, "The model declined to grade this answer.");
+  if (choice?.finish_reason === "length") throw err(502, "The grader's reply was cut off. Try again.");
+  return parseJsonLoose(choice?.message?.content || "");
+}
+
+const callProvider = { anthropic: callAnthropic, openai: callOpenAI, openrouter: callOpenRouter };
+
 async function callModel(system, user, schema) {
   const c = readCfg();
   const provider = c.provider;
   const p = PROVIDERS[provider];
   if (!p) throw err(409, "Connect an AI in Settings to use AI grading.");
   if (p.kind !== "key") throw err(409, `${p.label} grading happens in the ${p.app} app.`);
-  const key = getKey(provider);
+  const key = getRequestKey(provider);
   if (!key) throw err(409, `Add your ${p.label} in Settings.`);
   const model = c.models[provider] || p.defaultModel;
-  const data = provider === "anthropic" ? await callAnthropic(key, model, system, user, schema) : await callOpenAI(key, model, system, user, schema);
+  const data = await callProvider[provider](key, model, system, user, schema);
   return { provider, model, data };
 }
 
 export async function listModels(provider) {
-  const key = getKey(provider);
+  const key = getRequestKey(provider);
   if (!key) throw err(409, "Save a key first.");
   if (provider === "anthropic") {
     const { res, data } = await call(`${ANTHROPIC}/models?limit=100`, { headers: anthropicHeaders(key) }, "Anthropic");
@@ -278,6 +323,15 @@ export async function listModels(provider) {
     if (!res.ok) throw err(res.status, res.status === 401 ? "OpenAI rejected the API key." : `Couldn't list models (${res.status}).`);
     const ids = (data?.data || []).map((m) => m.id).filter((id) => /^(gpt|o\d)/.test(id) && !/audio|realtime|image|tts|transcribe|search/.test(id));
     return { models: ids.sort().map((id) => ({ id, label: id })) };
+  }
+  if (provider === "openrouter") {
+    const { res, data } = await call(`${OPENROUTER}/models`, { headers: { authorization: `Bearer ${key}` } }, "OpenRouter");
+    if (!res.ok) throw err(res.status, res.status === 401 ? "OpenRouter rejected the API key." : `Couldn't list models (${res.status}).`);
+    const models = (data?.data || [])
+      .filter((m) => MODEL_ID.test(m.id) && m.supported_parameters?.includes("structured_outputs"))
+      .map((m) => ({ id: m.id, label: m.name || m.id }))
+      .sort((a, b) => a.label.localeCompare(b.label));
+    return { models };
   }
   throw err(400, "Unknown provider");
 }

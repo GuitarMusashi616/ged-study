@@ -5,6 +5,12 @@ import { prefs, resetAll } from "./store.js";
 import { applyTheme } from "./theme.js";
 import { errorBox } from "./common.js";
 
+const keySettings = {
+  anthropic: { prefix: "sk-ant-", url: "https://platform.claude.com/settings/keys", site: "platform.claude.com" },
+  openai: { prefix: "sk-", url: "https://platform.openai.com/api-keys", site: "platform.openai.com" },
+  openrouter: { prefix: "sk-or-v1-", url: "https://openrouter.ai/keys", site: "openrouter.ai" },
+};
+
 let pollTimer = null;
 export function teardown() {
   clearTimeout(pollTimer);
@@ -40,7 +46,7 @@ export async function settingsPage(main) {
         : " Connect one of these options. Subscriptions use the Claude Code or Codex app installed on this computer, so grading counts against your plan's usage, not a separate bill. A fast, light model is used by default; you can change it below."),
       aiSlot,
       h("p", { class: "small muted", style: { maxWidth: "75ch", marginTop: "1rem" } }, api.STATIC
-        ? "An API key you save here stays in this browser and is sent only to Anthropic or OpenAI, never to this site. On a shared or public computer, untick “Remember on this device” so the key is forgotten when you close the tab, and set a monthly spending limit on your API account. Only the question, the scoring guide and your answer are sent to the AI."
+        ? "An API key you save here stays in this browser and is sent only to the API provider you choose. On a shared or public computer, untick “Remember on this device” so the key is forgotten when you close the tab, and set a monthly spending limit on your API account. Only the question, the scoring guide and your answer are sent to the AI."
         : "API keys are stored only on this computer, in data/settings.json, and are never sent to the web page. Only the question, the scoring guide and your answer are sent to the AI provider you choose.")));
   await drawAi(aiSlot);
 }
@@ -58,7 +64,7 @@ async function drawAi(slot, st) {
     return;
   }
   clear(slot);
-  const order = st.static ? ["claude-chat", "chatgpt-chat", "anthropic", "openai"] : ["claude-cli", "codex-cli", "anthropic", "openai"];
+  const order = st.static ? ["claude-chat", "chatgpt-chat", "anthropic", "openai", "openrouter"] : ["claude-cli", "codex-cli", "anthropic", "openai"];
   for (const id of order) slot.append(providerCard(id, st.providers[id], st, slot));
   if (st.login && ["starting", "waiting", "verifying"].includes(st.login.state)) pollLogin(slot);
 }
@@ -70,7 +76,7 @@ function providerCard(id, p, st, slot) {
   const statusText = p.kind === "chat" ? "Nothing to install. Grading opens in a new tab"
     : id.endsWith("-cli")
     ? !p.installed ? "Not installed on this computer" : p.loggedIn ? `Signed in${p.method ? " (" + p.method + (p.plan ? ", " + p.plan : "") + ")" : ""}` : "Installed, not signed in"
-    : p.keySet ? `Key saved${st.static ? (p.remembered ? " in this browser" : " until you close this tab") : ""} (${p.keyHint})` : "No key saved";
+    : p.keySet ? `Key saved${st.static ? (p.remembered ? " in this browser" : " until you close this tab") : ""} (${p.keyHint})` : p.demo ? "Shared demo key available" : "No key saved";
   card.append(
     h("div", { class: "provider-head" },
       h("span", { class: "status-dot " + (ready ? "ok" : "off"), "aria-hidden": "true" }),
@@ -92,8 +98,10 @@ function providerCard(id, p, st, slot) {
   }
   if (st.login && st.login.provider === id) card.append(loginBox(st.login, slot));
 
-  if (id === "anthropic" || id === "openai") {
-    const input = h("input", { type: "password", autocomplete: "off", spellcheck: "false", placeholder: id === "anthropic" ? "sk-ant-…" : "sk-…", "aria-label": `${p.label}` });
+  const keySetting = keySettings[id];
+  if (keySetting) {
+    if (p.demo) card.append(h("p", { class: "small", style: { margin: 0 } }, "Try grading with the shared demo key while credits last, or save your own key below."));
+    const input = h("input", { type: "password", autocomplete: "off", spellcheck: "false", placeholder: (p.keyPrefix || keySetting.prefix) + "…", "aria-label": `${p.label}` });
     const msg = h("span", { class: "small" });
     const remember = st.static ? h("input", { type: "checkbox", checked: p.keySet ? p.remembered : true }) : null;
     card.append(h("div", { class: "row" }, input,
@@ -103,9 +111,8 @@ function providerCard(id, p, st, slot) {
       } }, "Save key"),
       p.keySet ? h("button", { class: "btn ghost small danger", onclick: async () => drawAi(slot, await api.ai.setKey(id, "")) }, "Remove") : null), msg,
       remember ? h("label", { class: "switch small" }, remember, "Remember on this device") : null,
-      h("p", { class: "small muted", style: { margin: 0 } }, id === "anthropic"
-        ? ["Create a key at ", h("a", { href: "https://platform.claude.com/settings/keys", target: "_blank", rel: "noopener" }, "platform.claude.com"), ". Uses pay-as-you-go API billing."]
-        : ["Create a key at ", h("a", { href: "https://platform.openai.com/api-keys", target: "_blank", rel: "noopener" }, "platform.openai.com"), ". Uses pay-as-you-go API billing."]));
+      h("p", { class: "small muted", style: { margin: 0 } }, "Create a key at ",
+        h("a", { href: keySetting.url, target: "_blank", rel: "noopener" }, keySetting.site), ". Uses pay-as-you-go API billing."));
   }
 
   if (ready && p.kind === "chat") {
@@ -116,13 +123,13 @@ function providerCard(id, p, st, slot) {
     const sel = h("select", { "aria-label": "Model", onchange: async (e) => drawAi(slot, await api.ai.configure(id, e.target.value)) },
       modelOptions(p));
     const row = h("div", { class: "row" }, h("label", { class: "field", style: { margin: 0, flex: "1" } }, h("span", {}, "Model"), sel));
-    if (id === "anthropic" || id === "openai") {
+    if (keySetting) {
       row.append(h("button", { class: "btn small ghost", onclick: async (e) => {
         e.target.disabled = true;
         try { const { models } = await api.ai.models(id); fill(sel, modelOptions({ ...p, models })); }
         catch (err) { alert(err.message); }
         finally { e.target.disabled = false; }
-      } }, "Load all models"));
+      } }, id === "openrouter" ? "Load compatible models" : "Load all models"));
     }
     card.append(row);
     const testMsg = h("span", { class: "small" });
