@@ -393,7 +393,7 @@ function tail(s) {
 export async function callModel(system, user, schema) {
   const s = await readSettings();
   const provider = s.provider;
-  if (!provider) throw httpError(409, "Connect an AI provider in Settings to use AI grading.");
+  if (!provider) throw httpError(409, "Connect an AI provider in Settings.");
   const model = s.models[provider] || PROVIDERS[provider].defaultModel;
   switch (provider) {
     case "claude-cli": return { provider, model, data: await callClaudeCli(model, system, user, schema) };

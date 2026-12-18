@@ -3,9 +3,10 @@ import http from "node:http";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
-import { ROOT, SUBJECTS, listTests, loadTest, isValidRef } from "./content.js";
+import { ROOT, SUBJECTS, listTests, loadTest, isValidRef, findQuestion } from "./content.js";
 import * as ai from "./ai.js";
 import { gradeAnswer } from "./grade.js";
+import { tutorRequest, tutorReply } from "../public/js/tutor-core.js";
 
 const PUBLIC = path.join(ROOT, "public");
 const FONTS = path.join(ROOT, "node_modules", "@fontsource", "atkinson-hyperlegible", "files");
@@ -58,13 +59,13 @@ export function originAllowed(origin, host) {
   return Boolean(origin) && origin.toLowerCase() === `http://${String(host).toLowerCase()}`;
 }
 
-function readBody(req) {
+function readBody(req, maxBytes = MAX_BODY) {
   return new Promise((resolve, reject) => {
     let size = 0;
     const chunks = [];
     req.on("data", (c) => {
       size += c.length;
-      if (size > MAX_BODY) {
+      if (size > maxBytes) {
         reject(ai.httpError(413, "Request too large"));
         req.destroy();
         return;
@@ -136,7 +137,7 @@ async function handleApi(req, res, url) {
   if (method !== "POST") return sendJson(res, 404, { error: "Not found" });
   if (!originAllowed(req.headers.origin, req.headers.host)) return sendJson(res, 403, { error: "Cross-origin request blocked" });
   if (!/^application\/json\b/i.test(req.headers["content-type"] || "")) return sendJson(res, 415, { error: "Use application/json" });
-  const body = await readBody(req);
+  const body = await readBody(req, p === "/api/tutor" ? 144 * 1024 : MAX_BODY);
 
   switch (p) {
     case "/api/ai/config":
@@ -151,6 +152,14 @@ async function handleApi(req, res, url) {
       return sendJson(res, 200, { login: ai.submitLoginCode(body.code) });
     case "/api/ai/login/cancel":
       return sendJson(res, 200, { login: ai.cancelLogin() });
+    case "/api/tutor": {
+      if (!body || typeof body !== "object") throw ai.httpError(400, "Invalid study help request.");
+      const found = await findQuestion(body.kind, body.subject, body.testId, body.questionId);
+      if (!found) throw ai.httpError(404, "Question not found");
+      const { system, user, schema } = tutorRequest(found.question, found.passage, body);
+      const { data } = await ai.callModel(system, user, schema);
+      return sendJson(res, 200, tutorReply(schema, data));
+    }
     case "/api/grade":
       return sendJson(res, 200, await gradeAnswer({
         kind: body.kind || "written",

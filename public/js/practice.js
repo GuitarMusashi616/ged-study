@@ -159,11 +159,11 @@ function runTest(main, test, s) {
       if (o.silent) updateActions();
       else render();
     };
-    const body = renderQuestionBody(q, { response: resp, revealed, onChange: setResp });
+    const body = renderQuestionBody(test, q, { response: resp, revealed, onChange: setResp });
     const actions = h("div", { class: "runner-actions" }); // stays pinned to the bottom on phones
     const more = h("div", { class: "runner-more" });
     const fbSlot = h("div");
-    if (revealed) fbSlot.append(renderFeedback(q, resp));
+    if (revealed) fbSlot.append(renderFeedback(test, q, resp));
     const last = s.index === qs.length - 1;
 
     function updateActions() {
@@ -285,7 +285,7 @@ function runTest(main, test, s) {
   }
 
   function keyHandler(e) {
-    if (e.target.closest("input, textarea, select, dialog, .floating") || e.altKey || e.ctrlKey || e.metaKey) return;
+    if (e.target.closest("input, textarea, select, dialog, .floating, .tutor-followup, .vocab-trigger") || e.altKey || e.ctrlKey || e.metaKey) return;
     const q = qs[s.index];
     if (!q || s.reviewing) return;
     const revealed = s.feedback === "instant" && s.checked[q.id];
@@ -345,8 +345,8 @@ export async function resultsPage(main, stamp) {
           const passage = renderPassage(test, q);
           det.append(h("div", { class: "rbody" },
             passage ? h("details", { class: "disclosure" }, h("summary", {}, "Show passage"), passage) : null,
-            renderQuestionBody(q, { response: r.responses[q.id], revealed: true, onChange: () => {} }),
-            renderFeedback(q, r.responses[q.id])));
+            renderQuestionBody(test, q, { response: r.responses[q.id], revealed: true, onChange: () => {} }),
+            renderFeedback(test, q, r.responses[q.id])));
         }
       });
       list.append(det);

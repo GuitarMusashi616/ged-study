@@ -1,5 +1,7 @@
 // Renders one question (all supported item types) and its feedback panel.
 import { h, sanitize, LETTERS } from "./dom.js";
+import { followupHelp, wordHelp } from "./tutor.js";
+import { wrongNotes } from "./tutor-core.js";
 import { renderChart } from "./chart.js";
 import { isCorrect, isAnswered, answerLabel } from "./grading.js";
 
@@ -39,7 +41,7 @@ function typeHint(q) {
 }
 
 // opts: { response, revealed, onChange(newResponse) }
-export function renderQuestionBody(q, opts) {
+export function renderQuestionBody(test, q, opts) {
   const { response, revealed, onChange } = opts;
   const parts = [];
   if (q.type !== "dropdown") parts.push(h("div", { class: "stem" }, sanitize(q.html)));
@@ -118,10 +120,15 @@ export function renderQuestionBody(q, opts) {
     });
     parts.unshift(stem);
   }
-  return h("div", { class: "qbody" }, parts);
+  const vocabulary = [["Question", q.html.replace(/\[\[\d+\]\]/g, " ____ ")]];
+  q.choices?.forEach((choice, i) => vocabulary.push([`Choice ${LETTERS[i]}`, choice]));
+  q.blanks?.forEach((blank, i) => {
+    blank.options.forEach((option) => vocabulary.push([`Blank ${i + 1} option`, option, true]));
+  });
+  return h("div", { class: "qbody" }, wordHelp(test, q, vocabulary), parts);
 }
 
-export function renderFeedback(q, response, { compact = false } = {}) {
+export function renderFeedback(test, q, response, { compact = false } = {}) {
   const answered = isAnswered(q, response);
   const ok = isCorrect(q, response);
   const kids = [];
@@ -132,15 +139,16 @@ export function renderFeedback(q, response, { compact = false } = {}) {
       kids.push(h("div", {}, h("b", {}, `Correct answer: ${answerLabel(q)}. `), ...idx.map((i) => h("span", { class: "ctext" }, sanitize(q.choices[i])))));
     } else kids.push(h("div", {}, h("b", {}, "Correct answer: "), answerLabel(q)));
   }
-  if (q.explanation) kids.push(h("div", { class: "why" }, h("b", {}, ok ? "Why it's right" : "Why that's the answer"), sanitize(q.explanation)));
-  if (!ok && answered && q.wrong) {
-    const notes = [];
-    if (q.type === "choice" && q.wrong[response]) notes.push([LETTERS[response], q.wrong[response]]);
-    if (q.type === "multi") for (const i of response) if (!q.answer.includes(i) && q.wrong[i]) notes.push([LETTERS[i], q.wrong[i]]);
-    for (const [l, t] of notes) kids.push(h("div", { class: "why" }, h("b", {}, `Why ${l} is wrong`), sanitize(t)));
+  const explanations = q.explanation ? [[ok ? "Why it’s right" : "Why that’s the answer", q.explanation]] : [];
+  if (!ok && answered) {
+    explanations.push(...wrongNotes(q, response).map(([letter, html]) => [`Why ${letter} is wrong`, html]));
   }
+  for (const [label, html] of explanations) kids.push(h("div", { class: "why" }, h("b", {}, label), sanitize(html)));
   if (!compact && q.source && q.source.label) kids.push(h("div", { class: "source-note" }, "Source: " + q.source.label));
-  return h("div", { class: "feedback " + (ok ? "good" : "bad"), role: "status" }, kids);
+  return h("div", { class: "feedback " + (ok ? "good" : "bad") },
+    h("div", { role: "status" }, kids),
+    wordHelp(test, q, explanations, { response }),
+    !ok ? followupHelp(test, q, response) : null);
 }
 
 export function questionSummaryText(q) {

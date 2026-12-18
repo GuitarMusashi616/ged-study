@@ -78,3 +78,10 @@ export const handoff = browserAi.handoff;
 
 // Where to send people who want the full app (AI grading). Shown on the static site.
 export const REPO_URL = "https://github.com/GuitarMusashi616/ged-study";
+
+export function tutor(test, question, input) {
+  if (STATIC) return browserAi.tutor(test, question, input);
+  return req("POST", "api/tutor", {
+    kind: test.kind, subject: test.subject, testId: test.id, questionId: question.id, ...input,
+  });
+}

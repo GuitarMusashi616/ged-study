@@ -7,6 +7,8 @@
 // The public API mirrors the local server's /api/ai/* endpoints so the Settings page can share code.
 import { gradingRequest, chatPrompt, normalizeResult, emptyAnswerResult, parseJsonLoose, MAX_ANSWER_CHARS } from "./grade-core.js";
 
+import { tutorRequest, tutorReply } from "./tutor-core.js";
+
 const CFG_KEY = "gedai.config"; // not under "ged." so "Reset all progress" keeps the connection
 const demoKey = globalThis.document?.querySelector('meta[name="ged-openrouter-demo-key"]')?.content || null;
 const defaultProvider = demoKey ? "openrouter" : null;
@@ -301,7 +303,7 @@ async function callModel(system, user, schema) {
   const c = readCfg();
   const provider = c.provider;
   const p = PROVIDERS[provider];
-  if (!p) throw err(409, "Connect an AI in Settings to use AI grading.");
+  if (!p) throw err(409, "Connect an AI in Settings.");
   if (p.kind !== "key") throw err(409, `${p.label} grading happens in the ${p.app} app.`);
   const key = getRequestKey(provider);
   if (!key) throw err(409, `Add your ${p.label} in Settings.`);
@@ -363,7 +365,24 @@ export function handoff(provider, test, q, answer) {
   if (!p || p.kind !== "chat") throw err(400, "Unknown subscription provider");
   const passage = q.passage && test.passages ? test.passages[q.passage] : null;
   const prompt = chatPrompt(q, passage, answer);
+  return chatLink(p, prompt);
+}
+
+function chatLink(p, prompt) {
   const prefilled = `${p.url}?${p.param}=${encodeURIComponent(prompt)}`;
   const fits = prefilled.length <= MAX_URL;
   return { prompt, url: fits ? prefilled : p.url, prefilled: fits, app: p.app };
+}
+
+export async function tutor(test, question, input) {
+  const passage = question.passage ? test.passages?.[question.passage] : null;
+  const { system, user, schema } = tutorRequest(question, passage, input);
+  const provider = PROVIDERS[readCfg().provider];
+  if (provider?.kind === "chat") {
+    const shape = Object.fromEntries(schema.required.map((key) => [key, "..."]));
+    const prompt = `${system}\n\n${user}\n\nReply with only a JSON object in this shape: ${JSON.stringify(shape)}`;
+    return { handoff: chatLink(provider, prompt), schema };
+  }
+  const { data } = await callModel(system, user, schema);
+  return tutorReply(schema, data);
 }

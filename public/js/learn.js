@@ -76,7 +76,7 @@ function run(main, test, st) {
   let primary = null;
   const save = () => store.set(test, st);
   const onKey = (e) => {
-    if (e.target.closest("input, textarea, select, dialog, .floating") || e.altKey || e.ctrlKey || e.metaKey) return;
+    if (e.target.closest("input, textarea, select, dialog, .floating, .tutor-followup, .vocab-trigger") || e.altKey || e.ctrlKey || e.metaKey) return;
     const cur = st.current && byId.get(st.current.qid);
     if (cur && !st.current.revealed && (cur.type === "choice" || cur.type === "multi")) {
       const k = e.key.toUpperCase();
@@ -125,7 +125,7 @@ function run(main, test, st) {
         if (!isCorrect(q, cur.response)) actions.append(h("span", { class: "small muted note" }, "This one will come back next round."));
       }
     };
-    const body = renderQuestionBody(q, {
+    const body = renderQuestionBody(test, q, {
       response: cur.response,
       revealed: cur.revealed,
       onChange: (v, o = {}) => { cur.response = v === "" ? null : v; save(); o.silent ? update() : render(); },
@@ -135,7 +135,7 @@ function run(main, test, st) {
     const card = h("section", { class: "qcard" },
       h("div", { class: "qmeta" }, q.topic ? h("span", { class: "tag" }, q.topic) : null, (st.stats[qid]?.wrong || 0) > 0 ? h("span", { class: "tag warn" }, `Missed ${st.stats[qid].wrong}× before`) : null),
       body,
-      cur.revealed ? renderFeedback(q, cur.response, { compact: false }) : null,
+      cur.revealed ? renderFeedback(test, q, cur.response, { compact: false }) : null,
       actions,
       sourceLine(test, q));
     fill(main, h("div", { class: "runner" },

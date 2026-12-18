@@ -68,3 +68,22 @@ test("AI status never exposes API keys", async () => {
   assert.doesNotMatch(s, /sk-[A-Za-z0-9-]{12,}/);
   assert.ok(st.providers && st.providers.anthropic);
 });
+
+test("tutor checks the stored question and validates requests before calling a provider", async () => {
+  const testUrl = "/api/test?kind=generated&subject=science&id=science-generated-1";
+  const test = await (await fetch(base + testUrl)).json();
+  const request = {
+    kind: test.kind, subject: test.subject, testId: test.id, questionId: test.questions[0].id,
+    task: "word", term: "energy", excerpt: "The energy in the system.",
+  };
+  const post = (body) => fetch(base + "/api/tutor", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Origin: base },
+    body: JSON.stringify(body),
+  });
+  assert.equal((await post({ ...request, questionId: "missing" })).status, 404);
+  assert.equal((await post({ ...request, term: "" })).status, 400);
+  const unconfigured = await post(request);
+  assert.equal(unconfigured.status, 409);
+  assert.match((await unconfigured.json()).error, /Settings/);
+});

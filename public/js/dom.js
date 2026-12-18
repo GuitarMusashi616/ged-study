@@ -109,6 +109,7 @@ export function textOf(html) {
   const d = document.createElement("div");
   d.append(frag);
   d.querySelectorAll("img").forEach((i) => i.replaceWith(i.alt ? ` [${i.alt}] ` : " [image] "));
+  d.querySelectorAll("p, div, li, br, tr, td, th, h3, h4, h5, blockquote").forEach((el) => el.after(" "));
   return d.textContent.replace(/\s+/g, " ").trim();
 }
 
