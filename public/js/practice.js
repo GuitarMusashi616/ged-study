@@ -1,6 +1,5 @@
 // Practice-test runner (real and AI-generated tests) and the results page.
 import { h, clear, fmtDuration, announce, fill, focusMode, shuffle } from "./dom.js";
-import { setLearnOrder } from "./learn.js";
 import * as api from "./api.js";
 import { prefs, sessions, results, learn as learnStore } from "./store.js";
 import { isAnswered, isCorrect, summarize, scoreBand, responseLabel, answerLabel } from "./grading.js";
@@ -30,31 +29,6 @@ function startScreen(main, test, saved) {
   const best = results.best(test);
   const minutes = test.timeMinutes;
   const shuffleInput = h("input", { type: "checkbox" });
-  const learnInput = h("input", { type: "checkbox", onchange: () => {
-    const learning = learnInput.checked;
-    feedbackCard.hidden = practiceOptions.hidden = learning;
-    start.textContent = learning ? "Start Learn mode" : startLabel;
-  } });
-  const startLabel = saved ? "Start a new attempt" : "Start test";
-  const start = h("button", { class: "btn primary big", onclick: () => {
-    if (learnInput.checked) {
-      setLearnOrder(test, shuffleInput.checked);
-      go(`#/learn/${test.kind}/${test.subject}/${test.id}`);
-      return;
-    }
-    sessions.clear(test);
-    runTest(main, test, newSession(test, feedback, timed, shuffleInput.checked));
-  } }, startLabel);
-  const feedbackCard = h("section", { class: "card" },
-    h("h2", {}, "Feedback"),
-    h("div", { class: "choice-toggle", role: "radiogroup" },
-      radio("fb", "instant", feedback === "instant", "Tell me right away", "See if you got it right, and why, after each question. Your score updates as you go.", () => (feedback = "instant")),
-      radio("fb", "end", feedback === "end", "Save feedback for the end", "Like the real test: no right/wrong until you finish. Then you see your score and every explanation.", () => (feedback = "end"))));
-  const practiceOptions = h("div", {},
-    h("label", { class: "switch" }, h("input", { type: "checkbox", checked: timed, onchange: (e) => (timed = e.target.checked) }), minutes ? `Show a ${minutes}-minute countdown` : "Show a timer"),
-    h("p", { class: "small muted", style: { marginTop: ".6rem" } }, "The timer is only a guide; you can keep working after time runs out."),
-    test.subject === "math" ? h("p", { class: "small muted" }, "A calculator and the formula sheet are available during the test.") : null,
-    h("p", { class: "small muted kbd-hint" }, "Keyboard: press A–E to choose, Enter to check or go on, ← → to move."));
   fill(main, 
     h("div", { class: "crumbs" }, h("a", { href: "#/" }, "Subjects"), " › ", h("a", { href: `#/subject/${test.subject}` }, subjectName(test.subject))),
     h("div", { class: "page-head" },
@@ -70,16 +44,21 @@ function startScreen(main, test, saved) {
         h("button", { class: "btn primary", onclick: () => runTest(main, test, saved) }, "Resume"),
         h("button", { class: "btn", onclick: () => { sessions.clear(test); startScreen(main, test, null); } }, "Start over"))) : null,
     h("div", { class: "grid cols-2" },
-      h("section", { class: "card test-options" },
-        h("h2", {}, "Test options"),
-        h("label", { class: "switch" }, shuffleInput, "Shuffle question order"),
-        h("label", { class: "switch" }, learnInput, "Learn mode"),
-        h("details", { class: "disclosure" },
-          h("summary", {}, "How Learn mode works"),
-          h("p", { class: "small" }, "Get feedback after each question. Repeat only the questions you missed until you get them all right. Each round follows test order unless you turn on shuffle.")),
-        practiceOptions),
-      feedbackCard),
-    h("div", { class: "row", style: { marginTop: "1.4rem" } }, start),
+      h("section", { class: "card" },
+        h("h2", {}, "Feedback"),
+        h("div", { class: "choice-toggle", role: "radiogroup" },
+          radio("fb", "instant", feedback === "instant", "Tell me right away", "See if you got it right, and why, after each question. Your score updates as you go.", () => (feedback = "instant")),
+          radio("fb", "end", feedback === "end", "Save feedback for the end", "Like the real test: no right/wrong until you finish. Then you see your score and every explanation.", () => (feedback = "end")))),
+      h("section", { class: "card" },
+        h("h2", {}, "Options"),
+        h("p", {}, h("label", { class: "switch" }, shuffleInput, "Shuffle question order")),
+        h("label", { class: "switch" }, h("input", { type: "checkbox", checked: timed, onchange: (e) => (timed = e.target.checked) }), minutes ? `Show a ${minutes}-minute countdown` : "Show a timer"),
+        h("p", { class: "small muted", style: { marginTop: ".6rem" } }, "The timer is only a guide; you can keep working after time runs out."),
+        test.subject === "math" ? h("p", { class: "small muted" }, "A calculator and the formula sheet are available during the test.") : null,
+        h("p", { class: "small muted kbd-hint" }, "Keyboard: press A–E to choose, Enter to check or go on, ← → to move."))),
+    h("div", { class: "row", style: { marginTop: "1.4rem" } },
+      h("button", { class: "btn primary big", onclick: () => { sessions.clear(test); runTest(main, test, newSession(test, feedback, timed, shuffleInput.checked)); } }, saved ? "Start a new attempt" : "Start test"),
+      h("a", { class: "btn ghost", href: `#/learn/${test.kind}/${test.subject}/${test.id}` }, "Start with Learn mode instead →")),
   );
 }
 
@@ -90,7 +69,6 @@ function radio(name, value, checked, title, desc, onpick) {
 function newSession(test, feedback, timed, shuffled) {
   const ids = test.questions.map((q) => q.id);
   return {
-    shuffled,
     order: shuffled ? shuffle(ids) : ids,
     index: 0,
     responses: {},
@@ -300,7 +278,6 @@ function runTest(main, test, s) {
       date: new Date().toISOString(),
       mode: "test",
       feedback: s.feedback,
-      shuffled: s.shuffled,
       durationMs: Math.round(s.elapsedMs),
       responses: s.responses,
       ...sum,
@@ -412,6 +389,6 @@ export async function resultsPage(main, stamp) {
 
 function drillMissed(r) {
   const t = { kind: r.kind, subject: r.subject, id: r.id };
-  learnStore.set(t, { subset: r.missed.slice(), fresh: true, shuffled: Boolean(r.shuffled) });
+  learnStore.set(t, { subset: r.missed.slice(), fresh: true });
   go(`#/learn/${r.kind}/${r.subject}/${r.id}`);
 }

@@ -157,10 +157,6 @@ label { cursor: pointer; }
 .switch { display: inline-flex; gap: .5rem; align-items: center; font-size: .95rem; }
 .switch input { accent-color: var(--accent); width: 18px; height: 18px; }
 
-.test-options .switch { display: flex; min-height: 44px; font-weight: 700; }
-.test-options details.disclosure { margin: .25rem 0 .6rem; }
-.test-options > div { border-top: 1px solid var(--line); padding-top: .4rem; }
-
 /* ---------- test runner ---------- */
 .runner { display: grid; gap: 1rem; }
 .runner-head { display: flex; align-items: center; gap: .6rem .8rem; flex-wrap: wrap; }

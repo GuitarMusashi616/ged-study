@@ -29,7 +29,7 @@ export async function homePage(main) {
     h("section", { class: "section grid cols-3" },
       modeCard("📝", "Practice tests", "Timed or untimed tests with a running score. Choose instant feedback or save it for the end, like the real test."),
       modeCard("🤖", "AI-generated tests", "New tests built from the GED question-type blueprint, modeled on real and published practice questions.", "#/generated"),
-      modeCard("🔁", "Learn mode", "Repeat missed questions until you get them all right. Follow test order or shuffle each round."),
+      modeCard("🔁", "Learn mode", "Random order; anything you miss comes back next round until you've gotten every question right."),
       modeCard("✍️", "Written answers", "Type short answers and full essays; your Claude or ChatGPT subscription (or an API key) grades them against a model answer.", "#/written")),
     h("p", { class: "small muted" }, "The GED has four tests, each scored 100–200; 145 passes. This site is a free study tool and isn't affiliated with GED Testing Service. ", h("a", { href: "#/resources" }, "About the questions and official resources.")));
 }
