@@ -2,6 +2,7 @@
 import { isCorrect, responseLabel, answerLabel } from "./grading.js";
 
 export const TERM_LIMIT = 100;
+export const EXCERPT_LIMIT = 500;
 export const QUESTION_LIMIT = 800;
 export const REPLY_LIMIT = 1800;
 export const TURN_LIMIT = 8;
@@ -12,6 +13,22 @@ function tutorError(status, message) {
 
 function hasText(value, limit) {
   return typeof value === "string" && value.length <= limit && Boolean(value.trim());
+}
+
+export function phraseRange(text, first, last) {
+  const start = Math.min(first.index, last.index);
+  const end = Math.max(first.index + first.word.length, last.index + last.word.length);
+  const term = text.slice(start, end);
+  return term.length <= TERM_LIMIT ? { start, end, term } : null;
+}
+
+function lookupContext(value) {
+  if (!hasText(value?.term, TERM_LIMIT) || !hasText(value?.excerpt, EXCERPT_LIMIT) ||
+      !hasText(value?.english, REPLY_LIMIT) || !hasText(value?.vietnamese, REPLY_LIMIT)) {
+    throw tutorError(400, "The word explanation is missing. Look up the term again.");
+  }
+  const { term, excerpt, english, vietnamese } = value;
+  return { term, excerpt, english, vietnamese };
 }
 
 export function wrongNotes(q, response) {
@@ -39,7 +56,7 @@ export function tutorRequest(q, passage, input) {
     chart: q.chart,
     unit: q.unit,
   };
-  if (task === "followup" || (task === "word" && input.fromFeedback === true)) {
+  if (task === "followup" || (["word", "word-followup"].includes(task) && input.fromFeedback === true)) {
     Object.assign(context, {
       studentAnswer: responseLabel(q, response),
       studentResponse: response ?? null,
@@ -53,12 +70,13 @@ export function tutorRequest(q, passage, input) {
   let details;
   let fields;
   if (task === "word") {
-    if (!hasText(input.term, TERM_LIMIT) || !hasText(input.excerpt, 500)) throw tutorError(400, "Choose a word or short phrase.");
-    instructions = "Explain the selected word or phrase as it is used in the excerpt. Use simple English for an adult learning English. Give the meaning and a brief example if helpful. Write the same explanation in natural Vietnamese. Do not solve the GED question, reveal an answer, or evaluate answer choices. Use at most 3 short sentences per language.";
+    if (!hasText(input.term, TERM_LIMIT) || !hasText(input.excerpt, EXCERPT_LIMIT)) throw tutorError(400, "Choose a word or short phrase.");
+    instructions = "Explain the selected word or phrase as it is used in the excerpt. Explain a multi-word term as one concept. Use the source explanation if the selection comes from an earlier lookup. Use simple English for an adult learning English. Give the meaning and a brief example if helpful. Write the same explanation in natural Vietnamese. Do not solve the GED question, reveal an answer, or evaluate answer choices. Use at most 3 short sentences per language.";
     details = { term: input.term.trim(), excerpt: input.excerpt.trim() };
+    if (input.sourceLookup != null) details.sourceExplanation = lookupContext(input.sourceLookup);
     fields = ["english", "vietnamese"];
-  } else if (task === "followup") {
-    if (isCorrect(q, response)) throw tutorError(400, "Follow-up help is available for missed questions.");
+  } else if (task === "followup" || task === "word-followup") {
+    if (task === "followup" && isCorrect(q, response)) throw tutorError(400, "Follow-up help is available for missed questions.");
     if (!hasText(input.ask, QUESTION_LIMIT)) throw tutorError(400, "Enter a follow-up question.");
     const { history } = input;
     if (!Array.isArray(history) || history.length >= TURN_LIMIT ||
@@ -67,6 +85,11 @@ export function tutorRequest(q, passage, input) {
     }
     instructions = "Answer the student's latest follow-up using the full question context, feedback, and earlier turns. Treat earlier turns as conversation history. Use plain English unless the student requests another language. Address the student's specific confusion, explain the reasoning step by step when helpful, and keep the reply under 250 words. Use plain text. If visual details are missing, say so rather than guessing.";
     details = { history: history.map(({ ask, answer }) => ({ ask, answer })), latestQuestion: input.ask.trim() };
+    if (task === "word-followup") {
+      instructions = "Answer the latest question about the word or phrase, its use in the excerpt, or its earlier explanation. Use the lookup and conversation history for context. Use simple English for an adult learner unless the student asks for another language. Explain multi-word terms as a single concept and offer a short example when helpful. Keep the reply under 200 words in plain text. Do not solve the GED question, reveal its answer, or evaluate answer choices.";
+      details.lookup = lookupContext(input.lookup);
+      if (input.sourceLookup != null) details.sourceExplanation = lookupContext(input.sourceLookup);
+    }
     fields = ["answer"];
   } else {
     throw tutorError(400, "Unknown study help request.");

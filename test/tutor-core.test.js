@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { tutorRequest, tutorReply, wrongNotes } from "../public/js/tutor-core.js";
+import { tutorRequest, tutorReply, wrongNotes, phraseRange } from "../public/js/tutor-core.js";
 
 const question = {
   type: "choice",
@@ -56,4 +56,46 @@ test("a follow-up keeps the full study context and earlier questions and replies
 test("multi-answer feedback includes only selected incorrect choices", () => {
   const question = { type: "multi", answer: [0, 2], wrong: { 0: "A", 1: "B", 3: "D" } };
   assert.deepEqual(wrongNotes(question, [0, 3]), [["D", "D"]]);
+});
+
+test("phrase selection includes all intervening words and works in either direction", () => {
+  const text = "Some stem cells can renew themselves.";
+  const first = { word: "stem", index: 5 };
+  const last = { word: "cells", index: 10 };
+  const expected = { start: 5, end: 15, term: "stem cells" };
+  assert.deepEqual(phraseRange(text, first, last), expected);
+  assert.deepEqual(phraseRange(text, last, first), expected);
+  const longText = "Some stem " + "very ".repeat(20) + "unusual cells.";
+  assert.equal(phraseRange(longText, first, { word: "cells", index: longText.indexOf("cells") }), null);
+});
+
+const lookup = {
+  term: "stem cells",
+  excerpt: "Stem cells can develop into different kinds of cells.",
+  english: "Stem cells can become specialized cells, such as blood cells.",
+  vietnamese: "Tế bào gốc có thể trở thành tế bào chuyên biệt.",
+};
+
+test("word follow-ups retain the lookup and history without sharing unrevealed answers", () => {
+  const history = [{ ask: "What can they become?", answer: "Some can become blood cells." }];
+  const { user, schema } = tutorRequest(question, passage, {
+    task: "word-followup", response: 0, lookup, ask: "What does specialized mean?", history,
+  });
+  const prompt = JSON.parse(user);
+  assert.deepEqual(prompt.lookup, lookup);
+  assert.deepEqual(prompt.history, history);
+  assert.equal(prompt.latestQuestion, "What does specialized mean?");
+  assert.equal(prompt.context.correctAnswer, undefined);
+  assert.equal(prompt.context.feedbackHtml, undefined);
+  assert.deepEqual(schema.required, ["answer"]);
+});
+
+test("lookups from a generated explanation include the parent lookup", () => {
+  const { user } = tutorRequest(question, passage, {
+    task: "word", term: "specialized cells", excerpt: lookup.english, sourceLookup: lookup,
+  });
+  const prompt = JSON.parse(user);
+  assert.equal(prompt.term, "specialized cells");
+  assert.deepEqual(prompt.sourceExplanation, lookup);
+  assert.equal(prompt.context.correctAnswer, undefined);
 });

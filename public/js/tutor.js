@@ -1,7 +1,7 @@
 import { tutor } from "./api.js";
 import { fill, h, textOf } from "./dom.js";
 import { parseJsonLoose } from "./grade-core.js";
-import { QUESTION_LIMIT, TERM_LIMIT, TURN_LIMIT, tutorReply } from "./tutor-core.js";
+import { QUESTION_LIMIT, TERM_LIMIT, TURN_LIMIT, phraseRange, tutorReply } from "./tutor-core.js";
 
 function showError(slot, error) {
   fill(slot, h("p", { class: "tutor-error" }, error.message),
@@ -42,23 +42,102 @@ function wordsIn(text) {
   return text.matchAll(/\p{L}[\p{L}\p{M}\p{N}]*(?:[’'\-][\p{L}\p{M}\p{N}]+)*/gu);
 }
 
+function wordGroup(label, text, language = "en") {
+  return { label, text, language, words: [...wordsIn(text)]
+    .map((match) => ({ word: match[0], index: match.index }))
+    .filter(({ word }) => word.length <= TERM_LIMIT) };
+}
+
+function wordPicker(groups, select) {
+  const instructions = h("p", { class: "muted", role: "status" }, "Tap a word to look it up.");
+  const phraseMode = h("input", { type: "checkbox", onchange: reset });
+  const lookup = h("button", { class: "btn primary", type: "button", hidden: true, onclick: () => {
+    select(range.group.text, range.selection, lookup);
+  } }, "Look up phrase");
+  const clear = h("button", { class: "btn", type: "button", hidden: true, onclick: () => {
+    reset();
+    phraseMode.focus();
+  } }, "Clear selection");
+  const tokens = [];
+  let first;
+  let range;
+
+  function showSelection() {
+    for (const { button, group, match } of tokens) {
+      const active = phraseMode.checked && (range
+        ? range.group === group && match.index >= range.selection.start && match.index < range.selection.end
+        : first?.match === match);
+      if (phraseMode.checked) button.setAttribute("aria-pressed", String(active));
+      else button.removeAttribute("aria-pressed");
+    }
+    lookup.hidden = !range;
+    clear.hidden = !first;
+  }
+
+  function reset() {
+    first = range = null;
+    instructions.textContent = phraseMode.checked
+      ? "Tap the first word of the phrase."
+      : "Tap a word to look it up.";
+    showSelection();
+  }
+
+  function pick(group, match, button) {
+    if (!phraseMode.checked) {
+      select(group.text, phraseRange(group.text, match, match), button);
+      return;
+    }
+    if (!first || range || first.group !== group) {
+      first = { group, match };
+      range = null;
+      instructions.textContent = "Now tap the last word of the phrase in the same section.";
+    } else {
+      const selection = phraseRange(group.text, first.match, match);
+      if (selection) {
+        range = { group, selection };
+        instructions.textContent = `Selected: ${selection.term}`;
+      } else {
+        instructions.textContent = "That selection is too long. Tap a closer word.";
+      }
+    }
+    showSelection();
+  }
+
+  return h("div", { class: "vocab-groups" },
+    h("div", { class: "vocab-picker-tools" },
+      h("div", { class: "row" },
+        h("label", { class: "vocab-phrase-mode" }, phraseMode, "Select a phrase"), lookup, clear),
+      instructions),
+    groups.filter(({ words }) => words.length).map((group) => {
+      const { label, text, words, language } = group;
+      const content = [];
+      let cursor = 0;
+      for (const match of words) {
+        const { word, index } = match;
+        const button = h("button", { class: "vocab-word", type: "button", onclick: () => pick(group, match, button) }, word);
+        tokens.push({ group, match, button });
+        content.push(text.slice(cursor, index), button);
+        cursor = index + word.length;
+      }
+      return h("section", {}, h("h3", {}, label), h("div", { class: "vocab-text", lang: language }, content, text.slice(cursor)));
+    }));
+}
+
 export function wordHelp(test, q, sources, feedback) {
-  const groups = sources.map(([label, content, plain]) => {
-    const text = plain ? content : textOf(content);
-    return { label, text, words: [...wordsIn(text)].filter(([word]) => word.length <= TERM_LIMIT) };
-  }).filter(({ words }) => words.length);
-  if (!groups.length) return null;
+  const groups = sources.map(([label, content, plain]) => wordGroup(label, plain ? content : textOf(content)));
+  if (groups.every(({ words }) => !words.length)) return null;
 
   const vocabulary = new Map();
+  const context = { fromFeedback: Boolean(feedback), response: feedback?.response };
   const trigger = h("button", {
     class: "btn small vocab-trigger", type: "button", "aria-haspopup": "dialog",
-    "aria-label": feedback ? "Look up a word in the explanation" : "Look up a word in the question",
+    "aria-label": feedback ? "Look up a word or phrase in the explanation" : "Look up a word or phrase in the question",
     onclick: () => open(),
-  }, "Look up a word");
+  }, "Look up a word or phrase");
 
   function open() {
     const lifetime = new AbortController();
-    const title = h("h2", { id: "word-help-title" }, "Look up a word");
+    const title = h("h2", { id: "word-help-title" }, "Look up a word or phrase");
     const body = h("div", { class: "sheet-body" });
     const dialog = h("dialog", { class: "sheet vocab-dialog", "aria-labelledby": title.id },
       h("div", { class: "sheet-head" }, title,
@@ -70,49 +149,38 @@ export function wordHelp(test, q, sources, feedback) {
       if (trigger.isConnected) trigger.focus({ preventScroll: true });
     }, { once: true });
 
-    const list = h("div", { class: "vocab-groups" }, h("p", { class: "muted" }, "Choose a word to see what it means here."));
-    for (const { label, text, words } of groups) {
-      const tokens = [];
-      let cursor = 0;
-      for (const match of words) {
-        const [word] = match;
-        const { index } = match;
-        tokens.push(text.slice(cursor, index), h("button", {
-          class: "vocab-word", type: "button", onclick: (e) => explain(text, word, index, e.currentTarget),
-        }, word));
-        cursor = index + word.length;
-      }
-      list.append(h("section", {}, h("h3", {}, label), h("div", { class: "vocab-text" }, tokens, text.slice(cursor))));
-    }
+    const list = wordPicker(groups, (text, selection, selected) => explain(text, selection, selected, list));
 
-    function explain(text, word, index, selected) {
-      const start = Math.max(0, index - 150);
-      const end = Math.min(text.length, index + word.length + 150);
-      const before = (start ? "…" : "") + text.slice(start, index);
-      const after = text.slice(index + word.length, end) + (end < text.length ? "…" : "");
-      const excerpt = before + word + after;
-      let lookup;
+    function explain(text, { term, start, end }, selected, parent, sourceLookup) {
+      const excerptStart = Math.max(0, start - 150);
+      const excerptEnd = Math.min(text.length, end + 150);
+      const before = (excerptStart ? "…" : "") + text.slice(excerptStart, start);
+      const after = text.slice(end, excerptEnd) + (excerptEnd < text.length ? "…" : "");
+      const excerpt = before + term + after;
+      const lookup = new AbortController();
+      const signal = AbortSignal.any([lifetime.signal, lookup.signal]);
       const back = h("button", { class: "btn", type: "button", onclick: () => {
-        lookup?.abort();
-        fill(body, list);
+        lookup.abort();
+        fill(body, parent);
         selected.focus();
-      } }, "Choose another word");
-      const heading = h("h3", { tabindex: "-1" }, word);
+      } }, sourceLookup ? "Back to previous explanation" : "Back to word list");
+      const heading = h("h3", { tabindex: "-1" }, term);
       const result = h("div", { class: "vocab-result" });
       const status = h("div", { role: "status" });
       const action = h("div");
-      fill(body, back, heading, h("p", { class: "muted" }, before, h("mark", {}, word), after), status, result, action);
-      heading.focus();
-      const key = JSON.stringify([word, excerpt]);
+      const view = h("div", { class: "vocab-view" },
+        back, heading, h("p", { class: "muted" }, before, h("mark", {}, term), after), status, result, action);
+      fill(body, view);
+      dialog.scrollTop = 0;
+      heading.focus({ preventScroll: true });
+      const key = JSON.stringify([term, excerpt, sourceLookup]);
 
       async function load() {
-        lookup = new AbortController();
-        const signal = AbortSignal.any([lifetime.signal, lookup.signal]);
         fill(action);
         fill(status, "Looking up the meaning…");
         try {
           const reply = vocabulary.get(key) ?? await requestReply(test, q, {
-            task: "word", term: word, excerpt, fromFeedback: Boolean(feedback), response: feedback?.response,
+            task: "word", ...context, term, excerpt, sourceLookup,
           }, action, status, signal);
           if (signal.aborted) return;
           fill(action);
@@ -122,15 +190,26 @@ export function wordHelp(test, q, sources, feedback) {
             return;
           }
           vocabulary.set(key, reply);
+          const currentLookup = { term, excerpt, ...reply };
+          const nested = (text, selection, selected) => explain(text, selection, selected, view, currentLookup);
+          const lookupHere = h("details", { class: "vocab-lookup-here" },
+            h("summary", {}, "Look up a word here"),
+            wordPicker([wordGroup("English explanation", reply.english)], nested));
+          const translationPicker = wordPicker([wordGroup("Vietnamese explanation", reply.vietnamese, "vi")], nested);
+          translationPicker.hidden = true;
+          lookupHere.append(translationPicker);
           const translation = h("p", { lang: "vi", hidden: true }, reply.vietnamese);
           const toggle = h("button", {
             class: "btn", type: "button", "aria-expanded": "false", onclick: () => {
               translation.hidden = !translation.hidden;
+              translationPicker.hidden = translation.hidden;
               toggle.setAttribute("aria-expanded", String(!translation.hidden));
             },
           }, "Vietnamese / ", h("span", { lang: "vi" }, "Tiếng Việt"));
           fill(result, h("p", { lang: "en" }, reply.english),
-            h("div", { class: "vocab-translation" }, toggle, translation));
+            h("div", { class: "vocab-translation" }, toggle, translation),
+            lookupHere,
+            tutorConversation(test, q, { task: "word-followup", ...context, lookup: currentLookup, sourceLookup }, signal));
           fill(status, h("span", { class: "visually-hidden" }, "Word meaning ready."));
         } catch (error) {
           if (signal.aborted) return;
@@ -149,6 +228,10 @@ export function wordHelp(test, q, sources, feedback) {
 }
 
 export function followupHelp(test, q, response) {
+  return tutorConversation(test, q, { task: "followup", response });
+}
+
+function tutorConversation(test, q, request, signal) {
   const history = [];
   const messages = h("div", { class: "tutor-messages", role: "log", "aria-label": "Tutor conversation" });
   const status = h("div", { role: "status" });
@@ -164,7 +247,8 @@ export function followupHelp(test, q, response) {
     submit.disabled = input.readOnly = true;
     fill(status, "Getting an answer…");
     try {
-      const reply = await requestReply(test, q, { task: "followup", response, ask, history }, action, status);
+      const reply = await requestReply(test, q, { ...request, ask, history }, action, status, signal);
+      if (signal?.aborted) return;
       fill(action);
       fill(status);
       if (!reply) return;
@@ -178,7 +262,7 @@ export function followupHelp(test, q, response) {
         fill(status, "You’ve reached the limit for this conversation.");
       }
     } catch (error) {
-      showError(status, error);
+      if (!signal?.aborted) showError(status, error);
     } finally {
       submit.disabled = input.readOnly = false;
     }
