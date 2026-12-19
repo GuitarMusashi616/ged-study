@@ -76,7 +76,7 @@ function providerCard(id, p, st, slot) {
   const statusText = p.kind === "chat" ? "Nothing to install. Grading opens in a new tab"
     : id.endsWith("-cli")
     ? !p.installed ? "Not installed on this computer" : p.loggedIn ? `Signed in${p.method ? " (" + p.method + (p.plan ? ", " + p.plan : "") + ")" : ""}` : "Installed, not signed in"
-    : p.keySet ? `Key saved${st.static ? (p.remembered ? " in this browser" : " until you close this tab") : ""} (${p.keyHint})` : p.demo ? "Shared demo key available" : "No key saved";
+    : p.keySet ? `Key saved${st.static ? (p.remembered ? " in this browser" : " until you close this tab") : ""} (${p.keyHint})` : p.demo ? "Shared demo available" : "No key saved";
   card.append(
     h("div", { class: "provider-head" },
       h("span", { class: "status-dot " + (ready ? "ok" : "off"), "aria-hidden": "true" }),
@@ -100,7 +100,7 @@ function providerCard(id, p, st, slot) {
 
   const keySetting = keySettings[id];
   if (keySetting) {
-    if (p.demo) card.append(h("p", { class: "small", style: { margin: 0 } }, "Try grading with the shared demo key while credits last, or save your own key below."));
+    if (p.demo) card.append(h("p", { class: "small", style: { margin: 0 } }, "The shared demo sends your answers and tutoring requests through the GED Study server to OpenRouter. Save your own key below to connect directly."));
     const input = h("input", { type: "password", autocomplete: "off", spellcheck: "false", placeholder: (p.keyPrefix || keySetting.prefix) + "…", "aria-label": `${p.label}` });
     const msg = h("span", { class: "small" });
     const remember = st.static ? h("input", { type: "checkbox", checked: p.keySet ? p.remembered : true }) : null;
@@ -123,7 +123,8 @@ function providerCard(id, p, st, slot) {
     const sel = h("select", { "aria-label": "Model", onchange: async (e) => drawAi(slot, await api.ai.configure(id, e.target.value)) },
       modelOptions(p));
     const row = h("div", { class: "row" }, h("label", { class: "field", style: { margin: 0, flex: "1" } }, h("span", {}, "Model"), sel));
-    if (keySetting) {
+    sel.disabled = Boolean(p.demo);
+    if (keySetting && !p.demo) {
       row.append(h("button", { class: "btn small ghost", onclick: async (e) => {
         e.target.disabled = true;
         try { const { models } = await api.ai.models(id); fill(sel, modelOptions({ ...p, models })); }

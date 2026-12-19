@@ -38,23 +38,22 @@ for (const t of tests) {
 
 const indexFile = path.join(OUT, "index.html");
 const html = await readFile(indexFile, "utf8");
-const demoKey = process.env.OPENROUTER_DEMO_API_KEY?.trim() || "";
-if (demoKey && !/^sk-or-v1-[A-Za-z0-9_-]{11,391}$/.test(demoKey)) {
-  throw new Error("OPENROUTER_DEMO_API_KEY is not a valid OpenRouter key");
+const demoUrl = process.env.GED_DEMO_PROXY_URL?.trim().replace(/\/$/, "") || "";
+if (demoUrl && !/^https:\/\/[a-z0-9-]+(?:\.[a-z0-9-]+)+$/.test(demoUrl)) {
+  throw new Error("GED_DEMO_PROXY_URL must be an HTTPS origin");
 }
-// The demo credential is deliberately public in the generated static page.
-const demoMeta = demoKey ? `\n  <meta name="ged-openrouter-demo-key" content="${demoKey}">` : "";
+const demoMeta = demoUrl ? `\n  <meta name="ged-demo-proxy" content="${demoUrl}">` : "";
 if (!html.includes('<meta name="ged-mode" content="server">')) throw new Error("index.html is missing the ged-mode meta tag");
 if (!html.includes('<meta charset="utf-8">')) throw new Error("index.html is missing the charset meta tag (the security policy goes after it)");
 // GitHub Pages can't send security headers, so set the policy in the page. The only outside
-// hosts the page may talk to are the AI APIs, which limits where an API key could ever go.
+// hosts the page may talk to are the AI APIs and the optional demo proxy.
 const CSP = [
   "default-src 'self'",
   "script-src 'self'",
   "style-src 'self'",
   "img-src 'self' data:",
   "font-src 'self'",
-  "connect-src 'self' https://api.anthropic.com https://api.openai.com https://openrouter.ai",
+  "connect-src 'self' https://api.anthropic.com https://api.openai.com https://openrouter.ai" + (demoUrl ? " " + demoUrl : ""),
   "manifest-src 'self'",
   "object-src 'none'",
   "base-uri 'none'",

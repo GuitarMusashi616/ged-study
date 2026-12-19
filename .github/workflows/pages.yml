@@ -29,7 +29,7 @@ jobs:
       - run: npm test
       - run: npm run build
         env:
-          OPENROUTER_DEMO_API_KEY: ${{ secrets.OPENROUTER_DEMO_API_KEY }}
+          GED_DEMO_PROXY_URL: ${{ vars.GED_DEMO_PROXY_URL }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

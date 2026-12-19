@@ -40,7 +40,16 @@ Why is there no "Sign in with Claude/ChatGPT" button? Anthropic and OpenAI don't
 
 Visitors can try grading with the shared OpenRouter demo while credits last. Personal API keys are stored in your browser and sent directly to your chosen API provider. Each visitor can save their own key in Settings. On a shared computer, untick **Remember on this device** so the key is forgotten when you close the tab, and set a spending limit on your API account.
 
-The Pages workflow reads the optional `OPENROUTER_DEMO_API_KEY` GitHub Actions secret at build time. When set, the build publishes the demo key in the page and uses it by default for new visitors. Treat this credential as public and use a dedicated, limited key. Remove the secret and redeploy to disable the demo, and revoke the published key to stop its use.
+### Optional shared demo on GitHub Pages
+
+The Pages build accepts only the public HTTPS address of a Cloudflare Worker. The Worker keeps the OpenRouter credential, builds prompts from a bundled copy of the study content, and sends answers and tutoring input to OpenRouter. Personal keys still connect directly.
+
+1. Revoke any previously published demo key and remove the obsolete `OPENROUTER_DEMO_API_KEY` Actions secret. Create a dedicated OpenRouter key with a low spending cap. The proxy is public. Its origin check and approximate 10 requests per minute per IP limit cannot guarantee a spending ceiling.
+2. Run `npm ci` in the project root, then from `worker/` run `npx wrangler@4.176.0 login` and `npx wrangler@4.176.0 deploy`. For a fork, update the allowed Pages origin in `proxy.js` first.
+3. From that directory run `npx wrangler@4.176.0 secret put OPENROUTER_API_KEY` and enter the new key at the prompt. The Worker rejects requests until configured.
+4. Set the GitHub Actions repository **variable** `GED_DEMO_PROXY_URL` to the Worker's HTTPS origin and run “Deploy to GitHub Pages”. Use Settings → Test connection to verify. Remove the variable and rebuild to hide the demo. Disable the Worker or revoke its key to stop usage.
+
+Redeploy the Worker after changing study content or shared grading and tutoring logic. Wrangler regenerates the catalog on each deployment.
 
 ## Run it on your computer
 

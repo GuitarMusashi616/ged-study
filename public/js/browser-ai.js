@@ -10,8 +10,8 @@ import { gradingRequest, chatPrompt, normalizeResult, emptyAnswerResult, parseJs
 import { tutorRequest, tutorReply } from "./tutor-core.js";
 
 const CFG_KEY = "gedai.config"; // not under "ged." so "Reset all progress" keeps the connection
-const demoKey = globalThis.document?.querySelector('meta[name="ged-openrouter-demo-key"]')?.content || null;
-const defaultProvider = demoKey ? "openrouter" : null;
+let demoUrl = globalThis.document?.querySelector('meta[name="ged-demo-proxy"]')?.content || null;
+const defaultProvider = () => demoUrl ? "openrouter" : null;
 const keyName = (p) => `gedai.key.${p}`;
 
 export const PROVIDERS = {
@@ -75,10 +75,10 @@ function err(status, message) {
 function readCfg() {
   try {
     const c = JSON.parse(localStorage.getItem(CFG_KEY) || "{}");
-    const provider = Object.hasOwn(c, "provider") ? c.provider : defaultProvider;
+    const provider = Object.hasOwn(c, "provider") ? c.provider : defaultProvider();
     return { provider: typeof provider === "string" ? provider : null, models: c.models && typeof c.models === "object" ? c.models : {} };
   } catch {
-    return { provider: defaultProvider, models: {} };
+    return { provider: defaultProvider(), models: {} };
   }
 }
 
@@ -88,10 +88,6 @@ function writeCfg(c) {
 
 function getKey(p) {
   try { return sessionStorage.getItem(keyName(p)) || localStorage.getItem(keyName(p)) || null; } catch { return null; }
-}
-
-function getRequestKey(provider) {
-  return getKey(provider) || (provider === "openrouter" ? demoKey : null);
 }
 
 function keyRemembered(p) {
@@ -122,8 +118,8 @@ export async function status() {
     if (p.kind === "chat") providers[id] = { ...p, ready: true };
     else {
       const k = getKey(id);
-      const demo = id === "openrouter" && !k && Boolean(demoKey);
-      providers[id] = { ...p, keySet: Boolean(k), keyHint: maskKey(k), remembered: keyRemembered(id), demo, ready: Boolean(k) || demo, model: c.models[id] || p.defaultModel };
+      const demo = id === "openrouter" && !k && Boolean(demoUrl);
+      providers[id] = { ...p, keySet: Boolean(k), keyHint: maskKey(k), remembered: keyRemembered(id), demo, ready: Boolean(k) || demo, model: demo ? p.defaultModel : c.models[id] || p.defaultModel };
     }
   }
   const active = c.provider && providers[c.provider]?.ready ? c.provider : null;
@@ -273,6 +269,20 @@ async function callOpenAI(key, model, system, user, schema) {
   return parseJsonLoose(parts.join(""));
 }
 
+async function callDemo(payload) {
+  const { res, data } = await call(demoUrl, {
+    method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(payload),
+  }, "Shared demo");
+  if (res.status === 429) throw err(429, "The shared demo is busy. Try again in a minute.");
+  if (res.status === 503) demoUrl = null;
+  if (!res.ok || !data?.result) throw err(res.status, "The shared demo is unavailable. Try again or choose another provider in Settings.");
+  return data.result;
+}
+
+function demoQuestion(test, question) {
+  return { kind: test.kind, subject: test.subject, testId: test.id, questionId: question.id };
+}
+
 async function callOpenRouter(key, model, system, user, schema) {
   const { res, data } = await call(`${OPENROUTER}/chat/completions`, {
     method: "POST",
@@ -285,7 +295,7 @@ async function callOpenRouter(key, model, system, user, schema) {
     }),
   }, "OpenRouter");
   if (!res.ok || data?.error) {
-    if (res.status === 401) throw err(401, "OpenRouter rejected the API key. Check it in Settings.");
+    if (res.status === 401) throw err(401, "OpenRouter rejected your API key. Check it in Settings.");
     if (res.status === 402) throw err(402, "Check your OpenRouter credits and API key spending limit.");
     if (res.status === 404) throw err(404, "No OpenRouter endpoint is available for this model and request. Pick another model in Settings.");
     if (res.status === 429) throw err(429, "OpenRouter rate limit hit. Wait a moment and try again.");
@@ -299,13 +309,16 @@ async function callOpenRouter(key, model, system, user, schema) {
 
 const callProvider = { anthropic: callAnthropic, openai: callOpenAI, openrouter: callOpenRouter };
 
-async function callModel(system, user, schema) {
+async function callModel(system, user, schema, payload) {
   const c = readCfg();
   const provider = c.provider;
   const p = PROVIDERS[provider];
   if (!p) throw err(409, "Connect an AI in Settings.");
   if (p.kind !== "key") throw err(409, `${p.label} grading happens in the ${p.app} app.`);
-  const key = getRequestKey(provider);
+  const key = getKey(provider);
+  if (provider === "openrouter" && !key && demoUrl) {
+    return { provider, model: p.defaultModel, data: await callDemo(payload) };
+  }
   if (!key) throw err(409, `Add your ${p.label} in Settings.`);
   const model = c.models[provider] || p.defaultModel;
   const data = await callProvider[provider](key, model, system, user, schema);
@@ -313,7 +326,7 @@ async function callModel(system, user, schema) {
 }
 
 export async function listModels(provider) {
-  const key = getRequestKey(provider);
+  const key = getKey(provider);
   if (!key) throw err(409, "Save a key first.");
   if (provider === "anthropic") {
     const { res, data } = await call(`${ANTHROPIC}/models?limit=100`, { headers: anthropicHeaders(key) }, "Anthropic");
@@ -328,7 +341,8 @@ export async function listModels(provider) {
   }
   if (provider === "openrouter") {
     const { res, data } = await call(`${OPENROUTER}/models`, { headers: { authorization: `Bearer ${key}` } }, "OpenRouter");
-    if (!res.ok) throw err(res.status, res.status === 401 ? "OpenRouter rejected the API key." : `Couldn't list models (${res.status}).`);
+    if (res.status === 401) throw err(401, "OpenRouter rejected your API key. Check it in Settings.");
+    if (!res.ok) throw err(res.status, `Couldn't list models (${res.status}).`);
     const models = (data?.data || [])
       .filter((m) => MODEL_ID.test(m.id) && m.supported_parameters?.includes("structured_outputs"))
       .map((m) => ({ id: m.id, label: m.name || m.id }))
@@ -341,7 +355,7 @@ export async function listModels(provider) {
 export async function testConnection() {
   const schema = { type: "object", properties: { ok: { type: "boolean" }, sum: { type: "integer" } }, required: ["ok", "sum"], additionalProperties: false };
   const t0 = Date.now();
-  const r = await callModel("You are a connection test. Reply with JSON only.", "Return ok=true and sum = 17 + 25.", schema);
+  const r = await callModel("You are a connection test. Reply with JSON only.", "Return ok=true and sum = 17 + 25.", schema, { action: "test" });
   return { ok: r.data.ok === true && r.data.sum === 42, provider: r.provider, model: r.model, ms: Date.now() - t0 };
 }
 
@@ -352,7 +366,7 @@ export async function grade(test, q, answer) {
   if (!answer.trim()) return emptyAnswerResult(q);
   const passage = q.passage && test.passages ? test.passages[q.passage] : null;
   const { system, user, schema } = gradingRequest(q, passage, answer);
-  const r = await callModel(system, user, schema);
+  const r = await callModel(system, user, schema, { action: "grade", ...demoQuestion(test, q), answer });
   return normalizeResult(q, r.data, { provider: r.provider, model: r.model });
 }
 
@@ -383,6 +397,6 @@ export async function tutor(test, question, input) {
     const prompt = `${system}\n\n${user}\n\nReply with only a JSON object in this shape: ${JSON.stringify(shape)}`;
     return { handoff: chatLink(provider, prompt), schema };
   }
-  const { data } = await callModel(system, user, schema);
+  const { data } = await callModel(system, user, schema, { action: "tutor", ...demoQuestion(test, question), input });
   return tutorReply(schema, data);
 }
